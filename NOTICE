@@ -1,0 +1,9 @@
+Universal Agentic Skills
+
+This repository contains original text and three small original Python scripts.
+
+It does not contain third-party source code, media, fonts or datasets. External projects are referenced by link in tools/catalog.md and in each skill's references/sources.md; their licences remain with their authors and must be checked before use.
+
+Standards referenced by name (WCAG 2.2, the Agent Skills layout, SPDX licence identifiers) remain the property of their respective bodies; this repository cites them and does not reproduce them.
+
+No personal data, credentials or private identifiers are included.

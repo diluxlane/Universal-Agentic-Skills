@@ -1,0 +1,10 @@
+{"request": "Build a landing page for a bakery with motion and a WhatsApp order button", "expect_selected": ["reference-informed-design", "visual-hierarchy-and-type", "animation-toolkit", "responsive-qa", "release-readiness"], "expect_not_selected": ["csv-data-quality", "seo-audit"]}
+{"request": "Compare three static hosts and tell me which is cheapest for 10k visits a month", "expect_selected": ["deep-research-method", "source-verification", "evidence-verification", "clear-writing"], "expect_not_selected": ["responsive-qa"]}
+{"request": "Check whether this grey on white passes accessibility", "expect_selected": ["accessibility-contrast-check"], "expect_not_selected": ["seo-audit"]}
+{"request": "Turn this 12 minute talking head into a 40 second cut with captions", "expect_selected": ["edit-pacing-and-captions", "media-rights-and-sourcing"], "expect_not_selected": ["deep-research-method"]}
+{"request": "Write a cold email to a local hotel about a website", "expect_selected": ["outreach-drafting", "clear-writing"], "expect_not_selected": ["permission-and-secret-hygiene"]}
+{"request": "Is this CSV trustworthy before I report numbers from it", "expect_selected": ["csv-data-quality", "evidence-verification"], "expect_not_selected": ["animation-toolkit"]}
+{"request": "Why does our checkout flow feel confusing", "expect_selected": ["ux-heuristics-audit", "design-critique"], "expect_not_selected": ["csv-data-quality"]}
+{"request": "Our page is slow on mobile, what do we fix first", "expect_selected": ["modern-web-platform", "responsive-qa"], "expect_not_selected": ["outreach-drafting"]}
+{"request": "Recreate the feel of this studio site for our own brand", "expect_selected": ["reference-informed-design", "design-critique", "media-rights-and-sourcing"], "expect_not_selected": ["csv-data-quality"]}
+{"request": "I need a private repo published with a licence", "expect_selected": ["release-readiness", "repo-quality-checklist", "source-verification"], "expect_not_selected": ["edit-pacing-and-captions"]}

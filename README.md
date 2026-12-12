@@ -1,0 +1,109 @@
+# Universal Agentic Skills
+
+**One framework. Thousands of possibilities.**
+
+A modular, model-agnostic library of professional AI agent skills: task routing, multi-skill orchestration, tool workflows and evidence-based verification. Every skill is a Markdown contract you can read in five minutes and check against real evidence.
+
+## Why this exists
+
+Most "agent skill" collections are prompt dumps. They look like capability and behave like wishes: no workflow, no constraints, no test, no honesty about what was never run.
+
+This library takes the opposite position:
+
+- A skill states what it does **not** cover, as clearly as what it does.
+- Every skill carries a **maturity level backed by evidence**. Nothing here claims above L3.
+- Knowledge, procedures and external tools are **separate types**, so a course summary is never mistaken for an executable method.
+- The master skill is a **routing policy**, not a giant prompt.
+
+## The 60-second version
+
+```bash
+git clone <this repo>
+python3 scripts/validate.py          # structure, links, identifier scan
+python3 tests/run_tests.py           # contrast + registry tests
+python3 scripts/router.py "build a landing page for a bakery"
+```
+
+Then hand one `SKILL.md` to your agent. That is the whole install.
+
+## How it is organised
+
+```
+skills/
+  universal-master/        one controller: mode, routing, verification, report
+    controllers/           twenty functional controllers
+  orchestration/ reasoning/ research/ engineering/ web-development/
+  ui-ux-design/ graphic-design/ motion-design/ video-production/
+  writing/ marketing/ seo/ data-analysis/ computer-use/
+  accessibility/ defensive-security/ quality-assurance/
+knowledge/                 twelve knowledge modules (reference, not procedure)
+tools/catalog.md           external tools as links only, nothing bundled
+registry/                  machine-readable index, sources, dependencies, compatibility
+workflows/                 worked multi-skill compositions
+evaluations/               rubric, routing cases, adversarial gate cases
+benchmarks/                what was measured, with dates and versions
+docs/                      architecture, install, compatibility, maturity, security, release
+```
+
+## The master skill
+
+`skills/universal-master/SKILL.md` runs one loop: normalize the request, choose ANSWER / RESEARCH / WORK / BLOCKED, route to at most five skills, plan with permissions and rollback, run, verify with a check the producing step did not write, and report VERIFIED / PARTIAL / BLOCKED.
+
+Simple requests must not trigger the full loop. A one-line question gets a one-line answer.
+
+## Skill catalogue (by domain)
+
+| Domain | Skills |
+|---|---|
+| Orchestration | task-contract, skill-routing, multi-skill-composition, error-recovery-and-checkpoints, context-and-memory-hygiene |
+| Reasoning | evidence-verification |
+| Research | deep-research-method, source-verification |
+| Engineering | code-review-and-audit, test-design, release-readiness, repo-quality-checklist |
+| Web development | responsive-qa, modern-web-platform, reference-informed-design, animation-toolkit |
+| UI/UX design | ux-heuristics-audit, design-critique |
+| Graphic design | visual-hierarchy-and-type |
+| Accessibility | accessibility-contrast-check, accessibility-audit |
+| Motion design | motion-spec-and-measure, storyboard-first-motion |
+| Video production | edit-pacing-and-captions, media-rights-and-sourcing |
+| Writing | clear-writing, prompt-design |
+| SEO | seo-audit |
+| Marketing | outreach-drafting |
+| Data analysis | csv-data-quality |
+| Computer use | human-paced-computer-use |
+| Defensive security | permission-and-secret-hygiene |
+| Quality assurance | evaluation-and-maturity |
+
+Each skill lists its own triggers and exclusions in `registry/skills.json`.
+
+## Realistic examples
+
+- `examples/landing-page-run.md` — a bakery page from brief to release gate, including the QA failure that was found and fixed.
+- `examples/technical-comparison-run.md` — a hosting comparison where remembered prices were discarded and one limit stayed UNKNOWN.
+- `examples/csv-analysis-run.md` — a sales export with mixed currencies and duplicate orders.
+
+## Compatibility
+
+**Nothing is verified on any host yet.** `docs/compatibility.md` lists each target as UNTESTED with the test that would change that. The package layout follows the Agent Skills format; that is a format expectation, not a test result.
+
+## Evaluation
+
+`evaluations/rubric.md` scores correctness, completeness, quality, constraint compliance, reproducibility and honesty from 0 to 4. A pass needs an average of 3, no zero, and every privacy, safety, licence and permission gate green. What has actually been run is in `benchmarks/results.json`.
+
+## Security and privacy
+
+- No personal data, no credentials, no private links, no client records.
+- Examples are synthetic.
+- `scripts/validate.py` scans for tokens, keys, absolute home paths, emails and phone numbers on every build.
+- Report a vulnerability privately: see `SECURITY.md`.
+
+## Contributing
+
+See `CONTRIBUTING.md`. A new skill must include its workflow, examples, quality checklist, test cases and limits, and must state a maturity level it can evidence.
+
+## Licence
+
+**MIT**, for original material only: `Copyright (c) 2026 Zyberlane`. Third-party material is cited, never relicensed - see `licenses/README.md` and `CREDITS.md`. The licence and the copyright holder are settled: this repository is public under MIT.
+
+## Credits
+
+See `CREDITS.md` for the sources this library cites, and `tools/catalog.md` for external projects it links to. Nothing from those projects is bundled.

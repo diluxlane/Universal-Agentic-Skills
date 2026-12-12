@@ -1,0 +1,737 @@
+{
+  "schema": "uas/sources/v1",
+  "count": 43,
+  "sources": [
+    {
+      "source_id": "src-001",
+      "creator": "Anthropic",
+      "title": "Anthropic, Building effective agents",
+      "canonical_url": "https://www.anthropic.com/research/building-effective-agents",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.anthropic.com/research/building-effective-agents",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "task-contract"
+      ]
+    },
+    {
+      "source_id": "src-002",
+      "creator": "Agent Skills specification",
+      "title": "Agent Skills specification",
+      "canonical_url": "https://agentskills.io/specification",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://agentskills.io/specification",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "skill-routing"
+      ]
+    },
+    {
+      "source_id": "src-003",
+      "creator": "GitHub push protection",
+      "title": "GitHub push protection",
+      "canonical_url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "error-recovery-and-checkpoints"
+      ]
+    },
+    {
+      "source_id": "src-004",
+      "creator": "W3C WCAG 2.2",
+      "title": "W3C WCAG 2.2",
+      "canonical_url": "https://www.w3.org/TR/WCAG22/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.w3.org/TR/WCAG22/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "evidence-verification"
+      ]
+    },
+    {
+      "source_id": "src-005",
+      "creator": "MDN Web Docs",
+      "title": "MDN Web Docs",
+      "canonical_url": "https://developer.mozilla.org/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "deep-research-method"
+      ]
+    },
+    {
+      "source_id": "src-006",
+      "creator": "SPDX License List",
+      "title": "SPDX License List",
+      "canonical_url": "https://spdx.org/licenses/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://spdx.org/licenses/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "source-verification"
+      ]
+    },
+    {
+      "source_id": "src-007",
+      "creator": "Creative Commons licensing overview",
+      "title": "Creative Commons licensing overview",
+      "canonical_url": "https://creativecommons.org/share-your-work/cclicenses/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://creativecommons.org/share-your-work/cclicenses/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "source-verification"
+      ]
+    },
+    {
+      "source_id": "src-008",
+      "creator": "OWASP Top Ten",
+      "title": "OWASP Top Ten",
+      "canonical_url": "https://owasp.org/www-project-top-ten/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://owasp.org/www-project-top-ten/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "code-review-and-audit"
+      ]
+    },
+    {
+      "source_id": "src-009",
+      "creator": "GitHub repository visibility",
+      "title": "GitHub repository visibility",
+      "canonical_url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "release-readiness"
+      ]
+    },
+    {
+      "source_id": "src-010",
+      "creator": "Semantic Versioning",
+      "title": "Semantic Versioning",
+      "canonical_url": "https://semver.org/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://semver.org/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "release-readiness"
+      ]
+    },
+    {
+      "source_id": "src-011",
+      "creator": "GitHub community health files",
+      "title": "GitHub community health files",
+      "canonical_url": "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "repo-quality-checklist"
+      ]
+    },
+    {
+      "source_id": "src-012",
+      "creator": "GitHub topics",
+      "title": "GitHub topics",
+      "canonical_url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "repo-quality-checklist"
+      ]
+    },
+    {
+      "source_id": "src-013",
+      "creator": "MDN",
+      "title": "MDN, Responsive design",
+      "canonical_url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "responsive-qa"
+      ]
+    },
+    {
+      "source_id": "src-014",
+      "creator": "web.dev",
+      "title": "web.dev, Core Web Vitals",
+      "canonical_url": "https://web.dev/articles/vitals",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://web.dev/articles/vitals",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "responsive-qa"
+      ]
+    },
+    {
+      "source_id": "src-015",
+      "creator": "web.dev",
+      "title": "web.dev",
+      "canonical_url": "https://web.dev/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://web.dev/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "modern-web-platform"
+      ]
+    },
+    {
+      "source_id": "src-016",
+      "creator": "Can I use",
+      "title": "Can I use",
+      "canonical_url": "https://caniuse.com/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://caniuse.com/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "modern-web-platform"
+      ]
+    },
+    {
+      "source_id": "src-017",
+      "creator": "GSAP documentation",
+      "title": "GSAP documentation",
+      "canonical_url": "https://gsap.com/docs/v3/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://gsap.com/docs/v3/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "animation-toolkit"
+      ]
+    },
+    {
+      "source_id": "src-018",
+      "creator": "MDN",
+      "title": "MDN, prefers-reduced-motion",
+      "canonical_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "animation-toolkit"
+      ]
+    },
+    {
+      "source_id": "src-019",
+      "creator": "web.dev",
+      "title": "web.dev, Animations guide",
+      "canonical_url": "https://web.dev/learn/css/animations",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://web.dev/learn/css/animations",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "animation-toolkit"
+      ]
+    },
+    {
+      "source_id": "src-020",
+      "creator": "Nielsen Norman Group",
+      "title": "Nielsen Norman Group, 10 Usability Heuristics",
+      "canonical_url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "ux-heuristics-audit"
+      ]
+    },
+    {
+      "source_id": "src-021",
+      "creator": "Laws of UX",
+      "title": "Laws of UX",
+      "canonical_url": "https://lawsofux.com/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://lawsofux.com/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "ux-heuristics-audit"
+      ]
+    },
+    {
+      "source_id": "src-022",
+      "creator": "Nielsen Norman Group",
+      "title": "Nielsen Norman Group, Visual hierarchy",
+      "canonical_url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "design-critique"
+      ]
+    },
+    {
+      "source_id": "src-023",
+      "creator": "MDN",
+      "title": "MDN, CSS font-size and line-height",
+      "canonical_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "visual-hierarchy-and-type"
+      ]
+    },
+    {
+      "source_id": "src-024",
+      "creator": "Butterick's Practical Typography",
+      "title": "Butterick's Practical Typography",
+      "canonical_url": "https://practicaltypography.com/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://practicaltypography.com/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "visual-hierarchy-and-type"
+      ]
+    },
+    {
+      "source_id": "src-025",
+      "creator": "W3C",
+      "title": "W3C, WCAG 2.2 contrast minimum",
+      "canonical_url": "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "accessibility-contrast-check"
+      ]
+    },
+    {
+      "source_id": "src-026",
+      "creator": "W3C",
+      "title": "W3C, WCAG 2.2 non-text contrast",
+      "canonical_url": "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "accessibility-contrast-check"
+      ]
+    },
+    {
+      "source_id": "src-027",
+      "creator": "WAI",
+      "title": "WAI, Easy Checks",
+      "canonical_url": "https://www.w3.org/WAI/test-evaluate/easy-checks/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.w3.org/WAI/test-evaluate/easy-checks/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "accessibility-audit"
+      ]
+    },
+    {
+      "source_id": "src-028",
+      "creator": "MDN",
+      "title": "MDN, CSS easing functions",
+      "canonical_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "motion-spec-and-measure"
+      ]
+    },
+    {
+      "source_id": "src-029",
+      "creator": "MDN",
+      "title": "MDN, requestAnimationFrame",
+      "canonical_url": "https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "storyboard-first-motion"
+      ]
+    },
+    {
+      "source_id": "src-030",
+      "creator": "MDN",
+      "title": "MDN, WebVTT",
+      "canonical_url": "https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "edit-pacing-and-captions"
+      ]
+    },
+    {
+      "source_id": "src-031",
+      "creator": "W3C",
+      "title": "W3C, WCAG 2.2 captions",
+      "canonical_url": "https://www.w3.org/TR/WCAG22/#captions-prerecorded",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.w3.org/TR/WCAG22/#captions-prerecorded",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "edit-pacing-and-captions"
+      ]
+    },
+    {
+      "source_id": "src-032",
+      "creator": "Wikimedia Commons",
+      "title": "Wikimedia Commons, reuse guidance",
+      "canonical_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "media-rights-and-sourcing"
+      ]
+    },
+    {
+      "source_id": "src-033",
+      "creator": "Plain English Campaign",
+      "title": "Plain English Campaign, how to write in plain English",
+      "canonical_url": "https://www.plainenglish.co.uk/how-to-write-in-plain-english.html",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.plainenglish.co.uk/how-to-write-in-plain-english.html",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "clear-writing"
+      ]
+    },
+    {
+      "source_id": "src-034",
+      "creator": "Microsoft Writing Style Guide",
+      "title": "Microsoft Writing Style Guide",
+      "canonical_url": "https://learn.microsoft.com/en-us/style-guide/welcome/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://learn.microsoft.com/en-us/style-guide/welcome/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "clear-writing"
+      ]
+    },
+    {
+      "source_id": "src-035",
+      "creator": "Anthropic",
+      "title": "Anthropic, prompt engineering overview",
+      "canonical_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "prompt-design"
+      ]
+    },
+    {
+      "source_id": "src-036",
+      "creator": "OpenAI",
+      "title": "OpenAI, prompt engineering guide",
+      "canonical_url": "https://platform.openai.com/docs/guides/prompt-engineering",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://platform.openai.com/docs/guides/prompt-engineering",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "prompt-design"
+      ]
+    },
+    {
+      "source_id": "src-037",
+      "creator": "Google Search Central documentation",
+      "title": "Google Search Central documentation",
+      "canonical_url": "https://developers.google.com/search/docs",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://developers.google.com/search/docs",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "seo-audit"
+      ]
+    },
+    {
+      "source_id": "src-038",
+      "creator": "FTC",
+      "title": "FTC, CAN-SPAM compliance guide",
+      "canonical_url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "outreach-drafting"
+      ]
+    },
+    {
+      "source_id": "src-039",
+      "creator": "pandas documentation",
+      "title": "pandas documentation",
+      "canonical_url": "https://pandas.pydata.org/docs/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://pandas.pydata.org/docs/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "csv-data-quality"
+      ]
+    },
+    {
+      "source_id": "src-040",
+      "creator": "RFC 4180",
+      "title": "RFC 4180, CSV format",
+      "canonical_url": "https://www.rfc-editor.org/rfc/rfc4180",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.rfc-editor.org/rfc/rfc4180",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "csv-data-quality"
+      ]
+    },
+    {
+      "source_id": "src-041",
+      "creator": "Playwright documentation",
+      "title": "Playwright documentation",
+      "canonical_url": "https://playwright.dev/docs/actionability",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://playwright.dev/docs/actionability",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "human-paced-computer-use"
+      ]
+    },
+    {
+      "source_id": "src-042",
+      "creator": "W3C",
+      "title": "W3C, WebDriver",
+      "canonical_url": "https://www.w3.org/TR/webdriver2/",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://www.w3.org/TR/webdriver2/",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "human-paced-computer-use"
+      ]
+    },
+    {
+      "source_id": "src-043",
+      "creator": "OWASP",
+      "title": "OWASP, secrets management cheat sheet",
+      "canonical_url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "revision": "read 2026-12-10",
+      "reviewed_at": "2026-12-10",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "permission-and-secret-hygiene"
+      ]
+    }
+  ]
+}

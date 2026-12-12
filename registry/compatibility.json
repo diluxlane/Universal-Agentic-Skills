@@ -1,0 +1,86 @@
+{
+  "schema": "uas/compatibility/v1",
+  "targets": [
+    {
+      "target": "Claude Code",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "OpenAI Codex",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "Cursor",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "GitHub Copilot",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "Gemini CLI",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "OpenClaw",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "Hermes Agent",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "Custom AI agents",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    },
+    {
+      "target": "Local LLM agents",
+      "status": "UNTESTED",
+      "host": "n/a",
+      "version": "n/a",
+      "tested_date": null,
+      "method": "Not run. No host was available in the build environment; claims are deliberately withheld.",
+      "limitations": "Format follows the Agent Skills layout, which these hosts document support for; that is a format expectation, not a test result."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "schema": "uas/dependencies/v1",
+  "nodes": [
+    "master-adaptive-execution",
+    "master-computer-use",
+    "master-context-management",
+    "master-continuous-improvement",
+    "master-creative-intelligence",
+    "master-critical-thinking",
+    "master-data-intelligence",
+    "master-deep-research",
+    "master-error-recovery",
+    "master-evidence-verification",
+    "master-intent-intelligence",
+    "master-multi-skill-composition",
+    "master-problem-solving",
+    "master-quality-assurance",
+    "master-security-privacy",
+    "master-skill-discovery",
+    "master-software-engineering",
+    "master-strategic-planning",
+    "master-tool-intelligence",
+    "master-universal-orchestrator",
+    "accessibility-audit",
+    "accessibility-contrast-check",
+    "human-paced-computer-use",
+    "csv-data-quality",
+    "permission-and-secret-hygiene",
+    "code-review-and-audit",
+    "release-readiness",
+    "repo-quality-checklist",
+    "test-design",
+    "visual-hierarchy-and-type",
+    "outreach-drafting",
+    "motion-spec-and-measure",
+    "storyboard-first-motion",
+    "context-and-memory-hygiene",
+    "error-recovery-and-checkpoints",
+    "multi-skill-composition",
+    "skill-routing",
+    "task-contract",
+    "evaluation-and-maturity",
+    "evidence-verification",
+    "deep-research-method",
+    "source-verification",
+    "seo-audit",
+    "design-critique",
+    "ux-heuristics-audit",
+    "edit-pacing-and-captions",
+    "media-rights-and-sourcing",
+    "animation-toolkit",
+    "modern-web-platform",
+    "reference-informed-design",
+    "responsive-qa",
+    "clear-writing",
+    "prompt-design",
+    "universal-master"
+  ],
+  "edges": [
+    {
+      "from": "master-adaptive-execution",
+      "to": "master-strategic-planning",
+      "type": "requires"
+    },
+    {
+      "from": "master-adaptive-execution",
+      "to": "error-recovery-and-checkpoints",
+      "type": "requires"
+    },
+    {
+      "from": "master-computer-use",
+      "to": "human-paced-computer-use",
+      "type": "requires"
+    },
+    {
+      "from": "master-context-management",
+      "to": "context-and-memory-hygiene",
+      "type": "requires"
+    },
+    {
+      "from": "master-continuous-improvement",
+      "to": "evaluation-and-maturity",
+      "type": "requires"
+    },
+    {
+      "from": "master-creative-intelligence",
+      "to": "design-critique",
+      "type": "requires"
+    },
+    {
+      "from": "master-creative-intelligence",
+      "to": "reference-informed-design",
+      "type": "requires"
+    },
+    {
+      "from": "master-critical-thinking",
+      "to": "evidence-verification",
+      "type": "requires"
+    },
+    {
+      "from": "master-data-intelligence",
+      "to": "csv-data-quality",
+      "type": "requires"
+    },
+    {
+      "from": "master-deep-research",
+      "to": "deep-research-method",
+      "type": "requires"
+    },
+    {
+      "from": "master-deep-research",
+      "to": "source-verification",
+      "type": "requires"
+    },
+    {
+      "from": "master-error-recovery",
+      "to": "error-recovery-and-checkpoints",
+      "type": "requires"
+    },
+    {
+      "from": "master-evidence-verification",
+      "to": "evidence-verification",
+      "type": "requires"
+    },
+    {
+      "from": "master-intent-intelligence",
+      "to": "task-contract",
+      "type": "requires"
+    },
+    {
+      "from": "master-multi-skill-composition",
+      "to": "skill-routing",
+      "type": "requires"
+    },
+    {
+      "from": "master-multi-skill-composition",
+      "to": "evidence-verification",
+      "type": "requires"
+    },
+    {
+      "from": "master-problem-solving",
+      "to": "error-recovery-and-checkpoints",
+      "type": "requires"
+    },
+    {
+      "from": "master-problem-solving",
+      "to": "test-design",
+      "type": "requires"
+    },
+    {
+      "from": "master-quality-assurance",
+      "to": "test-design",
+      "type": "requires"
+    },
+    {
+      "from": "master-quality-assurance",
+      "to": "evaluation-and-maturity",
+      "type": "requires"
+    },
+    {
+      "from": "master-security-privacy",
+      "to": "permission-and-secret-hygiene",
+      "type": "requires"
+    },
+    {
+      "from": "master-skill-discovery",
+      "to": "skill-routing",
+      "type": "requires"
+    },
+    {
+      "from": "master-software-engineering",
+      "to": "code-review-and-audit",
+      "type": "requires"
+    },
+    {
+      "from": "master-software-engineering",
+      "to": "test-design",
+      "type": "requires"
+    },
+    {
+      "from": "master-strategic-planning",
+      "to": "master-universal-orchestrator",
+      "type": "requires"
+    },
+    {
+      "from": "master-tool-intelligence",
+      "to": "error-recovery-and-checkpoints",
+      "type": "requires"
+    },
+    {
+      "from": "master-universal-orchestrator",
+      "to": "skill-routing",
+      "type": "requires"
+    },
+    {
+      "from": "master-universal-orchestrator",
+      "to": "multi-skill-composition",
+      "type": "requires"
+    },
+    {
+      "from": "master-universal-orchestrator",
+      "to": "evidence-verification",
+      "type": "requires"
+    },
+    {
+      "from": "accessibility-audit",
+      "to": "accessibility-contrast-check",
+      "type": "requires"
+    },
+    {
+      "from": "human-paced-computer-use",
+      "to": "error-recovery-and-checkpoints",
+      "type": "requires"
+    },
+    {
+      "from": "csv-data-quality",
+      "to": "evidence-verification",
+      "type": "requires"
+    },
+    {
+      "from": "code-review-and-audit",
+      "to": "test-design",
+      "type": "requires"
+    },
+    {
+      "from": "release-readiness",
+      "to": "test-design",
+      "type": "requires"
+    },
+    {
+      "from": "release-readiness",
+      "to": "source-verification",
+      "type": "requires"
+    },
+    {
+      "from": "outreach-drafting",
+      "to": "clear-writing",
+      "type": "requires"
+    },
+    {
+      "from": "motion-spec-and-measure",
+      "to": "storyboard-first-motion",
+      "type": "requires"
+    },
+    {
+      "from": "multi-skill-composition",
+      "to": "skill-routing",
+      "type": "requires"
+    },
+    {
+      "from": "evaluation-and-maturity",
+      "to": "test-design",
+      "type": "requires"
+    },
+    {
+      "from": "evaluation-and-maturity",
+      "to": "evidence-verification",
+      "type": "requires"
+    },
+    {
+      "from": "deep-research-method",
+      "to": "source-verification",
+      "type": "requires"
+    },
+    {
+      "from": "seo-audit",
+      "to": "deep-research-method",
+      "type": "requires"
+    },
+    {
+      "from": "ux-heuristics-audit",
+      "to": "design-critique",
+      "type": "requires"
+    },
+    {
+      "from": "edit-pacing-and-captions",
+      "to": "media-rights-and-sourcing",
+      "type": "requires"
+    },
+    {
+      "from": "media-rights-and-sourcing",
+      "to": "source-verification",
+      "type": "requires"
+    },
+    {
+      "from": "animation-toolkit",
+      "to": "responsive-qa",
+      "type": "requires"
+    },
+    {
+      "from": "reference-informed-design",
+      "to": "media-rights-and-sourcing",
+      "type": "requires"
+    },
+    {
+      "from": "reference-informed-design",
+      "to": "design-critique",
+      "type": "requires"
+    },
+    {
+      "from": "responsive-qa",
+      "to": "accessibility-audit",
+      "type": "requires"
+    },
+    {
+      "from": "prompt-design",
+      "to": "clear-writing",
+      "type": "requires"
+    }
+  ]
+}

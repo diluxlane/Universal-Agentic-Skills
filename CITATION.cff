@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Universal Agentic Skills
+message: If you use this library, cite it as below.
+type: software
+authors:
+  - name: Universal Agentic Skills contributors
+abstract: A modular, model-agnostic library of professional AI agent skills with task routing, multi-skill orchestration, tool workflows and evidence-based verification.
+version: 1.0.0-candidate
+date-released: 2026-12-10
+license: null

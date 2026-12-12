@@ -1,0 +1,55 @@
+{
+  "run_date": "2026-12-10",
+  "python": "3.11 (CI target)",
+  "dependencies": "standard library only",
+  "validator": {
+    "result": "PASS",
+    "files_scanned": 317,
+    "skill_packages": 54,
+    "registry_entries": 54,
+    "cycles": 0,
+    "identifier_findings": 0
+  },
+  "tests": {
+    "run": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "modules": [
+      "test_contrast (9)",
+      "test_registry (5)"
+    ]
+  },
+  "routing_baseline": {
+    "label": "top-five recall (historical comparison point, not top-1)",
+    "cases": 10,
+    "expected_selections": 26,
+    "found": 13,
+    "recall": 0.5,
+    "full_pass": 4,
+    "exclusion_violations": 0,
+    "note": "expected skill appears anywhere in the six-item shortlist; before the router rewrite this was 13/26 with plan coverage 3/10"
+  },
+  "not_measured": [
+    "model vs no-model comparison",
+    "host compatibility",
+    "independent review",
+    "full-task completion by a real agent on a real host"
+  ],
+  "validator_stdout_tail": "RESULT: PASS",
+  "tests_stdout_tail": "SUMMARY run=13 failures=0 errors=0 skipped=0",
+  "routing_top1": {
+    "label": "strict top-1: first suggestion equals the predeclared target",
+    "cases": 40,
+    "hits": 38,
+    "rate": 0.95,
+    "forbidden_selections": 0,
+    "note": "suite and routing cues share an author with the router, so this is in-sample and not independent evidence"
+  },
+  "router": {
+    "scoring": "BM25 over field-weighted terms (id, cues, category, summary, triggers, inputs/outputs)",
+    "shortlist_size": 6,
+    "cues_file": "registry/routing-cues.json",
+    "synonyms": "small vocabulary bridge in scripts/router.py"
+  }
+}

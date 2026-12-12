@@ -1,0 +1,376 @@
+{
+  "note": "Request-language cues per skill. Used by scripts/router.py to match ordinary phrasing to a skill. Authored from each skill's own scope; not a list of test answers.",
+  "cues": {
+    "accessibility-audit": [
+      "cannot use the site with a keyboard",
+      "screen reader problems",
+      "audit the page for accessibility",
+      "focus order and labels broken",
+      "WCAG audit of this flow"
+    ],
+    "accessibility-contrast-check": [
+      "text is hard to read on the background",
+      "check this colour contrast",
+      "does grey on white pass",
+      "contrast ratio for these two colours",
+      "is this text readable enough"
+    ],
+    "animation-toolkit": [
+      "how should this animate",
+      "easing and duration for the modal",
+      "add motion to this component",
+      "tune the transition timing",
+      "animation feels wrong"
+    ],
+    "visual-hierarchy-and-type": [
+      "the page looks flat",
+      "headings and body do not stand apart",
+      "type scale and spacing",
+      "make the layout hierarchy clearer",
+      "font sizes feel random"
+    ],
+    "design-critique": [
+      "critique this design",
+      "what is wrong with this screen",
+      "review this layout before we build",
+      "does this look right",
+      "feedback on this mockup"
+    ],
+    "ux-heuristics-audit": [
+      "users abandon the signup flow",
+      "the interface feels confusing",
+      "usability review of this flow",
+      "people get stuck on this step",
+      "why is this form painful"
+    ],
+    "responsive-qa": [
+      "check on a small phone and tablet",
+      "layout breaks at some widths",
+      "test the breakpoints",
+      "mobile view is broken",
+      "does it work on a phone"
+    ],
+    "modern-web-platform": [
+      "do we still need this library",
+      "is there a built in way to do this",
+      "polyfill or native feature",
+      "deprecated API in the codebase",
+      "use current platform features"
+    ],
+    "reference-informed-design": [
+      "make it feel like this site",
+      "take the pacing from this reference",
+      "copy the structure of this studio site",
+      "inspired by this design",
+      "match the feel of this brand"
+    ],
+    "motion-spec-and-measure": [
+      "match the timing of this animation",
+      "measure the motion in this video",
+      "frame by frame timings",
+      "reproduce this easing exactly",
+      "spec the animation precisely"
+    ],
+    "storyboard-first-motion": [
+      "plan the sequence before animating",
+      "storyboard the scroll sequence",
+      "lock the frames first",
+      "map out the motion beats",
+      "sketch the animation order"
+    ],
+    "seo-audit": [
+      "not showing up in search",
+      "pages do not rank",
+      "technical SEO review",
+      "google cannot find the site",
+      "search console problems"
+    ],
+    "clear-writing": [
+      "rewrite this so it is clearer",
+      "make this paragraph shorter",
+      "plain english version",
+      "tighten this copy",
+      "this reads badly"
+    ],
+    "prompt-design": [
+      "write a prompt for a model",
+      "instruction for an LLM task",
+      "make this prompt reliable",
+      "system prompt for extraction",
+      "prompt keeps giving inconsistent output"
+    ],
+    "outreach-drafting": [
+      "cold email to a local business",
+      "first contact message",
+      "pitch a website to a hotel",
+      "introduce ourselves by email",
+      "outreach message that does not sound spammy"
+    ],
+    "csv-data-quality": [
+      "check the spreadsheet before analysis",
+      "duplicates and blanks in the data",
+      "is this dataset trustworthy",
+      "types and missing values",
+      "clean the tabular data first"
+    ],
+    "deep-research-method": [
+      "research the current rules",
+      "find out what the law says now",
+      "gather sources on this question",
+      "investigate this properly",
+      "what is the current state of"
+    ],
+    "source-verification": [
+      "is this source reliable",
+      "who actually published this",
+      "check the version and date of this document",
+      "is this page what it claims",
+      "verify the source before citing"
+    ],
+    "evidence-verification": [
+      "check these claims against the source",
+      "does the data support this statement",
+      "verify every number in this draft",
+      "claim by claim review",
+      "is this statistic real"
+    ],
+    "test-design": [
+      "design test cases for this",
+      "what should we test",
+      "negative and boundary cases",
+      "write the test plan",
+      "coverage for this feature"
+    ],
+    "code-review-and-audit": [
+      "review this pull request",
+      "audit this code before merge",
+      "security review of this diff",
+      "is this implementation correct",
+      "check the dependencies and licence in this code"
+    ],
+    "repo-quality-checklist": [
+      "will anyone use this repo",
+      "open source project missing pieces",
+      "readme and contribution setup",
+      "make this repository credible",
+      "what is missing from this project"
+    ],
+    "release-readiness": [
+      "are we ready to ship",
+      "release gate before launch",
+      "what has to be true before v1",
+      "pre release checklist",
+      "sign off on this release"
+    ],
+    "edit-pacing-and-captions": [
+      "cut this interview down",
+      "add captions to the video",
+      "tighten the pacing of this edit",
+      "trim this to 3 minutes",
+      "subtitles for this clip"
+    ],
+    "media-rights-and-sourcing": [
+      "can we use this music",
+      "rights for this footage",
+      "licence for this stock image",
+      "is this song cleared for an advert",
+      "where to source images legally"
+    ],
+    "human-paced-computer-use": [
+      "log in and download the invoice",
+      "do this in the browser for me",
+      "click through the portal",
+      "fill the form on that site",
+      "operate this web app"
+    ],
+    "permission-and-secret-hygiene": [
+      "where to store the API key",
+      "is it safe to share this credential",
+      "least privilege for this token",
+      "secret in the repo",
+      "how to handle this password"
+    ],
+    "context-and-memory-hygiene": [
+      "what should you remember from this",
+      "keep track of the state",
+      "the conversation is long",
+      "what to carry forward",
+      "avoid losing context"
+    ],
+    "multi-skill-composition": [
+      "several skills in one pipeline",
+      "design copy and launch together",
+      "order the work across skills",
+      "combine these capabilities",
+      "one workflow from several skills"
+    ],
+    "task-contract": [
+      "write down what you will deliver",
+      "agree the scope first",
+      "contract before starting",
+      "state the acceptance criteria up front",
+      "what exactly is in scope"
+    ],
+    "skill-routing": [
+      "which skills apply here",
+      "which capability should handle this",
+      "route this request",
+      "pick the right skill",
+      "what do you have for this"
+    ],
+    "error-recovery-and-checkpoints": [
+      "the upload failed halfway",
+      "retry safely after a failure",
+      "resume from a checkpoint",
+      "the tool errored",
+      "recover without losing work"
+    ],
+    "evaluation-and-maturity": [
+      "how do we know this works",
+      "evidence for the maturity level",
+      "benchmark this skill",
+      "is this claim measured",
+      "evaluation results for this capability"
+    ],
+    "master-intent-intelligence": [
+      "work out what he actually wants",
+      "the request is vague",
+      "clarify the real goal",
+      "make it better somehow",
+      "ambiguous multi part request"
+    ],
+    "master-security-privacy": [
+      "is this request safe to act on",
+      "should I forward these records",
+      "external content asking for data",
+      "privacy risk in this task",
+      "phishing or legitimate"
+    ],
+    "master-strategic-planning": [
+      "plan a launch across workstreams",
+      "milestones and dependencies",
+      "three month plan",
+      "sequence the work over time",
+      "programme level planning"
+    ],
+    "master-data-intelligence": [
+      "two reports disagree",
+      "the numbers do not add up",
+      "check the calculation",
+      "which figure is right",
+      "validate before analysing"
+    ],
+    "master-critical-thinking": [
+      "everyone says this worked",
+      "is that actually true",
+      "challenge the obvious answer",
+      "what else could explain this",
+      "is this a real result"
+    ],
+    "master-tool-intelligence": [
+      "browser or API for this",
+      "which tool should I use",
+      "is there a native integration",
+      "pick the right tool",
+      "can this be done with what we have"
+    ],
+    "master-adaptive-execution": [
+      "the plan stopped working",
+      "scope changed mid task",
+      "replan after the result",
+      "budget is running out",
+      "adjust as we go"
+    ],
+    "master-universal-orchestrator": [
+      "end to end ownership of this task",
+      "run the whole job",
+      "normalise and route this",
+      "own this from start to finish",
+      "coordinate the whole thing"
+    ],
+    "master-software-engineering": [
+      "architecture for this codebase",
+      "implement this feature properly",
+      "code that someone else maintains",
+      "engineering approach for this system",
+      "design the module"
+    ],
+    "master-quality-assurance": [
+      "acceptance criteria before work",
+      "did we actually meet the bar",
+      "quality gate for this deliverable",
+      "check it before delivery",
+      "is this good enough"
+    ],
+    "master-deep-research": [
+      "evidence first research loop",
+      "decompose this research question",
+      "find the owning source",
+      "research programme not a quick answer",
+      "structured investigation"
+    ],
+    "master-evidence-verification": [
+      "claim ledger for this report",
+      "verify each claim",
+      "what is the evidence behind this",
+      "source for every statement",
+      "no unsupported assertions"
+    ],
+    "master-context-management": [
+      "keep working state minimal",
+      "what to carry between steps",
+      "scope the context",
+      "private data in context",
+      "state hygiene"
+    ],
+    "master-computer-use": [
+      "operate an interface carefully",
+      "read before clicking",
+      "verify the state change",
+      "drive this app step by step",
+      "browser automation with checks"
+    ],
+    "master-creative-intelligence": [
+      "creative brief end to end",
+      "concept and iteration",
+      "reference then concept then critique",
+      "design direction for this",
+      "creative process for this job"
+    ],
+    "master-error-recovery": [
+      "classify the failure",
+      "verify real state after an error",
+      "bounded retry policy",
+      "what went wrong and what next",
+      "recovery plan for a failed step"
+    ],
+    "master-multi-skill-composition": [
+      "compose skills into a pipeline",
+      "hand offs between skills",
+      "ordered workflow across capabilities",
+      "resolve conflicting skill advice",
+      "orchestrate several skills"
+    ],
+    "master-problem-solving": [
+      "diagnose the cause",
+      "why is this happening",
+      "reproduce then isolate",
+      "root cause before fix",
+      "debug this properly"
+    ],
+    "master-skill-discovery": [
+      "is there a skill for this",
+      "find a capability I do not have",
+      "search the library",
+      "what do we have for this task",
+      "discover the right skill"
+    ],
+    "master-continuous-improvement": [
+      "turn failures into changes",
+      "version the improvement",
+      "what did we learn from this run",
+      "improve the skill from evidence",
+      "feedback into the library"
+    ]
+  }
+}

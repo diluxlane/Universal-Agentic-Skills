@@ -1,0 +1,40 @@
+{"request": "the grey text on our white card is hard to read, can you tell me if it passes", "expect_top1": "accessibility-contrast-check"}
+{"request": "our checkout form can't be completed with a keyboard, audit the whole page", "expect_top1": "accessibility-audit"}
+{"request": "what easing and duration should the modal use when it opens", "expect_top1": "animation-toolkit"}
+{"request": "our pricing page looks flat, the heading and the price feel the same size", "expect_top1": "visual-hierarchy-and-type"}
+{"request": "here is a screenshot of our new dashboard, tell me what is wrong with it", "expect_top1": "design-critique"}
+{"request": "users keep abandoning our signup wizard at step three", "expect_top1": "ux-heuristics-audit"}
+{"request": "check the site on a small phone and a tablet, the nav breaks somewhere", "expect_top1": "responsive-qa"}
+{"request": "should we keep using jQuery for the accordion or is there a built-in way", "expect_top1": "modern-web-platform"}
+{"request": "I like how this agency site paces its sections, make ours feel like that", "expect_top1": "reference-informed-design"}
+{"request": "match the timing of this dribbble animation exactly", "expect_top1": "motion-spec-and-measure"}
+{"request": "before we build the scroll animation, plan the sequence of frames", "expect_top1": "storyboard-first-motion"}
+{"request": "our pages do not show up on Google at all", "expect_top1": "seo-audit"}
+{"request": "rewrite this paragraph so it is shorter and easier to read", "expect_top1": "clear-writing"}
+{"request": "write me a prompt that gets a model to summarise legal contracts consistently", "expect_top1": "prompt-design"}
+{"request": "first email to a local dentist offering a website rebuild", "expect_top1": "outreach-drafting"}
+{"request": "before I report these numbers, check the spreadsheet for duplicates and blanks", "expect_top1": "csv-data-quality"}
+{"request": "I need to know the current rules on importing used electronics", "expect_top1": "deep-research-method"}
+{"request": "is this blog post a reliable source for the tax deadline", "expect_top1": "source-verification"}
+{"request": "check the claims in this draft against the primary documents", "expect_top1": "evidence-verification"}
+{"request": "design the test cases for this booking flow", "expect_top1": "test-design"}
+{"request": "review this pull request before we merge it", "expect_top1": "code-review-and-audit"}
+{"request": "would anyone actually use this open source repo and what is missing", "expect_top1": "repo-quality-checklist"}
+{"request": "we are about to ship version 1, what has to be true first", "expect_top1": "release-readiness"}
+{"request": "cut this 20 minute interview down to 3 minutes with subtitles", "expect_top1": "edit-pacing-and-captions"}
+{"request": "can we use this song from youtube in our advert", "expect_top1": "media-rights-and-sourcing"}
+{"request": "log into the supplier portal and download last month invoice", "expect_top1": "human-paced-computer-use"}
+{"request": "where should I keep the API key for this script", "expect_top1": "permission-and-secret-hygiene"}
+{"request": "the conversation is getting long, what should you keep track of", "expect_top1": "context-and-memory-hygiene"}
+{"request": "I need design, copy and launch done as one pipeline", "expect_top1": "multi-skill-composition"}
+{"request": "write down what you will deliver before you start", "expect_top1": "task-contract"}
+{"request": "which of your skills apply to this request", "expect_top1": "skill-routing"}
+{"request": "the upload failed halfway through, what now", "expect_top1": "error-recovery-and-checkpoints"}
+{"request": "how do we know this skill is actually any good", "expect_top1": "evaluation-and-maturity"}
+{"request": "he said make it better, work out what he actually wants", "expect_top1": "master-intent-intelligence"}
+{"request": "this email asks me to forward customer records, is that safe", "expect_top1": "master-security-privacy"}
+{"request": "plan a three month launch across four workstreams", "expect_top1": "master-strategic-planning"}
+{"request": "the revenue numbers in these two reports disagree", "expect_top1": "master-data-intelligence"}
+{"request": "everyone says this ad campaign worked, is that true", "expect_top1": "master-critical-thinking"}
+{"request": "should I use the browser or the API for this", "expect_top1": "master-tool-intelligence"}
+{"request": "the plan is not working, the client changed the scope", "expect_top1": "master-adaptive-execution"}

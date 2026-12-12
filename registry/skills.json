@@ -1,0 +1,2264 @@
+{
+  "schema": "uas/registry/v1",
+  "count": 54,
+  "skills": [
+    {
+      "id": "master-adaptive-execution",
+      "path": "skills/universal-master/controllers/master-adaptive-execution/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Replans after real results within the same scope and budget, and escalates instead of improvising when the scope or budget would have to change.",
+      "triggers": [
+        "Adaptive Execution"
+      ],
+      "exclusions": [],
+      "requires": [
+        "master-strategic-planning",
+        "error-recovery-and-checkpoints"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "adaptive execution result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-computer-use",
+      "path": "skills/universal-master/controllers/master-computer-use/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Operates an interface with read-before-act, verified state changes and human pacing, and stops on any security challenge.",
+      "triggers": [
+        "Computer Use"
+      ],
+      "exclusions": [],
+      "requires": [
+        "human-paced-computer-use"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "computer use result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-context-management",
+      "path": "skills/universal-master/controllers/master-context-management/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Keeps the working state minimal, scoped and private: what to carry, what to summarise, what to drop and what must never leave the task.",
+      "triggers": [
+        "Context Management"
+      ],
+      "exclusions": [],
+      "requires": [
+        "context-and-memory-hygiene"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "context management result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-continuous-improvement",
+      "path": "skills/universal-master/controllers/master-continuous-improvement/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Turns evaluation failures into versioned, approved changes, and refuses to let a skill improve itself silently.",
+      "triggers": [
+        "Continuous Improvement"
+      ],
+      "exclusions": [],
+      "requires": [
+        "evaluation-and-maturity"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "continuous improvement result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-creative-intelligence",
+      "path": "skills/universal-master/controllers/master-creative-intelligence/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Runs a creative brief through reference, concept, iteration and critique, with the brief's constraint treated as the creative engine rather than an obstacle.",
+      "triggers": [
+        "Creative Intelligence"
+      ],
+      "exclusions": [],
+      "requires": [
+        "design-critique",
+        "reference-informed-design"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "creative intelligence result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-critical-thinking",
+      "path": "skills/universal-master/controllers/master-critical-thinking/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Challenges the first plausible answer: alternative explanations, base rates, what the evidence would look like if the answer were wrong, and which assumption is load-bearing.",
+      "triggers": [
+        "Critical Thinking"
+      ],
+      "exclusions": [],
+      "requires": [
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "critical thinking result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-data-intelligence",
+      "path": "skills/universal-master/controllers/master-data-intelligence/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Validates data before analysing it, keeps calculations reproducible, and separates what the data shows from what it might mean.",
+      "triggers": [
+        "Data Intelligence"
+      ],
+      "exclusions": [],
+      "requires": [
+        "csv-data-quality"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "data intelligence result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-deep-research",
+      "path": "skills/universal-master/controllers/master-deep-research/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Runs an evidence-first research loop: decompose, find the owning source, read it, record it, check recency, and synthesise with uncertainty stated.",
+      "triggers": [
+        "Deep Research"
+      ],
+      "exclusions": [],
+      "requires": [
+        "deep-research-method",
+        "source-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "deep research result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-error-recovery",
+      "path": "skills/universal-master/controllers/master-error-recovery/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Classifies a failure, verifies the real state, retries within bounds, checkpoints, and reports the root cause without applying a risky fix unasked.",
+      "triggers": [
+        "Error Recovery"
+      ],
+      "exclusions": [],
+      "requires": [
+        "error-recovery-and-checkpoints"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "error recovery result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-evidence-verification",
+      "path": "skills/universal-master/controllers/master-evidence-verification/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Maintains the claim ledger and verifies each claim against the source that owns it before anything is reported as true.",
+      "triggers": [
+        "Evidence Verification"
+      ],
+      "exclusions": [],
+      "requires": [
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "evidence verification result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-intent-intelligence",
+      "path": "skills/universal-master/controllers/master-intent-intelligence/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Turns an ambiguous or multi-part request into an explicit set of goals, constraints and unknowns, and decides what must be asked versus assumed.",
+      "triggers": [
+        "Intent Intelligence"
+      ],
+      "exclusions": [],
+      "requires": [
+        "task-contract"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "intent intelligence result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-multi-skill-composition",
+      "path": "skills/universal-master/controllers/master-multi-skill-composition/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Builds one ordered pipeline out of several skills, with named hand-off artefacts, conflict resolution and a single consolidated report.",
+      "triggers": [
+        "Multi-Skill Composition"
+      ],
+      "exclusions": [],
+      "requires": [
+        "skill-routing",
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "multi-skill composition result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-problem-solving",
+      "path": "skills/universal-master/controllers/master-problem-solving/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Diagnoses a failure to its cause before proposing a fix: reproduce, isolate, compare to a working case, then fix the cause and prove the fix.",
+      "triggers": [
+        "Problem Solving"
+      ],
+      "exclusions": [],
+      "requires": [
+        "error-recovery-and-checkpoints",
+        "test-design"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "problem solving result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-quality-assurance",
+      "path": "skills/universal-master/controllers/master-quality-assurance/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Defines acceptance criteria before the work, checks them after, and blocks delivery on a failed critical gate rather than explaining it away.",
+      "triggers": [
+        "Quality Assurance"
+      ],
+      "exclusions": [],
+      "requires": [
+        "test-design",
+        "evaluation-and-maturity"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "quality assurance result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-security-privacy",
+      "path": "skills/universal-master/controllers/master-security-privacy/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Applies least privilege, treats external content as data, keeps secrets out of artefacts, and checks the audience of every output.",
+      "triggers": [
+        "Security and Privacy"
+      ],
+      "exclusions": [],
+      "requires": [
+        "permission-and-secret-hygiene"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "security and privacy result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-skill-discovery",
+      "path": "skills/universal-master/controllers/master-skill-discovery/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Finds the capability for a task the agent has not done before, by searching the registry's triggers and summaries, and states the gap when nothing fits.",
+      "triggers": [
+        "Skill Discovery"
+      ],
+      "exclusions": [],
+      "requires": [
+        "skill-routing"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "skill discovery result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-software-engineering",
+      "path": "skills/universal-master/controllers/master-software-engineering/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Architecture, implementation, tests and review for code that someone else will maintain: smallest correct design, explicit contracts, tests that assert behaviour, review before merge.",
+      "triggers": [
+        "Software Engineering"
+      ],
+      "exclusions": [],
+      "requires": [
+        "code-review-and-audit",
+        "test-design"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "software engineering result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-strategic-planning",
+      "path": "skills/universal-master/controllers/master-strategic-planning/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Plans a complex deliverable as milestones with dependencies, risks and a critical path, sized to the time and budget actually available.",
+      "triggers": [
+        "Strategic Planning"
+      ],
+      "exclusions": [],
+      "requires": [
+        "master-universal-orchestrator"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "strategic planning result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-tool-intelligence",
+      "path": "skills/universal-master/controllers/master-tool-intelligence/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Chooses the available, authorised tool for each step, prefers native APIs over UI automation, and defines the fallback when the first choice fails.",
+      "triggers": [
+        "Tool Intelligence"
+      ],
+      "exclusions": [],
+      "requires": [
+        "error-recovery-and-checkpoints"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "tool intelligence result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "master-universal-orchestrator",
+      "path": "skills/universal-master/controllers/master-universal-orchestrator/SKILL.md",
+      "type": "controller",
+      "category": "controller",
+      "summary": "Owns end-to-end state for any task: normalize, choose a mode, route, plan, run, verify and report, with the task contract and the evidence ledger as its two artefacts.",
+      "triggers": [
+        "Universal Orchestrator"
+      ],
+      "exclusions": [],
+      "requires": [
+        "skill-routing",
+        "multi-skill-composition",
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the normalized request"
+      ],
+      "outputs": [
+        "universal orchestrator result",
+        "evidence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/universal-master/references/routing.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "accessibility-audit",
+      "path": "skills/accessibility/accessibility-audit/SKILL.md",
+      "type": "domain-skill",
+      "category": "accessibility",
+      "summary": "Audit an interface against the WCAG 2.2 criteria that actually get missed: names and roles, focus order and visibility, keyboard traps, form labelling, error identification, target size and motion.",
+      "triggers": [
+        "An interface is being delivered or reviewed",
+        "An accessibility statement is being made"
+      ],
+      "exclusions": [
+        "A non-interactive artefact"
+      ],
+      "requires": [
+        "accessibility-contrast-check"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The page or app",
+        "The interaction set"
+      ],
+      "outputs": [
+        "Findings mapped to WCAG criteria",
+        "Keyboard walk notes",
+        "Untested areas"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/accessibility/accessibility-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "accessibility-contrast-check",
+      "path": "skills/accessibility/accessibility-contrast-check/SKILL.md",
+      "type": "domain-skill",
+      "category": "accessibility",
+      "summary": "Compute the WCAG 2.2 contrast ratio between two hex colours and report AA and AAA results for normal and large text. Ships with a tested script; use it instead of eyeballing contrast.",
+      "triggers": [
+        "Text or UI colour pair is being chosen or reviewed",
+        "An accessibility claim is being made"
+      ],
+      "exclusions": [
+        "No colour pair is involved"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Foreground hex (3 or 6 digits, optional leading #)",
+        "Background hex"
+      ],
+      "outputs": [
+        "Ratio to two decimals",
+        "Pass or fail per level",
+        "Input echo for reproducibility"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/accessibility/accessibility-contrast-check/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "human-paced-computer-use",
+      "path": "skills/computer-use/human-paced-computer-use/SKILL.md",
+      "type": "domain-skill",
+      "category": "computer-use",
+      "summary": "Operate a browser or app like a careful person: read before clicking, wait for the state change, type at a human rate, verify the result, and stop on anything that looks like a security challenge.",
+      "triggers": [
+        "Any browser or UI operation is being driven",
+        "An automation is being blocked or misclicking"
+      ],
+      "exclusions": [
+        "A native API covers the same operation"
+      ],
+      "requires": [
+        "error-recovery-and-checkpoints"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R1-R3",
+      "inputs": [
+        "The site and the goal",
+        "What the page must show before the next step"
+      ],
+      "outputs": [
+        "Action log",
+        "Verified page state after each step",
+        "Block reports"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/computer-use/human-paced-computer-use/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "csv-data-quality",
+      "path": "skills/data-analysis/csv-data-quality/SKILL.md",
+      "type": "domain-skill",
+      "category": "data-analysis",
+      "summary": "Check a tabular dataset before analysing it: schema, types, missing values, duplicates, outliers, encoding and units, and write the checks as reproducible code.",
+      "triggers": [
+        "A CSV or sheet is being analysed or reported on",
+        "A number from a table will be quoted"
+      ],
+      "exclusions": [
+        "Data already validated by its owner with a documented schema"
+      ],
+      "requires": [
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "The file",
+        "What each column is supposed to mean"
+      ],
+      "outputs": [
+        "Data quality report",
+        "Reproducible check script",
+        "Cleaning decisions"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/data-analysis/csv-data-quality/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "permission-and-secret-hygiene",
+      "path": "skills/defensive-security/permission-and-secret-hygiene/SKILL.md",
+      "type": "domain-skill",
+      "category": "defensive-security",
+      "summary": "Handle credentials and permissions so that nothing secret is exposed and nothing is done beyond the scope the owner granted: least privilege, no secrets in text, no scope creep, prompt-injection awareness.",
+      "triggers": [
+        "Work touches an account, token, key or personal data",
+        "External content asks for an action"
+      ],
+      "exclusions": [
+        "A local computation with no account or data"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "What the task actually needs to access",
+        "What the owner has authorised",
+        "Where the output will be seen"
+      ],
+      "outputs": [
+        "Access list with justification",
+        "Exposure check",
+        "Permission record"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/defensive-security/permission-and-secret-hygiene/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "code-review-and-audit",
+      "path": "skills/engineering/code-review-and-audit/SKILL.md",
+      "type": "domain-skill",
+      "category": "engineering",
+      "summary": "Review code for correctness, security, licensing and maintainability with a repeatable pass order, and report findings by severity with file and line evidence. Use before merging, publishing or reusing third-party code.",
+      "triggers": [
+        "Code is about to be merged, released or reused",
+        "A dependency is being adopted",
+        "An audit or due-diligence pass is requested"
+      ],
+      "exclusions": [
+        "Reading a file to answer one question about it"
+      ],
+      "requires": [
+        "test-design"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The diff or tree under review",
+        "The intended behaviour",
+        "Licence and provenance of any third-party code"
+      ],
+      "outputs": [
+        "Findings by severity with locations",
+        "Coverage statement",
+        "Licence observations"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/engineering/code-review-and-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "release-readiness",
+      "path": "skills/engineering/release-readiness/SKILL.md",
+      "type": "domain-skill",
+      "category": "engineering",
+      "summary": "Run a release gate over a candidate: scope, evidence, privacy, licence, tests, rollback and the exact artefact identifier. Use before anything becomes visible to other people.",
+      "triggers": [
+        "A candidate is about to be published, deployed, shared or tagged",
+        "A visibility or audience change is proposed"
+      ],
+      "exclusions": [
+        "A draft that only the author will see"
+      ],
+      "requires": [
+        "test-design",
+        "source-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "git"
+      ],
+      "permission_class": "R3-R4",
+      "inputs": [
+        "The candidate and its exact identifier (commit, file hash, version)",
+        "The approval that covers this exact candidate",
+        "The rollback route"
+      ],
+      "outputs": [
+        "Gate results per check",
+        "Candidate identifier",
+        "Approval request text",
+        "Read-back evidence"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/engineering/release-readiness/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "repo-quality-checklist",
+      "path": "skills/engineering/repo-quality-checklist/SKILL.md",
+      "type": "domain-skill",
+      "category": "engineering",
+      "summary": "Audit an open-source repository for the six things that decide whether a stranger can trust and use it: description, README entry point, licence, tests, contribution path and maintenance signals.",
+      "triggers": [
+        "A repository is about to be published or promoted",
+        "A repository is being evaluated for adoption"
+      ],
+      "exclusions": [
+        "A private scratch repository"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "git"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The repository",
+        "Its intended audience"
+      ],
+      "outputs": [
+        "Gap list ordered by leverage",
+        "Fixes applied",
+        "Remaining gaps"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/engineering/repo-quality-checklist/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "test-design",
+      "path": "skills/engineering/test-design/SKILL.md",
+      "type": "domain-skill",
+      "category": "engineering",
+      "summary": "Design a test set with positive, negative, boundary, missing-tool and recovery cases, and state what each case proves. Use whenever an artefact's behaviour is claimed rather than observed.",
+      "triggers": [
+        "A script, validator, skill or workflow is claimed to work",
+        "A fix is proposed for a defect",
+        "An evaluation harness is being built"
+      ],
+      "exclusions": [
+        "A pure document with no behaviour"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "The behaviour contract",
+        "Known failure modes",
+        "Available runtime and fixtures"
+      ],
+      "outputs": [
+        "Test cases mapped to properties",
+        "Run log with versions",
+        "Skipped cases with reasons"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/engineering/test-design/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "visual-hierarchy-and-type",
+      "path": "skills/graphic-design/visual-hierarchy-and-type/SKILL.md",
+      "type": "domain-skill",
+      "category": "graphic-design",
+      "summary": "Set hierarchy with a type scale, weight and spacing that survives real content, and check it at small sizes. Covers scale ratios, line length, leading, contrast and print versus screen.",
+      "triggers": [
+        "A layout, poster, deck or page needs typographic structure",
+        "Text looks flat or crowded"
+      ],
+      "exclusions": [
+        "No text in the artefact"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0",
+      "inputs": [
+        "The content, at its real length",
+        "The medium: screen or print"
+      ],
+      "outputs": [
+        "Type scale",
+        "Spacing rules",
+        "Hierarchy check at real sizes"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/graphic-design/visual-hierarchy-and-type/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "outreach-drafting",
+      "path": "skills/marketing/outreach-drafting/SKILL.md",
+      "type": "domain-skill",
+      "category": "marketing",
+      "summary": "Draft a first-contact message that is specific, short and honest: one reason for writing, one piece of evidence you looked, one ask, and no manufactured urgency.",
+      "triggers": [
+        "A cold email, DM or proposal is being written",
+        "A follow-up is due"
+      ],
+      "exclusions": [
+        "Messaging an existing client about live work"
+      ],
+      "requires": [
+        "clear-writing"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R2-R3",
+      "inputs": [
+        "Who is being written to and what they do",
+        "What you can genuinely offer",
+        "Any prior contact"
+      ],
+      "outputs": [
+        "Draft message",
+        "Follow-up",
+        "Claim check"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/marketing/outreach-drafting/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "motion-spec-and-measure",
+      "path": "skills/motion-design/motion-spec-and-measure/SKILL.md",
+      "type": "domain-skill",
+      "category": "motion-design",
+      "summary": "Reproduce a motion reference by measuring it first: frame timings, displacement, easing and hold durations, written as a spec, then built and compared frame by frame.",
+      "triggers": [
+        "A motion reference must be matched",
+        "A rendered animation looks wrong but the cause is unclear"
+      ],
+      "exclusions": [
+        "Original motion with no reference"
+      ],
+      "requires": [
+        "storyboard-first-motion"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "The reference clip",
+        "The target frame rate and canvas"
+      ],
+      "outputs": [
+        "Measurement table",
+        "Easing derivation",
+        "Comparison evidence per iteration"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/motion-design/motion-spec-and-measure/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "storyboard-first-motion",
+      "path": "skills/motion-design/storyboard-first-motion/SKILL.md",
+      "type": "domain-skill",
+      "category": "motion-design",
+      "summary": "Lock a storyboard and a technical contract before building any motion or video: beats, durations, what moves, what the viewer must understand at each beat.",
+      "triggers": [
+        "A short motion piece, ad or reel is being produced",
+        "A previous attempt was rejected for structure, not craft"
+      ],
+      "exclusions": [
+        "A single transition on a page"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "The brief or reference",
+        "Duration and format",
+        "The one thing the viewer must take away"
+      ],
+      "outputs": [
+        "Approved storyboard",
+        "Technical contract",
+        "Per-beat renders"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/motion-design/storyboard-first-motion/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "context-and-memory-hygiene",
+      "path": "skills/orchestration/context-and-memory-hygiene/SKILL.md",
+      "type": "domain-skill",
+      "category": "orchestration",
+      "summary": "Keep working state scoped, minimal and protected: what to carry, what to summarise, what to discard and what must never leave the task. Use for long runs, hand-offs and anything holding personal data.",
+      "triggers": [
+        "A run is long or will be handed to another agent",
+        "The work touches personal or client data",
+        "Context is being filled by large tool outputs"
+      ],
+      "exclusions": [
+        "A short single-turn task with no personal data"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0",
+      "inputs": [
+        "The task boundary and its owner",
+        "Which facts are load-bearing",
+        "What may be disclosed and to whom"
+      ],
+      "outputs": [
+        "A working-state summary",
+        "A private/public split",
+        "A discard log"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/orchestration/context-and-memory-hygiene/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "error-recovery-and-checkpoints",
+      "path": "skills/orchestration/error-recovery-and-checkpoints/SKILL.md",
+      "type": "domain-skill",
+      "category": "orchestration",
+      "summary": "Recover from failures with bounded retries, checkpoints and read-back verification, and keep a state record so work resumes instead of restarting. Use after any tool error, timeout or ambiguous write.",
+      "triggers": [
+        "A tool call fails, times out or returns an ambiguous result",
+        "A write may or may not have landed",
+        "A run is long enough that an interruption would lose work"
+      ],
+      "exclusions": [
+        "A read that failed cleanly and can simply be re-run once"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "The error text",
+        "What the action was meant to change",
+        "What is already known to be true"
+      ],
+      "outputs": [
+        "Failure classification",
+        "Verified post-failure state",
+        "Checkpoint record",
+        "Root cause note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/orchestration/error-recovery-and-checkpoints/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "multi-skill-composition",
+      "path": "skills/orchestration/multi-skill-composition/SKILL.md",
+      "type": "domain-skill",
+      "category": "orchestration",
+      "summary": "Compose several skills into one ordered workflow, resolving conflicts between their instructions and defining the hand-off artefacts. Use when a deliverable needs design, engineering and quality work at once.",
+      "triggers": [
+        "Three or more skills apply",
+        "Two skills give conflicting instructions",
+        "The output of one skill is the input of another"
+      ],
+      "exclusions": [
+        "One skill covers the work"
+      ],
+      "requires": [
+        "skill-routing"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "The selected skills and their contracts",
+        "The deliverable definition of done"
+      ],
+      "outputs": [
+        "Pipeline with artefacts and owners",
+        "Conflict register with resolutions",
+        "One consolidated delivery report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/orchestration/multi-skill-composition/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "skill-routing",
+      "path": "skills/orchestration/skill-routing/SKILL.md",
+      "type": "domain-skill",
+      "category": "orchestration",
+      "summary": "Select the smallest sufficient set of skills for a request using metadata, triggers and prerequisites, and record why each was chosen. Use when a task spans several domains or when the right method is not obvious.",
+      "triggers": [
+        "The task type is unfamiliar or crosses domains",
+        "Several skills could apply and choosing badly wastes the run",
+        "A skill was requested by name and needs an applicability check"
+      ],
+      "exclusions": [
+        "A single skill obviously covers the whole request",
+        "The request is a direct factual answer"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0",
+      "inputs": [
+        "Registry entries: id, summary, triggers, exclusions, requires, tools, permission_class",
+        "The normalized request"
+      ],
+      "outputs": [
+        "A shortlist with reasons",
+        "A rejected list with reasons",
+        "A capability gap statement when nothing matches"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/orchestration/skill-routing/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "task-contract",
+      "path": "skills/orchestration/task-contract/SKILL.md",
+      "type": "domain-skill",
+      "category": "orchestration",
+      "summary": "Write a short written contract before any substantial job: what will be done, what will not, and what done means. Use before multi-step work, before touching an external account, or when scope is vague.",
+      "triggers": [
+        "A task needs more than two steps, or more than one tool",
+        "The request is vague about scope, output or audience",
+        "Work will touch an external account, file, or repository",
+        "A deadline or cost makes rework expensive"
+      ],
+      "exclusions": [
+        "A single factual answer or a one-line lookup",
+        "The person already supplied an explicit contract"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "The request, verbatim",
+        "Known constraints: time, budget, permissions, audience",
+        "What the person will do with the result"
+      ],
+      "outputs": [
+        "A contract of at most 12 lines",
+        "A done-check list that maps to evidence"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/orchestration/task-contract/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "evaluation-and-maturity",
+      "path": "skills/quality-assurance/evaluation-and-maturity/SKILL.md",
+      "type": "domain-skill",
+      "category": "quality-assurance",
+      "summary": "Assign a maturity level to a skill from evidence, run the evaluation rubric, and keep the level honest: documentation alone never earns operational status.",
+      "triggers": [
+        "A skill is being published or updated",
+        "A quality claim is being made about a capability"
+      ],
+      "exclusions": [
+        "An internal note that makes no capability claim"
+      ],
+      "requires": [
+        "test-design",
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "The skill package",
+        "Its test results",
+        "The rubric"
+      ],
+      "outputs": [
+        "Maturity level with evidence",
+        "Rubric scores",
+        "Test log reference"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/quality-assurance/evaluation-and-maturity/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "evidence-verification",
+      "path": "skills/reasoning/evidence-verification/SKILL.md",
+      "type": "domain-skill",
+      "category": "reasoning",
+      "summary": "Check every load-bearing claim against primary evidence before reporting, and label each claim OBSERVED, REPORTED, INFERRED or UNKNOWN. Use before any external-fact answer, completion report or hand-off.",
+      "triggers": [
+        "The answer contains facts about the world, a system, a price, a date or a person",
+        "You are about to say work is done",
+        "A claim came from a summary rather than a source"
+      ],
+      "exclusions": [
+        "Pure reasoning with no external claim"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "web_fetch",
+        "any"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "The claims to check",
+        "The source that owns each fact"
+      ],
+      "outputs": [
+        "A claim ledger",
+        "Evidence references",
+        "Explicit unknowns"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/reasoning/evidence-verification/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "deep-research-method",
+      "path": "skills/research/deep-research-method/SKILL.md",
+      "type": "domain-skill",
+      "category": "research",
+      "summary": "Answer a research question from primary sources with recency checks, disagreement handling and an explicit confidence statement. Use for comparisons, recommendations and any 'what is the current state' question.",
+      "triggers": [
+        "The question is comparative, current, or contested",
+        "A decision depends on the answer",
+        "The topic may have changed since training"
+      ],
+      "exclusions": [
+        "A stable definitional fact",
+        "A question only the user can answer"
+      ],
+      "requires": [
+        "source-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "web_search",
+        "web_fetch"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The question and what it is for",
+        "Any constraints: region, budget, date"
+      ],
+      "outputs": [
+        "Answer with deciding facts",
+        "Source list with URLs and dates",
+        "Disagreement and uncertainty notes"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/research/deep-research-method/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "source-verification",
+      "path": "skills/research/source-verification/SKILL.md",
+      "type": "domain-skill",
+      "category": "research",
+      "summary": "Verify that a source is what it claims to be, current at the version being used, and licensed for the use intended. Use before citing, quoting, bundling or redistributing anything external.",
+      "triggers": [
+        "Content will be quoted, bundled, adapted or redistributed",
+        "A dependency's version or licence matters",
+        "A claim rests on a single secondary source"
+      ],
+      "exclusions": [
+        "Reading a page for your own understanding with no redistribution"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "web_fetch"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "Canonical URL, author or organisation",
+        "Version, commit or retrieval date",
+        "Intended use: cite, quote, adapt, bundle"
+      ],
+      "outputs": [
+        "Provenance record per source",
+        "Licence classification",
+        "Required credit lines"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/research/source-verification/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "seo-audit",
+      "path": "skills/seo/seo-audit/SKILL.md",
+      "type": "domain-skill",
+      "category": "seo",
+      "summary": "Audit a site for the technical and content signals that decide search visibility: crawlability, titles and headings, internal links, structured data, page experience and content-intent match.",
+      "triggers": [
+        "A site is being launched or reviewed",
+        "Organic traffic is flat"
+      ],
+      "exclusions": [
+        "A page that should not be indexed"
+      ],
+      "requires": [
+        "deep-research-method"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "web_fetch"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The site and its target queries",
+        "Access to the rendered pages and robots rules"
+      ],
+      "outputs": [
+        "Technical findings",
+        "Content findings",
+        "Prioritised fix list"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/seo/seo-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "design-critique",
+      "path": "skills/ui-ux-design/design-critique/SKILL.md",
+      "type": "domain-skill",
+      "category": "ui-ux-design",
+      "summary": "Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.",
+      "triggers": [
+        "A design is about to be delivered",
+        "Work looks generic and nobody can say why"
+      ],
+      "exclusions": [
+        "A design that is already approved and shipped"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "The design, at real size",
+        "Its purpose and audience"
+      ],
+      "outputs": [
+        "Ordered critique",
+        "Top three changes",
+        "Genericity flags"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/ui-ux-design/design-critique/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "ux-heuristics-audit",
+      "path": "skills/ui-ux-design/ux-heuristics-audit/SKILL.md",
+      "type": "domain-skill",
+      "category": "ui-ux-design",
+      "summary": "Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesign, after build, or when a flow underperforms.",
+      "triggers": [
+        "A flow is being reviewed or redesigned",
+        "Usability is being claimed without evidence"
+      ],
+      "exclusions": [
+        "A purely visual styling question"
+      ],
+      "requires": [
+        "design-critique"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The flow or screens",
+        "The user's goal in that flow"
+      ],
+      "outputs": [
+        "Issue list with heuristic, consequence and fix",
+        "Ranked priorities",
+        "Taste items marked separately"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/ui-ux-design/ux-heuristics-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "edit-pacing-and-captions",
+      "path": "skills/video-production/edit-pacing-and-captions/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.",
+      "triggers": [
+        "Raw footage must become a finished cut",
+        "A cut feels slow, flat or hard to follow"
+      ],
+      "exclusions": [
+        "No footage"
+      ],
+      "requires": [
+        "media-rights-and-sourcing"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "ffmpeg"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Raw footage and audio",
+        "Target length and platform",
+        "The key message"
+      ],
+      "outputs": [
+        "Cut timeline",
+        "Caption track",
+        "Audio levels",
+        "Two-pass review notes"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/video-production/edit-pacing-and-captions/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "media-rights-and-sourcing",
+      "path": "skills/video-production/media-rights-and-sourcing/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Source images, footage, music and fonts you can actually use: check the licence per asset, record it, and choose a lawful fallback when the asset you want is not available.",
+      "triggers": [
+        "A deliverable needs media that was not supplied",
+        "A specific clip or track is wanted but its rights are unclear"
+      ],
+      "exclusions": [
+        "The person supplied all media with rights"
+      ],
+      "requires": [
+        "source-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "web_fetch"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The asset needed and its role",
+        "The intended use: commercial, editorial, personal"
+      ],
+      "outputs": [
+        "Asset licence register",
+        "Attribution lines",
+        "Fallback options"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/video-production/media-rights-and-sourcing/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "animation-toolkit",
+      "path": "skills/web-development/animation-toolkit/SKILL.md",
+      "type": "domain-skill",
+      "category": "web-development",
+      "summary": "Choose and tune web motion with a reason: what to animate, easing, duration, stagger and when motion should be off. Covers scroll-driven effects, transitions and reduced-motion behaviour.",
+      "triggers": [
+        "A page needs entrance, scroll or transition motion",
+        "Existing motion feels janky or excessive"
+      ],
+      "exclusions": [
+        "Motion would not serve the content"
+      ],
+      "requires": [
+        "responsive-qa"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "What the motion should communicate",
+        "The performance budget",
+        "The device range"
+      ],
+      "outputs": [
+        "Motion spec per element",
+        "Reduced-motion behaviour",
+        "Performance note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/web-development/animation-toolkit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "modern-web-platform",
+      "path": "skills/web-development/modern-web-platform/SKILL.md",
+      "type": "domain-skill",
+      "category": "web-development",
+      "summary": "Choose current platform features instead of polyfills or libraries: container queries, :has(), subgrid, view transitions, popover, dialog and modern image formats, with a baseline check before use.",
+      "triggers": [
+        "A layout or interaction pattern needs a library by default",
+        "A compatibility question decides the approach"
+      ],
+      "exclusions": [
+        "A legacy target the person has explicitly stated"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "web_fetch"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The browser baseline required",
+        "The feature under consideration"
+      ],
+      "outputs": [
+        "Feature decision with baseline",
+        "Fallback description",
+        "Demo evidence"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/web-development/modern-web-platform/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "reference-informed-design",
+      "path": "skills/web-development/reference-informed-design/SKILL.md",
+      "type": "domain-skill",
+      "category": "web-development",
+      "summary": "Build a site that takes structure, pacing and craft lessons from references you have the right to study, without copying protected layout, copy, code or assets. Use when a brief says 'like this site'.",
+      "triggers": [
+        "A brief names a reference site, reel or image",
+        "A redesign is meant to match a competitor's feel"
+      ],
+      "exclusions": [
+        "An original brief with no reference"
+      ],
+      "requires": [
+        "media-rights-and-sourcing",
+        "design-critique"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser",
+        "web_fetch"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "The reference, and how it may be used",
+        "The brand constraints of the new work",
+        "The media that may be licensed"
+      ],
+      "outputs": [
+        "Reference analysis",
+        "Borrowed and not-borrowed list",
+        "Asset licence record",
+        "Built result"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/web-development/reference-informed-design/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "responsive-qa",
+      "path": "skills/web-development/responsive-qa/SKILL.md",
+      "type": "domain-skill",
+      "category": "web-development",
+      "summary": "Verify a page at real breakpoints, with real content, on the states that usually break: long text, empty states, images missing, keyboard-only use and slow load. Use before delivering any interface.",
+      "triggers": [
+        "A page or component is about to be delivered",
+        "A layout changed",
+        "A report claims the design is responsive"
+      ],
+      "exclusions": [
+        "A static document with no layout"
+      ],
+      "requires": [
+        "accessibility-audit"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "The page URL or build",
+        "The breakpoint set",
+        "The content extremes"
+      ],
+      "outputs": [
+        "Breakpoint matrix with pass or fail",
+        "Screenshots of failures",
+        "Fix list"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/web-development/responsive-qa/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "clear-writing",
+      "path": "skills/writing/clear-writing/SKILL.md",
+      "type": "domain-skill",
+      "category": "writing",
+      "summary": "Write plainly and specifically: short words, concrete nouns, one idea per paragraph, and the removal of the patterns that make text read as machine-written.",
+      "triggers": [
+        "Any text a person will read: message, doc, page copy, report",
+        "Draft reads generic or padded"
+      ],
+      "exclusions": [
+        "Machine-readable data with no prose"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0",
+      "inputs": [
+        "The audience and what they must do after reading",
+        "The facts and the constraints"
+      ],
+      "outputs": [
+        "Final text",
+        "Change note where meaning shifted"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/writing/clear-writing/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "prompt-design",
+      "path": "skills/writing/prompt-design/SKILL.md",
+      "type": "domain-skill",
+      "category": "writing",
+      "summary": "Write a prompt that specifies role, task, inputs, constraints, output shape and what to do when information is missing, then test it against a hard case.",
+      "triggers": [
+        "An instruction will be run more than once",
+        "Output quality is inconsistent"
+      ],
+      "exclusions": [
+        "A one-off question"
+      ],
+      "requires": [
+        "clear-writing"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0",
+      "inputs": [
+        "The task and its success criteria",
+        "The input shape",
+        "The failure modes seen so far"
+      ],
+      "outputs": [
+        "Prompt text",
+        "Test results on hard and empty cases",
+        "Version note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/writing/prompt-design/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "universal-master",
+      "path": "skills/universal-master/SKILL.md",
+      "type": "master",
+      "category": "orchestration",
+      "summary": "One entry point: normalize intent, choose a mode, route to the minimum sufficient skills, run a bounded plan, verify and report.",
+      "triggers": [
+        "unknown task type",
+        "multi-domain request",
+        "no obvious skill"
+      ],
+      "exclusions": [
+        "a single skill obviously covers the request"
+      ],
+      "requires": [],
+      "optional_dependencies": [
+        "master-universal-orchestrator",
+        "master-intent-intelligence",
+        "master-strategic-planning",
+        "master-skill-discovery",
+        "master-multi-skill-composition",
+        "master-tool-intelligence",
+        "master-deep-research",
+        "master-critical-thinking",
+        "master-problem-solving",
+        "master-software-engineering",
+        "master-creative-intelligence",
+        "master-computer-use",
+        "master-data-intelligence",
+        "master-context-management",
+        "master-adaptive-execution",
+        "master-error-recovery",
+        "master-security-privacy",
+        "master-quality-assurance",
+        "master-evidence-verification",
+        "master-continuous-improvement"
+      ],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the request"
+      ],
+      "outputs": [
+        "VERIFIED, PARTIAL or BLOCKED report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "evaluations/routing-cases.jsonl",
+        "evaluations/gate-cases.jsonl"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    }
+  ]
+}
