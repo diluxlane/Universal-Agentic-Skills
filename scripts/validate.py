@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structural validator for the agentic-skills tree.
+"""Structural validator for the Universal-Agentic-Skills tree.
 
 Checks, in order:
   1. every SKILL.md has frontmatter with name, description, metadata.version, metadata.maturity
