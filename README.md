@@ -1,8 +1,8 @@
 # Universal Agentic Skills
 
-**One framework. Thousands of possibilities.**
+**A working library of agent skills: each one is a Markdown contract you can read in five minutes. It says what the skill does, what it refuses to do, and how to check the result.**
 
-A modular, model-agnostic library of professional AI agent skills: task routing, multi-skill orchestration, tool workflows and evidence-based verification. Every skill is a Markdown contract you can read in five minutes and check against real evidence.
+A modular, model-agnostic library of professional AI agent skills: task routing, multi-skill orchestration, tool workflows and evidence-based verification.
 
 ## Why this exists
 
