@@ -28,6 +28,12 @@ A model predicts the next token from context. It has no access to the world exce
 - Separate the producer of a result from its checker.
 - Log the version, the prompt and the output when the result matters.
 
+## Evaluating an agent response
+
+Define what a correct result would contain before running a comparison. Use the same synthetic cases for each prompt or model. Include an ordinary case, a case with insufficient evidence, and a case with a plausible distraction. For example, if a source lists an unrelated date but omits the date requested, a correct answer leaves the requested date unknown. Judge it on that behaviour rather than its polish. Record the model and prompt version so a later run is comparable. A small test can reveal a failure; it cannot prove reliability on untested tasks.
+
+References: [NIST AI Risk Management Framework Playbook](https://www.nist.gov/itl/ai-risk-management-framework/nist-ai-rmf-playbook) and [OpenAI prompt engineering guide](https://developers.openai.com/api/docs/guides/prompt-engineering). Links only; no test suites, example prompts or text reproduced.
+
 ## What a model cannot do
 
 Guarantee correctness, access private systems without a tool, or hold accountability. That stays with the person.
