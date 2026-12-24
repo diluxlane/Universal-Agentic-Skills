@@ -26,7 +26,7 @@ li { margin: 0 0 .8mm; }
 <p class="kicker">Universal Agentic Skills</p>
 <h1>Usage guide</h1>
 <p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
-<p class="small">Generated 2026-12-24 from the tree itself: 65 skills across 19 categories, 44 with test cases, 45 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<p class="small">Generated 2026-12-24 from the tree itself: 70 skills across 19 categories, 44 with test cases, 50 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
 <h2>How to use this guide</h2>
 <ol>
 <li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
@@ -42,7 +42,7 @@ li { margin: 0 0 .8mm; }
 <tr><td>Licence calls</td><td>Any source whose licence is unknown or non-commercial, and any output built on it.</td></tr>
 <tr><td>Risky desktop or repository actions</td><td>The skills marked R2 and R3, listed with their reason in the catalogue.</td></tr>
 </table>
-<p class="small">42 skills carry R2 or R3.</p>
+<p class="small">47 skills carry R2 or R3.</p>
 </div>
 <h2>Catalogue</h2><table><tr><th>Skill</th><th>Category</th><th>What it is for</th><th>Access</th></tr>
 <tr><td><code>photos-to-3d-reconstruction</code></td><td>3d-cad</td><td>Turn photos or a video of a place or object into metric 3D: point maps, depth, camera poses, a GLB, or a COLMAP scene for splatting. Use when a site needs a depth-parallax hero or ...</td><td>R0-R2</td></tr>
@@ -78,9 +78,14 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>release-readiness</code></td><td>engineering</td><td>Run a release gate over a candidate: scope, evidence, privacy, licence, tests, rollback and the exact artefact identifier. Use before anything becomes visible to other people.</td><td>R3-R4</td></tr>
 <tr><td><code>repo-quality-checklist</code></td><td>engineering</td><td>Audit an open-source repository for the six things that decide whether a stranger can trust and use it: description, README entry point, licence, tests, contribution path and maint...</td><td>R1</td></tr>
 <tr><td><code>test-design</code></td><td>engineering</td><td>Design a test set with positive, negative, boundary, missing-tool and recovery cases, and state what each case proves. Use whenever an artefact's behaviour is claimed rather than o...</td><td>R2</td></tr>
+<tr><td><code>brand-mark-design</code></td><td>graphic-design</td><td>Design a logo, wordmark, monogram, symbol or app icon as a process rather than a guess: brief from brand adjectives, category and cliche research, several one-sentence concepts acr...</td><td>R0-R2</td></tr>
+<tr><td><code>figma-file-structure</code></td><td>graphic-design</td><td>Structure a Figma file so it survives being edited by someone else: check what exists before creating anything, build token foundations first (spacing and radius variables, a two-l...</td><td>R0-R2</td></tr>
 <tr><td><code>print-layout-as-code</code></td><td>graphic-design</td><td>Lay a poster, flyer, carousel or one-page brand sheet out in HTML and CSS on a 12 by 8 grid, render it to a print-ready PDF with bleed plus PNG previews and automatic layout checks...</td><td>R0-R1</td></tr>
+<tr><td><code>style-direction-registry</code></td><td>graphic-design</td><td>Choose and hold a named visual direction instead of describing one: a registry of roughly fifty style names with the token shape each one implies (colour roles, type scale and weig...</td><td>R0-R2</td></tr>
+<tr><td><code>ui-review-rules</code></td><td>graphic-design</td><td>Review or build an interface against a ranked rule set with anti-patterns, ordered by user impact: accessibility, touch and interaction, performance, style selection, layout and re...</td><td>R0-R2</td></tr>
 <tr><td><code>visual-hierarchy-and-type</code></td><td>graphic-design</td><td>Set hierarchy with a type scale, weight and spacing that survives real content, and check it at small sizes. Covers scale ratios, line length, leading, contrast and print versus sc...</td><td>R0</td></tr>
 <tr><td><code>outreach-drafting</code></td><td>marketing</td><td>Draft a first-contact message that is specific, short and honest: one reason for writing, one piece of evidence you looked, one ask, and no manufactured urgency.</td><td>R2-R3</td></tr>
+<tr><td><code>paste-safe-html-typesetting</code></td><td>marketing</td><td>Turn a Markdown, Word, PDF or plain-text article into HTML that keeps its styling when pasted into an editor that strips CSS (newsletter builders, CMS rich-text fields, social publ...</td><td>R0-R2</td></tr>
 <tr><td><code>directed-short-film</code></td><td>motion-design</td><td>Turn one idea into a short film with sound by deciding movement, light, camera and sound on a one-page direction sheet before any code, building the film as a single file whose eve...</td><td>R0-R1</td></tr>
 <tr><td><code>motion-principles</code></td><td>motion-design</td><td>Choose motion by intent rather than taste: easing curves named by what they communicate, duration by element weight, stagger spacing with a cap, the anticipation and follow-through...</td><td>R0-R1</td></tr>
 <tr><td><code>motion-spec-and-measure</code></td><td>motion-design</td><td>Reproduce a motion reference by measuring it first: frame timings, displacement, easing and hold durations, written as a spec, then built and compared frame by frame.</td><td>R1-R2</td></tr>
@@ -415,6 +420,22 @@ li { margin: 0 0 .8mm; }
 </div>
 <h2>graphic-design</h2>
 <div class="skill">
+<h3>brand-mark-design <span class="tag">R0-R2</span></h3>
+<p class="small">skills/graphic-design/brand-mark-design/SKILL.md</p>
+<p>Design a logo, wordmark, monogram, symbol or app icon as a process rather than a guess: brief from brand adjectives, category and cliche research, several one-sentence concepts across mark types, construction in SVG in black first, optical correction and a craft pass, the 16px, one-colour and shelf tests, a concept checkpoint before any kit is built, then colour, lockups, exports and a one-page usage guide. Use when a brand mark, wordmark, app icon, favicon or identity refresh is wanted, when a logo has to be critiqued, or when a mark must work at 16px, in one colour, on a building.</p>
+<p class="small"><b>What is inside:</b> 952 words; sections: Pick the mode, Phase 1: brief, Phase 2: category research, Phase 3: concepts, Phase 4: build in SVG, black first, Phase 5: test and refine, twice, Phase 6: the concept checkpoint, Phase 7: the kit; test cases: none; limits file: yes.</p>
+<p class="small"><b>Requires:</b> visual-hierarchy-and-type</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>figma-file-structure <span class="tag">R0-R2</span></h3>
+<p class="small">skills/graphic-design/figma-file-structure/SKILL.md</p>
+<p>Structure a Figma file so it survives being edited by someone else: check what exists before creating anything, build token foundations first (spacing and radius variables, a two-layer colour system with light and dark modes, named text styles), put a bound Foundations frame on the canvas so the tokens are visible and self-updating, build section by section, use auto layout on every frame, and bind every fill, stroke, radius, padding and gap instead of typing values. Use when producing or reviewing a Figma file through an agent or a plugin, when a file looks right but cannot be edited or themed, or when setting up a design system inside Figma.</p>
+<p class="small"><b>What is inside:</b> 575 words; sections: Order of work, Token layers, Type and copy rules that keep files consistent, What this does not cover, Reviewing an existing file; test cases: none; limits file: yes.</p>
+<p class="small"><b>Requires:</b> style-direction-registry</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
 <h3>print-layout-as-code <span class="tag">R0-R1</span></h3>
 <p class="small">skills/graphic-design/print-layout-as-code/SKILL.md</p>
 <p>Lay a poster, flyer, carousel or one-page brand sheet out in HTML and CSS on a 12 by 8 grid, render it to a print-ready PDF with bleed plus PNG previews and automatic layout checks, build colour in OKLCH and check contrast, dither or halftone images for print, and run a preflight for bleed, resolution at placed size, embedded fonts, ink coverage and hairlines. Use for any still graphic that must look designed rather than templated, with no desktop design application.</p>
@@ -423,6 +444,21 @@ li { margin: 0 0 .8mm; }
 <p><b>When not to use</b></p><ul><li>Motion work; that belongs to the motion skills.</li><li>A one-line social image, where the overhead is not worth it.</li><li>A design that must be edited by a non-technical person in a design tool.</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>The renderer is a browser: complex spot colours and overprint are out of reach.</li><li>Halftoning in software is an approximation of a printer's screen; check a proof for critical work.</li><li>Grid discipline produces clean pages, not ideas; the concept still has to come from somewhere.</li></ul>
 <p class="small"><b>Requires:</b> visual-hierarchy-and-type</p>
+</div>
+<div class="skill">
+<h3>style-direction-registry <span class="tag">R0-R2</span></h3>
+<p class="small">skills/graphic-design/style-direction-registry/SKILL.md</p>
+<p>Choose and hold a named visual direction instead of describing one: a registry of roughly fifty style names with the token shape each one implies (colour roles, type scale and weights, radii, spacing) and the rules that make it recognisable. Use when a project needs a visual direction picked deliberately, when two directions must be compared, when a brief says premium, playful or editorial and someone has to turn that into decisions, or when a new surface must match an existing direction.</p>
+<p class="small"><b>What is inside:</b> 647 words; sections: The direction families, Choosing, Holding it, Token shape per direction (the decision, not the values), Limits; test cases: none; limits file: yes.</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>ui-review-rules <span class="tag">R0-R2</span></h3>
+<p class="small">skills/graphic-design/ui-review-rules/SKILL.md</p>
+<p>Review or build an interface against a ranked rule set with anti-patterns, ordered by user impact: accessibility, touch and interaction, performance, style selection, layout and responsive, typography and colour, animation, forms and feedback, navigation, charts and data. Use when reviewing a screen, page or component before it ships, when a design looks finished but feels wrong, when auditing an existing interface, or when building one and deciding which problems to fix first.</p>
+<p class="small"><b>What is inside:</b> 662 words; sections: 1. Accessibility (critical), 2. Touch and interaction (critical), 3. Performance (critical to perceived quality), 4. Style selection (high), 5. Layout and responsive (high), 6. Typography and colour (medium), 7. Animation (medium), 8. Forms and feedback (medium); test cases: none; limits file: yes.</p>
+<p class="small"><b>Requires:</b> visual-hierarchy-and-type</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
 </div>
 <div class="skill">
 <h3>visual-hierarchy-and-type <span class="tag">R0</span></h3>
@@ -444,6 +480,13 @@ li { margin: 0 0 .8mm; }
 <p><b>Limits that matter before you start</b></p><ul><li>Do not send mass unsolicited outreach</li><li>No scraping personal data to personalise at scale</li></ul>
 <p class="small"><b>Requires:</b> clear-writing</p>
 <div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>paste-safe-html-typesetting <span class="tag">R0-R2</span></h3>
+<p class="small">skills/marketing/paste-safe-html-typesetting/SKILL.md</p>
+<p>Turn a Markdown, Word, PDF or plain-text article into HTML that keeps its styling when pasted into an editor that strips CSS (newsletter builders, CMS rich-text fields, social publishing tools): normalise the input, pick a theme from a proven component library, parse the structure, choose components from a recipe for that article type, assemble from the library instead of inventing markup, and validate before delivery. Use when output must survive a hostile editor, when a series of articles has to look like one publication, or when a styling pipeline keeps breaking after paste.</p>
+<p class="small"><b>What is inside:</b> 510 words; sections: Pipeline, Rules that survive any editor, The gotchas list, Extending the library, Limits; test cases: none; limits file: yes.</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
 </div>
 <h2>motion-design</h2>
 <div class="skill">
