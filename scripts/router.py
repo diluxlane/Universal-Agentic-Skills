@@ -18,7 +18,7 @@ Scoring (v2):
   * scoring is BM25 (term-frequency saturation plus length normalisation), so a
     long description cannot win by containing many of the words by accident
   * exclusions still remove a skill outright
-  * the shortlist is six entries: enough to cover a composite request, small
+  * the shortlist is seven entries: enough to cover a composite request, small
     enough that the first entry means something
 
 Usage:
@@ -34,7 +34,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REGISTRY = os.path.join(HERE, "..", "registry", "skills.json")
 CUES = os.path.join(HERE, "..", "registry", "routing-cues.json")
-MAX_SKILLS = 6
+MAX_SKILLS = 7
 
 STOP = set("""a an the and or but if then than that this these those it its of to in on at by for with
 from as is are was were be been being do does did doing have has had having i we you he she they me us
