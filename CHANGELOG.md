@@ -2,6 +2,30 @@
 
 All notable changes to this project are recorded here. The format follows Keep a Changelog; versioning follows Semantic Versioning once a licence and a first release exist.
 
+## [1.2.0] - 2026-12-24
+
+### Added
+
+- Five domain skills from a design and marketing source batch, each rewritten and re-scoped: `brand-mark-design`, `ui-review-rules`, `style-direction-registry` and `figma-file-structure` (graphic design) and `paste-safe-html-typesetting` (marketing).
+- `registry/skills.json` grows from 65 to 70 entries; `registry/sources.json` from 54 to 59 sources, each with a licence and a usage decision.
+
+### Changed
+
+- The `count` field in `registry/skills.json` is now the true entry count; it had been left at 54 while the list grew to 65.
+- `README.md` catalogue and `docs/maturity.md` counts updated to 50 domain skills.
+
+### Notes on the filter
+
+- Three sources in this batch were read and not published: a 147-skill marketing collection whose benchmarks are uncited and market-specific, a third-party Unity editor automation package, and a landing-page skill that is mostly heuristics we already cover and that displaced a more specific skill in the router shortlist. All three stay in the private library as pointers.
+- One repository sent as a separate source is an identical copy of another already imported; it was recorded as a duplicate rather than given a parallel skill.
+- One source is AGPL-3.0. Its text and code are not reproduced; the public skill is an original description of the pipeline with the source cited.
+- No source's asset library is bundled: not the reference logo library, not the style token files, not the searchable design corpus.
+
+### Known gaps
+
+- The new skills are L1 or L2: structurally validated and self-checked, not independently run against real fixtures.
+- No host compatibility verified.
+
 ## [1.1.0] - 2026-12-24
 
 ### Added
