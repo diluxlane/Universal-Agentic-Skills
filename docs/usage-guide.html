@@ -26,7 +26,7 @@ li { margin: 0 0 .8mm; }
 <p class="kicker">Universal Agentic Skills</p>
 <h1>Usage guide</h1>
 <p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
-<p class="small">Generated 2026-12-24 from the tree itself: 72 skills across 19 categories, 44 with test cases, 52 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<p class="small">Generated 2026-12-24 from the tree itself: 76 skills across 19 categories, 44 with test cases, 56 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
 <h2>How to use this guide</h2>
 <ol>
 <li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
@@ -42,7 +42,7 @@ li { margin: 0 0 .8mm; }
 <tr><td>Licence calls</td><td>Any source whose licence is unknown or non-commercial, and any output built on it.</td></tr>
 <tr><td>Risky desktop or repository actions</td><td>The skills marked R2 and R3, listed with their reason in the catalogue.</td></tr>
 </table>
-<p class="small">47 skills carry R2 or R3.</p>
+<p class="small">50 skills carry R2 or R3.</p>
 </div>
 <h2>Catalogue</h2><table><tr><th>Skill</th><th>Category</th><th>What it is for</th><th>Access</th></tr>
 <tr><td><code>photos-to-3d-reconstruction</code></td><td>3d-cad</td><td>Turn photos or a video of a place or object into metric 3D: point maps, depth, camera poses, a GLB, or a COLMAP scene for splatting. Use when a site needs a depth-parallax hero or ...</td><td>R0-R2</td></tr>
@@ -80,10 +80,12 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>test-design</code></td><td>engineering</td><td>Design a test set with positive, negative, boundary, missing-tool and recovery cases, and state what each case proves. Use whenever an artefact's behaviour is claimed rather than o...</td><td>R2</td></tr>
 <tr><td><code>brand-mark-design</code></td><td>graphic-design</td><td>Design a logo, wordmark, monogram, symbol or app icon as a process rather than a guess: brief from brand adjectives, category and cliche research, several one-sentence concepts acr...</td><td>R0-R2</td></tr>
 <tr><td><code>figma-file-structure</code></td><td>graphic-design</td><td>Structure a Figma file so it survives being edited by someone else: check what exists before creating anything, build token foundations first (spacing and radius variables, a two-l...</td><td>R0-R2</td></tr>
+<tr><td><code>isometric-explainer-figures</code></td><td>graphic-design</td><td>Explain a technical idea by building it as a real isometric object in SVG: a test rig, a dial gauge, a pin-tumbler lock, a gantry plotter, with many small precise parts, four-tone ...</td><td>R0-R2</td></tr>
 <tr><td><code>print-layout-as-code</code></td><td>graphic-design</td><td>Lay a poster, flyer, carousel or one-page brand sheet out in HTML and CSS on a 12 by 8 grid, render it to a print-ready PDF with bleed plus PNG previews and automatic layout checks...</td><td>R0-R1</td></tr>
 <tr><td><code>style-direction-registry</code></td><td>graphic-design</td><td>Choose and hold a named visual direction instead of describing one: a registry of roughly fifty style names with the token shape each one implies (colour roles, type scale and weig...</td><td>R0-R2</td></tr>
 <tr><td><code>ui-review-rules</code></td><td>graphic-design</td><td>Review or build an interface against a ranked rule set with anti-patterns, ordered by user impact: accessibility, touch and interaction, performance, style selection, layout and re...</td><td>R0-R2</td></tr>
 <tr><td><code>visual-hierarchy-and-type</code></td><td>graphic-design</td><td>Set hierarchy with a type scale, weight and spacing that survives real content, and check it at small sizes. Covers scale ratios, line length, leading, contrast and print versus sc...</td><td>R0</td></tr>
+<tr><td><code>landing-page-build</code></td><td>marketing</td><td>Build a landing page as one offer for one audience with one primary action: intake in a single batch, structure chosen from the offer and the objections, conversion and copy rules,...</td><td>R0-R2</td></tr>
 <tr><td><code>outreach-drafting</code></td><td>marketing</td><td>Draft a first-contact message that is specific, short and honest: one reason for writing, one piece of evidence you looked, one ask, and no manufactured urgency.</td><td>R2-R3</td></tr>
 <tr><td><code>paste-safe-html-typesetting</code></td><td>marketing</td><td>Turn a Markdown, Word, PDF or plain-text article into HTML that keeps its styling when pasted into an editor that strips CSS (newsletter builders, CMS rich-text fields, social publ...</td><td>R0-R2</td></tr>
 <tr><td><code>directed-short-film</code></td><td>motion-design</td><td>Turn one idea into a short film with sound by deciding movement, light, camera and sound on a one-page direction sheet before any code, building the film as a single file whose eve...</td><td>R0-R1</td></tr>
@@ -101,6 +103,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>deep-research-method</code></td><td>research</td><td>Answer a research question from primary sources with recency checks, disagreement handling and an explicit confidence statement. Use for comparisons, recommendations and any 'what ...</td><td>R1</td></tr>
 <tr><td><code>source-verification</code></td><td>research</td><td>Verify that a source is what it claims to be, current at the version being used, and licensed for the use intended. Use before citing, quoting, bundling or redistributing anything ...</td><td>R1</td></tr>
 <tr><td><code>seo-audit</code></td><td>seo</td><td>Audit a site for the technical and content signals that decide search visibility: crawlability, titles and headings, internal links, structured data, page experience and content-in...</td><td>R1</td></tr>
+<tr><td><code>seo-audit-suite</code></td><td>seo</td><td>Audit a site's search performance in the order that finds real problems: crawl and indexation first, then rendering and Core Web Vitals, then structure and content (intent per page...</td><td>R0-R2</td></tr>
 <tr><td><code>aesthetic-critique</code></td><td>ui-ux-design</td><td>A seven-step protocol for judging whether something looks good, with the vocabulary behind each step: where the eye lands in three seconds, the squint test for three-layer structur...</td><td>R0-R1</td></tr>
 <tr><td><code>design-critique</code></td><td>ui-ux-design</td><td>Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.</td><td>R0-R1</td></tr>
 <tr><td><code>fluid-interface-motion</code></td><td>ui-ux-design</td><td>The layer under "should this animate at all": feedback on pointer-down, 1:1 direct manipulation, springs described as damping ratio and response, velocity handoff and momentum proj...</td><td>R0-R1</td></tr>
@@ -115,6 +118,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>reference-informed-design</code></td><td>web-development</td><td>Build a site that takes structure, pacing and craft lessons from references you have the right to study, without copying protected layout, copy, code or assets. Use when a brief sa...</td><td>R1-R2</td></tr>
 <tr><td><code>responsive-qa</code></td><td>web-development</td><td>Verify a page at real breakpoints, with real content, on the states that usually break: long text, empty states, images missing, keyboard-only use and slow load. Use before deliver...</td><td>R1-R2</td></tr>
 <tr><td><code>video-synced-product-state</code></td><td>web-development</td><td>Let the hero film drive the product instead of a scroll trigger: a timestamp table maps points in the video to products, a requestAnimationFrame reader of the video's current time ...</td><td>R0-R1</td></tr>
+<tr><td><code>antialgorithm</code></td><td>writing</td><td>Stop the safe, average choice that comes first. Name the default in one line, then move away from it using what is specific to this case: the project, its world, its constraints, i...</td><td>R0-R1</td></tr>
 <tr><td><code>clear-writing</code></td><td>writing</td><td>Write plainly and specifically: short words, concrete nouns, one idea per paragraph, and the removal of the patterns that make text read as machine-written.</td><td>R0</td></tr>
 <tr><td><code>prompt-design</code></td><td>writing</td><td>Write a prompt that specifies role, task, inputs, constraints, output shape and what to do when information is missing, then test it against a hard case.</td><td>R0</td></tr>
 </table>
@@ -438,6 +442,14 @@ li { margin: 0 0 .8mm; }
 <div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
 </div>
 <div class="skill">
+<h3>isometric-explainer-figures <span class="tag">R0-R2</span></h3>
+<p class="small">skills/graphic-design/isometric-explainer-figures/SKILL.md</p>
+<p>Explain a technical idea by building it as a real isometric object in SVG: a test rig, a dial gauge, a pin-tumbler lock, a gantry plotter, with many small precise parts, four-tone shading, correct painter's order, a framed card with title, hint and live readout, and calm eased motion. Use for an explanatory figure, a technical illustration for docs or a landing page, an interactive explainer, or a drawing that shows how a system or algorithm works.</p>
+<p class="small"><b>What is inside:</b> 533 words; sections: The mapping, Building it, Verification, Output, Limits; test cases: none; limits file: yes.</p>
+<p class="small"><b>Requires:</b> visual-hierarchy-and-type</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
 <h3>print-layout-as-code <span class="tag">R0-R1</span></h3>
 <p class="small">skills/graphic-design/print-layout-as-code/SKILL.md</p>
 <p>Lay a poster, flyer, carousel or one-page brand sheet out in HTML and CSS on a 12 by 8 grid, render it to a print-ready PDF with bleed plus PNG previews and automatic layout checks, build colour in OKLCH and check contrast, dither or halftone images for print, and run a preflight for bleed, resolution at placed size, embedded fonts, ink coverage and hairlines. Use for any still graphic that must look designed rather than templated, with no desktop design application.</p>
@@ -472,6 +484,13 @@ li { margin: 0 0 .8mm; }
 <p><b>Limits that matter before you start</b></p><ul><li>Font licences matter; check before embedding</li><li>A scale is a constraint, not a guarantee of taste</li></ul>
 </div>
 <h2>marketing</h2>
+<div class="skill">
+<h3>landing-page-build <span class="tag">R0-R2</span></h3>
+<p class="small">skills/marketing/landing-page-build/SKILL.md</p>
+<p>Build a landing page as one offer for one audience with one primary action: intake in a single batch, structure chosen from the offer and the objections, conversion and copy rules, build order, then states and a pre-ship check. Use when building or rewriting a landing page, marketing page, product page or hero section, when a page gets traffic but no conversions, or when a page has to be reviewed for conversion rather than for looks.</p>
+<p class="small"><b>What is inside:</b> 589 words; sections: 1. Intake, in one batch, 2. Structure from the offer and the objections, 3. Copy, 4. Conversion rules, 5. Real content, not placeholders, 6. States, 7. Before shipping, What this skill deliberately does not fix; test cases: none; limits file: yes.</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
 <div class="skill">
 <h3>outreach-drafting <span class="tag">R2-R3</span></h3>
 <p class="small">skills/marketing/outreach-drafting/SKILL.md</p>
@@ -641,6 +660,14 @@ li { margin: 0 0 .8mm; }
 <p><b>Limits that matter before you start</b></p><ul><li>Search algorithms are not public; no one can guarantee position</li><li>Do not recommend tactics that violate search engine guidelines</li></ul>
 <p class="small"><b>Requires:</b> deep-research-method</p>
 </div>
+<div class="skill">
+<h3>seo-audit-suite <span class="tag">R0-R2</span></h3>
+<p class="small">skills/seo/seo-audit-suite/SKILL.md</p>
+<p>Audit a site's search performance in the order that finds real problems: crawl and indexation first, then rendering and Core Web Vitals, then structure and content (intent per page, clusters, internal linking, briefs), then authority, then the specialist surfaces (local, e-commerce, hreflang and international, Bing, images), then AI-search citability, then drift monitoring. Every finding carries evidence from the live site, and anything that could not be checked is reported as skipped rather than passed. Use when auditing SEO, diagnosing an indexing or ranking problem, planning content clusters, or setting up recurring checks.</p>
+<p class="small"><b>What is inside:</b> 450 words; sections: The order, The evidence rule, How to run it, Limits; test cases: none; limits file: yes.</p>
+<p class="small"><b>Requires:</b> modern-web-platform</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
 <h2>ui-ux-design</h2>
 <div class="skill">
 <h3>aesthetic-critique <span class="tag">R0-R1</span></h3>
@@ -781,6 +808,12 @@ li { margin: 0 0 .8mm; }
 <p class="small"><b>Requires:</b> responsive-qa</p>
 </div>
 <h2>writing</h2>
+<div class="skill">
+<h3>antialgorithm <span class="tag">R0-R1</span></h3>
+<p class="small">skills/writing/antialgorithm/SKILL.md</p>
+<p>Stop the safe, average choice that comes first. Name the default in one line, then move away from it using what is specific to this case: the project, its world, its constraints, its audience, its odd details. Covers ideas, names, story, visual style, colour, layout, interface design, composition, slogans, titles and creative copy. Use when a creative choice is still open, or when the work has come back generic, safe, boring or typical.</p>
+<p class="small"><b>What is inside:</b> 627 words; sections: The rule, Two guardrails, Where the start point comes from, Using a place, For text, When not to use it, Order of work; test cases: none; limits file: yes.</p>
+</div>
 <div class="skill">
 <h3>clear-writing <span class="tag">R0</span></h3>
 <p class="small">skills/writing/clear-writing/SKILL.md</p>
