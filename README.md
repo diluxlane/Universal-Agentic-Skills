@@ -33,10 +33,10 @@ skills/
   universal-master/        one controller: mode, routing, verification, report
     controllers/           twenty functional controllers
   orchestration/ reasoning/ research/ engineering/ web-development/
-  ui-ux-design/ graphic-design/ motion-design/ video-production/
+  ui-ux-design/ graphic-design/ motion-design/ video-production/ 3d-cad/
   writing/ marketing/ seo/ data-analysis/ computer-use/
   accessibility/ defensive-security/ quality-assurance/
-knowledge/                 twelve knowledge modules (reference, not procedure)
+knowledge/                 fifteen knowledge modules (reference, not procedure)
 tools/catalog.md           external tools as links only, nothing bundled
 registry/                  machine-readable index, sources, dependencies, compatibility
 workflows/                 worked multi-skill compositions
@@ -59,18 +59,19 @@ Simple requests must not trigger the full loop. A one-line question gets a one-l
 | Reasoning | evidence-verification |
 | Research | deep-research-method, source-verification |
 | Engineering | code-review-and-audit, test-design, release-readiness, repo-quality-checklist |
-| Web development | responsive-qa, modern-web-platform, reference-informed-design, animation-toolkit |
-| UI/UX design | ux-heuristics-audit, design-critique |
-| Graphic design | visual-hierarchy-and-type |
+| Web development | responsive-qa, modern-web-platform, reference-informed-design, animation-toolkit, video-synced-product-state |
+| UI/UX design | ux-heuristics-audit, design-critique, aesthetic-critique, fluid-interface-motion |
+| Graphic design | visual-hierarchy-and-type, print-layout-as-code |
 | Accessibility | accessibility-contrast-check, accessibility-audit |
-| Motion design | motion-spec-and-measure, storyboard-first-motion |
-| Video production | edit-pacing-and-captions, media-rights-and-sourcing |
+| Motion design | motion-spec-and-measure, storyboard-first-motion, motion-principles, directed-short-film |
+| Video production | edit-pacing-and-captions, media-rights-and-sourcing, caption-and-audio-craft |
 | Writing | clear-writing, prompt-design |
 | SEO | seo-audit |
 | Marketing | outreach-drafting |
 | Data analysis | csv-data-quality |
-| Computer use | human-paced-computer-use |
-| Defensive security | permission-and-secret-hygiene |
+| Computer use | human-paced-computer-use, supervised-desktop-control, voice-desktop-agent |
+| Defensive security | permission-and-secret-hygiene, source-first-security-audit |
+| 3D and CAD | photos-to-3d-reconstruction |
 | Quality assurance | evaluation-and-maturity |
 
 Each skill lists its own triggers and exclusions in `registry/skills.json`.

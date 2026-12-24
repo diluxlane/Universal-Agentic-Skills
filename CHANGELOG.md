@@ -2,6 +2,23 @@
 
 All notable changes to this project are recorded here. The format follows Keep a Changelog; versioning follows Semantic Versioning once a licence and a first release exist.
 
+## [1.1.0] - 2026-12-24
+
+### Added
+
+- Eleven domain skills closing the gap since the 2026-12-13 sync, each with references, test cases and limits: `supervised-desktop-control` and `voice-desktop-agent` (computer use), `video-synced-product-state` (web development), `aesthetic-critique` and `fluid-interface-motion` (UI/UX design), `print-layout-as-code` (graphic design), `motion-principles` and `directed-short-film` (motion design), `caption-and-audio-craft` (video production), `source-first-security-audit` (defensive security) and `photos-to-3d-reconstruction` (3D and CAD, a new domain).
+- `registry/skills.json` grows from 54 to 65 entries; `registry/sources.json` from 43 to 54 sources, each with a licence and a usage decision.
+
+### Changed
+
+- `README.md` catalogue and `docs/maturity.md` counts corrected: fifteen knowledge modules, 44 domain skills. The previous text still said twelve and 33.
+- New sources are cited only; nothing from them is bundled. Two of them state no licence (a reference website and a supplied skill package) and are described in original words with no files copied.
+
+### Known gaps
+
+- No host compatibility verified.
+- The new skills are L2: structurally validated and self-checked, not independently run against real fixtures.
+
 ## [1.0.0] - 2026-12-12
 
 ### Changed
