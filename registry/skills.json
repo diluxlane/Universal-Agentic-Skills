@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 70,
+  "count": 71,
   "skills": [
     {
       "id": "master-adaptive-execution",
@@ -2995,6 +2995,58 @@
       "version": "1.0.0",
       "source_ids": [
         "src-059"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "interaction-laws",
+      "path": "skills/ui-ux-design/interaction-laws/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "The laws that settle interaction decisions, with the number behind each, and the patterns they govern, including state-machine modelling.",
+      "triggers": [
+        "interaction law",
+        "Fitts",
+        "Hick",
+        "Miller",
+        "Doherty",
+        "Jakob",
+        "Tesler",
+        "state machine",
+        "target size",
+        "response time",
+        "options on screen"
+      ],
+      "exclusions": [
+        "visual system values",
+        "motion tokens",
+        "usability sessions"
+      ],
+      "requires": [
+        "ux-heuristics-audit"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "none"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the interaction and its platform"
+      ],
+      "outputs": [
+        "specified behaviour",
+        "state machine"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-060"
       ],
       "eval_ids": [],
       "compatibility_targets": [
