@@ -2,6 +2,29 @@
 
 All notable changes to this project are recorded here. The format follows Keep a Changelog; versioning follows Semantic Versioning once a licence and a first release exist.
 
+## [1.4.0] - 2026-12-24
+
+### Added
+
+- Four domain skills from the same source batch, rewritten and re-scoped: `isometric-explainer-figures` (graphic design), `antialgorithm` (writing), `seo-audit-suite` (SEO) and `landing-page-build` (marketing).
+- `registry/skills.json` grows from 72 to 76 entries; `registry/sources.json` from 61 to 64 sources.
+
+### Changed
+
+- The router shortlist is now seven entries instead of six. With the library at 72 skills the six-slot shortlist was dropping a more specific skill on existing cases, and the top-five recall floor in the test suite could no longer be held. At seven slots the floor holds at 13 of 26 with the router change alone. The floor itself is unchanged.
+- Two request-language cues added to `responsive-qa` (a landing page on a phone, an order button on a phone), which is where those requests actually belong.
+- `README.md` catalogue and `docs/maturity.md` counts updated to 55 domain skills; usage guide regenerated.
+
+### Notes on the filter
+
+- Still held in the private library and not published: a marketing operations set, a paid-media system, a Blender automation package, an engineering lifecycle set, a frontend craft system and a taste/copy skill. Each is either third-party software to install, a corpus we should not republish, or overlaps skills already here.
+- No source's assets, examples, checklists or partner integrations are bundled.
+
+### Known gaps
+
+- The new skills are L2: structurally validated and self-checked, not independently run against real fixtures.
+- No host compatibility verified.
+
 ## [1.3.0] - 2026-12-24
 
 ### Added
