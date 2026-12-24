@@ -69,5 +69,6 @@ Motion is a language with grammar. This skill gives the vocabulary to say what a
 
 - iart-ai/motion-skills — https://github.com/iart-ai/motion-skills — MIT; easing, duration, stagger, anticipation, beat-sync and diagnosis guidance read 2026-12-22.
 - Material Design motion guidance — https://m3.material.io/styles/motion/overview — duration and easing families.
+- LottieFiles motion-design-skill — https://github.com/LottieFiles/motion-design-skill — MIT; motion personalities, the twelve principles adapted for UI, emotion mapping and choreography, folded into `references/personality-and-disney.md` (read 2026-12-24).
 
-See `references/` for the diagnosis table, and `LIMITS.md` for scope and change history.
+See `references/diagnosis.md` for the diagnosis table, `references/personality-and-disney.md` for motion personality, the twelve principles adapted for UI and the choreography roles, and `LIMITS.md` for scope and change history.
