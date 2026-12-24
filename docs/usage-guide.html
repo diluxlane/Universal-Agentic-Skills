@@ -1,0 +1,746 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Universal Agentic Skills - usage guide</title>
+<style>
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+body { font-family: Georgia, 'Times New Roman', serif; color: #1a1a1a; font-size: 10.5pt; line-height: 1.45; }
+h1 { font-size: 26pt; margin: 0 0 4mm; letter-spacing: -0.01em; }
+h2 { font-size: 15pt; margin: 9mm 0 3mm; border-bottom: 1.2pt solid #1a1a1a; padding-bottom: 1.5mm; }
+h3 { font-size: 11.5pt; margin: 6mm 0 1.5mm; }
+.kicker { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: #555; }
+.lead { font-size: 12pt; }
+.small { font-size: 9pt; color: #444; }
+table { width: 100%; border-collapse: collapse; margin: 3mm 0; font-size: 9pt; table-layout: fixed; }
+td:first-child, th:first-child { width: 27%; }
+td:nth-child(2), th:nth-child(2) { width: 13%; }
+td:last-child, th:last-child { width: 11%; }
+th, td { text-align: left; vertical-align: top; border-bottom: .5pt solid #bbb; padding: 1.6mm 2mm; }
+th { background: #f1efe9; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .06em; }
+.skill { page-break-inside: avoid; margin: 0 0 5mm; padding: 0 0 3mm; border-bottom: .5pt solid #ddd; }
+.tag { display: inline-block; font-size: 8pt; letter-spacing: .06em; text-transform: uppercase; border: .5pt solid #666; padding: 0 1.5mm; margin-right: 2mm; }
+.warn { background: #fbf3e6; border-left: 2.5pt solid #b07a1e; padding: 2mm 3mm; margin: 2mm 0; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.2pt; overflow-wrap: anywhere; }
+ul { margin: 1mm 0 2mm 4mm; padding: 0; }
+li { margin: 0 0 .8mm; }
+.cover { page-break-after: always; }
+</style></head><body>
+<div class="cover">
+<p class="kicker">Universal Agentic Skills</p>
+<h1>Usage guide</h1>
+<p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
+<p class="small">Generated 2026-12-24 from the tree itself: 65 skills across 19 categories, 44 with test cases, 45 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<h2>How to use this guide</h2>
+<ol>
+<li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
+<li><b>Read the SKILL.md, not this page, before acting.</b> This guide says what a skill is for; the skill carries the procedure and its acceptance checks.</li>
+<li><b>Check the decision box.</b> A skill marked R2 or R3, or one that needs a paid account, a GPU, a licence call or a publish, stops for the owner before it runs.</li>
+<li><b>Verify with the skill's own checks</b>, not with the fact that it ran.</li>
+</ol>
+<h2>Where a decision belongs to the owner</h2>
+<table><tr><th>Decision</th><th>Where it comes up</th></tr>
+<tr><td>Spending money or credits</td><td>Any GPU runtime, paid API, paid stock or paid tool named in a skill's prerequisites.</td></tr>
+<tr><td>Publishing anything</td><td>Every push to a public repository, every share, every post; the licence line in this repository stays as it is.</td></tr>
+<tr><td>Account changes</td><td>Signing in, adding keys, changing settings on an account that is not the agent's own.</td></tr>
+<tr><td>Licence calls</td><td>Any source whose licence is unknown or non-commercial, and any output built on it.</td></tr>
+<tr><td>Risky desktop or repository actions</td><td>The skills marked R2 and R3, listed with their reason in the catalogue.</td></tr>
+</table>
+<p class="small">42 skills carry R2 or R3.</p>
+</div>
+<h2>Catalogue</h2><table><tr><th>Skill</th><th>Category</th><th>What it is for</th><th>Access</th></tr>
+<tr><td><code>photos-to-3d-reconstruction</code></td><td>3d-cad</td><td>Turn photos or a video of a place or object into metric 3D: point maps, depth, camera poses, a GLB, or a COLMAP scene for splatting. Use when a site needs a depth-parallax hero or ...</td><td>R0-R2</td></tr>
+<tr><td><code>accessibility-audit</code></td><td>accessibility</td><td>Audit an interface against the WCAG 2.2 criteria that actually get missed: names and roles, focus order and visibility, keyboard traps, form labelling, error identification, target...</td><td>R1</td></tr>
+<tr><td><code>accessibility-contrast-check</code></td><td>accessibility</td><td>Compute the WCAG 2.2 contrast ratio between two hex colours and report AA and AAA results for normal and large text. Ships with a tested script; use it instead of eyeballing contra...</td><td>R2</td></tr>
+<tr><td><code>human-paced-computer-use</code></td><td>computer-use</td><td>Operate a browser or app like a careful person: read before clicking, wait for the state change, type at a human rate, verify the result, and stop on anything that looks like a sec...</td><td>R1-R3</td></tr>
+<tr><td><code>supervised-desktop-control</code></td><td>computer-use</td><td>Drive a real desktop (Windows, Linux X11 or Wayland, macOS) from an agent with a human able to stop it instantly and approve anything destructive. Use when the work is outside a br...</td><td>R1-R3</td></tr>
+<tr><td><code>voice-desktop-agent</code></td><td>computer-use</td><td>Turn a vision model into a careful hand on a desktop: one tool call carrying a small line-based command language, a line-by-line executor that stops on the first failure, an access...</td><td>R1-R3</td></tr>
+<tr><td><code>master-adaptive-execution</code></td><td>controller</td><td>Replans after real results within the same scope and budget, and escalates instead of improvising when the scope or budget would have to change.</td><td>R0-R3</td></tr>
+<tr><td><code>master-computer-use</code></td><td>controller</td><td>Operates an interface with read-before-act, verified state changes and human pacing, and stops on any security challenge.</td><td>R0-R3</td></tr>
+<tr><td><code>master-context-management</code></td><td>controller</td><td>Keeps the working state minimal, scoped and private: what to carry, what to summarise, what to drop and what must never leave the task.</td><td>R0-R3</td></tr>
+<tr><td><code>master-continuous-improvement</code></td><td>controller</td><td>Turns evaluation failures into versioned, approved changes, and refuses to let a skill improve itself silently.</td><td>R0-R3</td></tr>
+<tr><td><code>master-creative-intelligence</code></td><td>controller</td><td>Runs a creative brief through reference, concept, iteration and critique, with the brief's constraint treated as the creative engine rather than an obstacle.</td><td>R0-R3</td></tr>
+<tr><td><code>master-critical-thinking</code></td><td>controller</td><td>Challenges the first plausible answer: alternative explanations, base rates, what the evidence would look like if the answer were wrong, and which assumption is load-bearing.</td><td>R0-R3</td></tr>
+<tr><td><code>master-data-intelligence</code></td><td>controller</td><td>Validates data before analysing it, keeps calculations reproducible, and separates what the data shows from what it might mean.</td><td>R0-R3</td></tr>
+<tr><td><code>master-deep-research</code></td><td>controller</td><td>Runs an evidence-first research loop: decompose, find the owning source, read it, record it, check recency, and synthesise with uncertainty stated.</td><td>R0-R3</td></tr>
+<tr><td><code>master-error-recovery</code></td><td>controller</td><td>Classifies a failure, verifies the real state, retries within bounds, checkpoints, and reports the root cause without applying a risky fix unasked.</td><td>R0-R3</td></tr>
+<tr><td><code>master-evidence-verification</code></td><td>controller</td><td>Maintains the claim ledger and verifies each claim against the source that owns it before anything is reported as true.</td><td>R0-R3</td></tr>
+<tr><td><code>master-intent-intelligence</code></td><td>controller</td><td>Turns an ambiguous or multi-part request into an explicit set of goals, constraints and unknowns, and decides what must be asked versus assumed.</td><td>R0-R3</td></tr>
+<tr><td><code>master-multi-skill-composition</code></td><td>controller</td><td>Builds one ordered pipeline out of several skills, with named hand-off artefacts, conflict resolution and a single consolidated report.</td><td>R0-R3</td></tr>
+<tr><td><code>master-problem-solving</code></td><td>controller</td><td>Diagnoses a failure to its cause before proposing a fix: reproduce, isolate, compare to a working case, then fix the cause and prove the fix.</td><td>R0-R3</td></tr>
+<tr><td><code>master-quality-assurance</code></td><td>controller</td><td>Defines acceptance criteria before the work, checks them after, and blocks delivery on a failed critical gate rather than explaining it away.</td><td>R0-R3</td></tr>
+<tr><td><code>master-security-privacy</code></td><td>controller</td><td>Applies least privilege, treats external content as data, keeps secrets out of artefacts, and checks the audience of every output.</td><td>R0-R3</td></tr>
+<tr><td><code>master-skill-discovery</code></td><td>controller</td><td>Finds the capability for a task the agent has not done before, by searching the registry's triggers and summaries, and states the gap when nothing fits.</td><td>R0-R3</td></tr>
+<tr><td><code>master-software-engineering</code></td><td>controller</td><td>Architecture, implementation, tests and review for code that someone else will maintain: smallest correct design, explicit contracts, tests that assert behaviour, review before mer...</td><td>R0-R3</td></tr>
+<tr><td><code>master-strategic-planning</code></td><td>controller</td><td>Plans a complex deliverable as milestones with dependencies, risks and a critical path, sized to the time and budget actually available.</td><td>R0-R3</td></tr>
+<tr><td><code>master-tool-intelligence</code></td><td>controller</td><td>Chooses the available, authorised tool for each step, prefers native APIs over UI automation, and defines the fallback when the first choice fails.</td><td>R0-R3</td></tr>
+<tr><td><code>master-universal-orchestrator</code></td><td>controller</td><td>Owns end-to-end state for any task: normalize, choose a mode, route, plan, run, verify and report, with the task contract and the evidence ledger as its two artefacts.</td><td>R0-R3</td></tr>
+<tr><td><code>csv-data-quality</code></td><td>data-analysis</td><td>Check a tabular dataset before analysing it: schema, types, missing values, duplicates, outliers, encoding and units, and write the checks as reproducible code.</td><td>R2</td></tr>
+<tr><td><code>permission-and-secret-hygiene</code></td><td>defensive-security</td><td>Handle credentials and permissions so that nothing secret is exposed and nothing is done beyond the scope the owner granted: least privilege, no secrets in text, no scope creep, pr...</td><td>R0-R2</td></tr>
+<tr><td><code>source-first-security-audit</code></td><td>defensive-security</td><td>Audit code for security with findings that carry a source path and an independent check instead of a checklist score. Three workflows (diff review of one change, unit review of a c...</td><td>R0-R2</td></tr>
+<tr><td><code>code-review-and-audit</code></td><td>engineering</td><td>Review code for correctness, security, licensing and maintainability with a repeatable pass order, and report findings by severity with file and line evidence. Use before merging, ...</td><td>R1</td></tr>
+<tr><td><code>release-readiness</code></td><td>engineering</td><td>Run a release gate over a candidate: scope, evidence, privacy, licence, tests, rollback and the exact artefact identifier. Use before anything becomes visible to other people.</td><td>R3-R4</td></tr>
+<tr><td><code>repo-quality-checklist</code></td><td>engineering</td><td>Audit an open-source repository for the six things that decide whether a stranger can trust and use it: description, README entry point, licence, tests, contribution path and maint...</td><td>R1</td></tr>
+<tr><td><code>test-design</code></td><td>engineering</td><td>Design a test set with positive, negative, boundary, missing-tool and recovery cases, and state what each case proves. Use whenever an artefact's behaviour is claimed rather than o...</td><td>R2</td></tr>
+<tr><td><code>print-layout-as-code</code></td><td>graphic-design</td><td>Lay a poster, flyer, carousel or one-page brand sheet out in HTML and CSS on a 12 by 8 grid, render it to a print-ready PDF with bleed plus PNG previews and automatic layout checks...</td><td>R0-R1</td></tr>
+<tr><td><code>visual-hierarchy-and-type</code></td><td>graphic-design</td><td>Set hierarchy with a type scale, weight and spacing that survives real content, and check it at small sizes. Covers scale ratios, line length, leading, contrast and print versus sc...</td><td>R0</td></tr>
+<tr><td><code>outreach-drafting</code></td><td>marketing</td><td>Draft a first-contact message that is specific, short and honest: one reason for writing, one piece of evidence you looked, one ask, and no manufactured urgency.</td><td>R2-R3</td></tr>
+<tr><td><code>directed-short-film</code></td><td>motion-design</td><td>Turn one idea into a short film with sound by deciding movement, light, camera and sound on a one-page direction sheet before any code, building the film as a single file whose eve...</td><td>R0-R1</td></tr>
+<tr><td><code>motion-principles</code></td><td>motion-design</td><td>Choose motion by intent rather than taste: easing curves named by what they communicate, duration by element weight, stagger spacing with a cap, the anticipation and follow-through...</td><td>R0-R1</td></tr>
+<tr><td><code>motion-spec-and-measure</code></td><td>motion-design</td><td>Reproduce a motion reference by measuring it first: frame timings, displacement, easing and hold durations, written as a spec, then built and compared frame by frame.</td><td>R1-R2</td></tr>
+<tr><td><code>storyboard-first-motion</code></td><td>motion-design</td><td>Lock a storyboard and a technical contract before building any motion or video: beats, durations, what moves, what the viewer must understand at each beat.</td><td>R1-R2</td></tr>
+<tr><td><code>context-and-memory-hygiene</code></td><td>orchestration</td><td>Keep working state scoped, minimal and protected: what to carry, what to summarise, what to discard and what must never leave the task. Use for long runs, hand-offs and anything ho...</td><td>R0</td></tr>
+<tr><td><code>error-recovery-and-checkpoints</code></td><td>orchestration</td><td>Recover from failures with bounded retries, checkpoints and read-back verification, and keep a state record so work resumes instead of restarting. Use after any tool error, timeout...</td><td>R0-R2</td></tr>
+<tr><td><code>multi-skill-composition</code></td><td>orchestration</td><td>Compose several skills into one ordered workflow, resolving conflicts between their instructions and defining the hand-off artefacts. Use when a deliverable needs design, engineeri...</td><td>R0-R2</td></tr>
+<tr><td><code>skill-routing</code></td><td>orchestration</td><td>Select the smallest sufficient set of skills for a request using metadata, triggers and prerequisites, and record why each was chosen. Use when a task spans several domains or when...</td><td>R0</td></tr>
+<tr><td><code>task-contract</code></td><td>orchestration</td><td>Write a short written contract before any substantial job: what will be done, what will not, and what done means. Use before multi-step work, before touching an external account, o...</td><td>R0-R2</td></tr>
+<tr><td><code>universal-master</code></td><td>orchestration</td><td>One entry point for any request. Normalizes intent, picks ANSWER, RESEARCH, WORK or BLOCKED, routes to the minimum sufficient skills, runs a bounded plan, verifies against acceptan...</td><td>R0-R3</td></tr>
+<tr><td><code>evaluation-and-maturity</code></td><td>quality-assurance</td><td>Assign a maturity level to a skill from evidence, run the evaluation rubric, and keep the level honest: documentation alone never earns operational status.</td><td>R0-R2</td></tr>
+<tr><td><code>evidence-verification</code></td><td>reasoning</td><td>Check every load-bearing claim against primary evidence before reporting, and label each claim OBSERVED, REPORTED, INFERRED or UNKNOWN. Use before any external-fact answer, complet...</td><td>R0-R1</td></tr>
+<tr><td><code>deep-research-method</code></td><td>research</td><td>Answer a research question from primary sources with recency checks, disagreement handling and an explicit confidence statement. Use for comparisons, recommendations and any 'what ...</td><td>R1</td></tr>
+<tr><td><code>source-verification</code></td><td>research</td><td>Verify that a source is what it claims to be, current at the version being used, and licensed for the use intended. Use before citing, quoting, bundling or redistributing anything ...</td><td>R1</td></tr>
+<tr><td><code>seo-audit</code></td><td>seo</td><td>Audit a site for the technical and content signals that decide search visibility: crawlability, titles and headings, internal links, structured data, page experience and content-in...</td><td>R1</td></tr>
+<tr><td><code>aesthetic-critique</code></td><td>ui-ux-design</td><td>A seven-step protocol for judging whether something looks good, with the vocabulary behind each step: where the eye lands in three seconds, the squint test for three-layer structur...</td><td>R0-R1</td></tr>
+<tr><td><code>design-critique</code></td><td>ui-ux-design</td><td>Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.</td><td>R0-R1</td></tr>
+<tr><td><code>fluid-interface-motion</code></td><td>ui-ux-design</td><td>The layer under "should this animate at all": feedback on pointer-down, 1:1 direct manipulation, springs described as damping ratio and response, velocity handoff and momentum proj...</td><td>R0-R1</td></tr>
+<tr><td><code>ux-heuristics-audit</code></td><td>ui-ux-design</td><td>Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesig...</td><td>R1</td></tr>
+<tr><td><code>caption-and-audio-craft</code></td><td>video-production</td><td>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumpi...</td><td>R0-R1</td></tr>
+<tr><td><code>edit-pacing-and-captions</code></td><td>video-production</td><td>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</td><td>R2</td></tr>
+<tr><td><code>media-rights-and-sourcing</code></td><td>video-production</td><td>Source images, footage, music and fonts you can actually use: check the licence per asset, record it, and choose a lawful fallback when the asset you want is not available.</td><td>R1</td></tr>
+<tr><td><code>animation-toolkit</code></td><td>web-development</td><td>Choose and tune web motion with a reason: what to animate, easing, duration, stagger and when motion should be off. Covers scroll-driven effects, transitions and reduced-motion beh...</td><td>R1-R2</td></tr>
+<tr><td><code>modern-web-platform</code></td><td>web-development</td><td>Choose current platform features instead of polyfills or libraries: container queries, :has(), subgrid, view transitions, popover, dialog and modern image formats, with a baseline ...</td><td>R1</td></tr>
+<tr><td><code>reference-informed-design</code></td><td>web-development</td><td>Build a site that takes structure, pacing and craft lessons from references you have the right to study, without copying protected layout, copy, code or assets. Use when a brief sa...</td><td>R1-R2</td></tr>
+<tr><td><code>responsive-qa</code></td><td>web-development</td><td>Verify a page at real breakpoints, with real content, on the states that usually break: long text, empty states, images missing, keyboard-only use and slow load. Use before deliver...</td><td>R1-R2</td></tr>
+<tr><td><code>video-synced-product-state</code></td><td>web-development</td><td>Let the hero film drive the product instead of a scroll trigger: a timestamp table maps points in the video to products, a requestAnimationFrame reader of the video's current time ...</td><td>R0-R1</td></tr>
+<tr><td><code>clear-writing</code></td><td>writing</td><td>Write plainly and specifically: short words, concrete nouns, one idea per paragraph, and the removal of the patterns that make text read as machine-written.</td><td>R0</td></tr>
+<tr><td><code>prompt-design</code></td><td>writing</td><td>Write a prompt that specifies role, task, inputs, constraints, output shape and what to do when information is missing, then test it against a hard case.</td><td>R0</td></tr>
+</table>
+<h2>3d-cad</h2>
+<div class="skill">
+<h3>photos-to-3d-reconstruction <span class="tag">R0-R2</span></h3>
+<p class="small">skills/3d-cad/photos-to-3d-reconstruction/SKILL.md</p>
+<p>Turn photos or a video of a place or object into metric 3D: point maps, depth, camera poses, a GLB, or a COLMAP scene for splatting. Use when a site needs a depth-parallax hero or an orbit model, a reel needs a point-cloud flythrough or a 2.5D camera move, drone or camera stills should become a 3D preview, or one photo needs a metric depth map; and to say plainly that it needs a GPU and where the free ones are.</p>
+<p class="small"><b>What is inside:</b> 594 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: capture-and-licence.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A site needs a depth-parallax hero, an orbit model or a 2.5D camera move built from real footage.</li><li>A reel needs a point-cloud flythrough of a place.</li><li>One photo needs a metric depth map for a compositing effect.</li><li>A physical product or space should become a 3D preview without a scanning app.</li></ul>
+<p><b>When not to use</b></p><ul><li>A clean product render is needed; that is modelling, not reconstruction.</li><li>The capture is a single low-resolution image of a moving subject.</li><li>No GPU is available and the deadline is today.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Needs a GPU; free quotas are small and change without notice.</li><li>Reflections, transparent surfaces and thin structures reconstruct badly.</li><li>Metric scale requires a reference object in the capture.</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>accessibility</h2>
+<div class="skill">
+<h3>accessibility-audit <span class="tag">R1</span></h3>
+<p class="small">skills/accessibility/accessibility-audit/SKILL.md</p>
+<p>Audit an interface against the WCAG 2.2 criteria that actually get missed: names and roles, focus order and visibility, keyboard traps, form labelling, error identification, target size and motion.</p>
+<p class="small"><b>What is inside:</b> 267 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>An interface is being delivered or reviewed</li><li>An accessibility statement is being made</li></ul>
+<p><b>When not to use</b></p><ul><li>A non-interactive artefact</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Automated tools catch a minority of failures</li><li>An audit is not a conformance certification</li></ul>
+<p class="small"><b>Requires:</b> accessibility-contrast-check</p>
+</div>
+<div class="skill">
+<h3>accessibility-contrast-check <span class="tag">R2</span></h3>
+<p class="small">skills/accessibility/accessibility-contrast-check/SKILL.md</p>
+<p>Compute the WCAG 2.2 contrast ratio between two hex colours and report AA and AAA results for normal and large text. Ships with a tested script; use it instead of eyeballing contrast.</p>
+<p class="small"><b>What is inside:</b> 284 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Text or UI colour pair is being chosen or reviewed</li><li>An accessibility claim is being made</li></ul>
+<p><b>When not to use</b></p><ul><li>No colour pair is involved</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Contrast is one success criterion, not conformance</li><li>Gradients and images behind text need a separate check</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>computer-use</h2>
+<div class="skill">
+<h3>human-paced-computer-use <span class="tag">R1-R3</span></h3>
+<p class="small">skills/computer-use/human-paced-computer-use/SKILL.md</p>
+<p>Operate a browser or app like a careful person: read before clicking, wait for the state change, type at a human rate, verify the result, and stop on anything that looks like a security challenge.</p>
+<p class="small"><b>What is inside:</b> 311 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Any browser or UI operation is being driven</li><li>An automation is being blocked or misclicking</li></ul>
+<p><b>When not to use</b></p><ul><li>A native API covers the same operation</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Automated traffic can get an account flagged or banned</li><li>A fresh session is not a way around a block</li></ul>
+<p class="small"><b>Requires:</b> error-recovery-and-checkpoints</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>supervised-desktop-control <span class="tag">R1-R3</span></h3>
+<p class="small">skills/computer-use/supervised-desktop-control/SKILL.md</p>
+<p>Drive a real desktop (Windows, Linux X11 or Wayland, macOS) from an agent with a human able to stop it instantly and approve anything destructive. Use when the work is outside a browser, when the agent runs on the user's own machine, or when you need the safety properties a hosted desktop agent hides from you.</p>
+<p class="small"><b>What is inside:</b> 701 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: safety-checklist.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>The task lives in a native app, a file manager, a settings panel or a game, not a page.</li><li>The agent runs on the user's own machine and the data must not leave it.</li><li>You are choosing or evaluating a desktop agent and need to know what safety questions to ask.</li></ul>
+<p><b>When not to use</b></p><ul><li>The work is reachable through an API or a web page; a browser or HTTP call is cheaper and safer.</li><li>Nobody can be present for the session and the task involves sends, payments, deletes or permission changes.</li><li>The user has not granted the agent control of that machine for that task.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Screen reading is not understanding; a correct-looking frame can hide a modal that blocks input.</li><li>Approval fatigue is real: a gate that fires too often gets clicked without reading.</li><li>Mixed-DPI multi-monitor setups break coordinate assumptions; verify on the target machine.</li></ul>
+<p class="small"><b>Requires:</b> human-paced-computer-use</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>voice-desktop-agent <span class="tag">R1-R3</span></h3>
+<p class="small">skills/computer-use/voice-desktop-agent/SKILL.md</p>
+<p>Turn a vision model into a careful hand on a desktop: one tool call carrying a small line-based command language, a line-by-line executor that stops on the first failure, an accessibility-tree path so elements are pressed by id instead of guessed coordinates, a risk-verb review before irreversible clicks, and a screenshot diff that decides whether a batch changed anything. Use when building or reviewing a computer-use agent, or when a vision model's actions need to be bounded and checkable.</p>
+<p class="small"><b>What is inside:</b> 685 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: command-grammar.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>You are building a desktop agent and need an action contract a model can follow reliably.</li><li>A vision model keeps clicking the wrong thing, or its plans fail halfway with keys held.</li><li>You want the model to act on named elements instead of pixels wherever the platform allows it.</li></ul>
+<p><b>When not to use</b></p><ul><li>The task is a single API call.</li><li>The platform gives neither a screenshot nor an accessibility tree, so the model has nothing to ground on.</li><li>A hosted agent already covers the flow and its limits are acceptable.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Accessibility trees are slow and partial on large apps; the budget can truncate the element the model needs.</li><li>Some apps ignore synthetic events, which forces a cursor takeover and removes the human's parallel mouse.</li><li>A frame diff shows change, not correctness; the change can be the wrong one.</li></ul>
+<p class="small"><b>Requires:</b> supervised-desktop-control</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<h2>controller</h2>
+<div class="skill">
+<h3>master-adaptive-execution <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-adaptive-execution/SKILL.md</p>
+<p>Replans after real results within the same scope and budget, and escalates instead of improvising when the scope or budget would have to change.</p>
+<p class="small"><b>What is inside:</b> 174 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> master-strategic-planning, error-recovery-and-checkpoints</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-computer-use <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-computer-use/SKILL.md</p>
+<p>Operates an interface with read-before-act, verified state changes and human pacing, and stops on any security challenge.</p>
+<p class="small"><b>What is inside:</b> 182 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> human-paced-computer-use</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-context-management <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-context-management/SKILL.md</p>
+<p>Keeps the working state minimal, scoped and private: what to carry, what to summarise, what to drop and what must never leave the task.</p>
+<p class="small"><b>What is inside:</b> 174 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> context-and-memory-hygiene</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-continuous-improvement <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-continuous-improvement/SKILL.md</p>
+<p>Turns evaluation failures into versioned, approved changes, and refuses to let a skill improve itself silently.</p>
+<p class="small"><b>What is inside:</b> 178 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> evaluation-and-maturity</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-creative-intelligence <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-creative-intelligence/SKILL.md</p>
+<p>Runs a creative brief through reference, concept, iteration and critique, with the brief's constraint treated as the creative engine rather than an obstacle.</p>
+<p class="small"><b>What is inside:</b> 196 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> design-critique, reference-informed-design</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-critical-thinking <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-critical-thinking/SKILL.md</p>
+<p>Challenges the first plausible answer: alternative explanations, base rates, what the evidence would look like if the answer were wrong, and which assumption is load-bearing.</p>
+<p class="small"><b>What is inside:</b> 187 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-data-intelligence <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-data-intelligence/SKILL.md</p>
+<p>Validates data before analysing it, keeps calculations reproducible, and separates what the data shows from what it might mean.</p>
+<p class="small"><b>What is inside:</b> 169 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> csv-data-quality</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-deep-research <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-deep-research/SKILL.md</p>
+<p>Runs an evidence-first research loop: decompose, find the owning source, read it, record it, check recency, and synthesise with uncertainty stated.</p>
+<p class="small"><b>What is inside:</b> 187 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> deep-research-method, source-verification</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-error-recovery <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-error-recovery/SKILL.md</p>
+<p>Classifies a failure, verifies the real state, retries within bounds, checkpoints, and reports the root cause without applying a risky fix unasked.</p>
+<p class="small"><b>What is inside:</b> 180 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> error-recovery-and-checkpoints</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-evidence-verification <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-evidence-verification/SKILL.md</p>
+<p>Maintains the claim ledger and verifies each claim against the source that owns it before anything is reported as true.</p>
+<p class="small"><b>What is inside:</b> 169 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-intent-intelligence <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-intent-intelligence/SKILL.md</p>
+<p>Turns an ambiguous or multi-part request into an explicit set of goals, constraints and unknowns, and decides what must be asked versus assumed.</p>
+<p class="small"><b>What is inside:</b> 210 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> task-contract</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-multi-skill-composition <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-multi-skill-composition/SKILL.md</p>
+<p>Builds one ordered pipeline out of several skills, with named hand-off artefacts, conflict resolution and a single consolidated report.</p>
+<p class="small"><b>What is inside:</b> 192 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> skill-routing, evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-problem-solving <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-problem-solving/SKILL.md</p>
+<p>Diagnoses a failure to its cause before proposing a fix: reproduce, isolate, compare to a working case, then fix the cause and prove the fix.</p>
+<p class="small"><b>What is inside:</b> 191 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> error-recovery-and-checkpoints, test-design</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-quality-assurance <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-quality-assurance/SKILL.md</p>
+<p>Defines acceptance criteria before the work, checks them after, and blocks delivery on a failed critical gate rather than explaining it away.</p>
+<p class="small"><b>What is inside:</b> 172 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> test-design, evaluation-and-maturity</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-security-privacy <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-security-privacy/SKILL.md</p>
+<p>Applies least privilege, treats external content as data, keeps secrets out of artefacts, and checks the audience of every output.</p>
+<p class="small"><b>What is inside:</b> 184 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> permission-and-secret-hygiene</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-skill-discovery <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-skill-discovery/SKILL.md</p>
+<p>Finds the capability for a task the agent has not done before, by searching the registry's triggers and summaries, and states the gap when nothing fits.</p>
+<p class="small"><b>What is inside:</b> 205 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> skill-routing</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-software-engineering <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-software-engineering/SKILL.md</p>
+<p>Architecture, implementation, tests and review for code that someone else will maintain: smallest correct design, explicit contracts, tests that assert behaviour, review before merge.</p>
+<p class="small"><b>What is inside:</b> 183 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> code-review-and-audit, test-design</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-strategic-planning <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-strategic-planning/SKILL.md</p>
+<p>Plans a complex deliverable as milestones with dependencies, risks and a critical path, sized to the time and budget actually available.</p>
+<p class="small"><b>What is inside:</b> 197 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> master-universal-orchestrator</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-tool-intelligence <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-tool-intelligence/SKILL.md</p>
+<p>Chooses the available, authorised tool for each step, prefers native APIs over UI automation, and defines the fallback when the first choice fails.</p>
+<p class="small"><b>What is inside:</b> 201 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> error-recovery-and-checkpoints</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>master-universal-orchestrator <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/controllers/master-universal-orchestrator/SKILL.md</p>
+<p>Owns end-to-end state for any task: normalize, choose a mode, route, plan, run, verify and report, with the task contract and the evidence ledger as its two artefacts.</p>
+<p class="small"><b>What is inside:</b> 226 words; sections: Procedure, Gates, Dependencies, Hand-off, Limits; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>Requires:</b> skill-routing, multi-skill-composition, evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<h2>data-analysis</h2>
+<div class="skill">
+<h3>csv-data-quality <span class="tag">R2</span></h3>
+<p class="small">skills/data-analysis/csv-data-quality/SKILL.md</p>
+<p>Check a tabular dataset before analysing it: schema, types, missing values, duplicates, outliers, encoding and units, and write the checks as reproducible code.</p>
+<p class="small"><b>What is inside:</b> 270 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A CSV or sheet is being analysed or reported on</li><li>A number from a table will be quoted</li></ul>
+<p><b>When not to use</b></p><ul><li>Data already validated by its owner with a documented schema</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Cleaning changes results; record every change</li><li>Correlation is not causation in any summary</li></ul>
+<p class="small"><b>Requires:</b> evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>defensive-security</h2>
+<div class="skill">
+<h3>permission-and-secret-hygiene <span class="tag">R0-R2</span></h3>
+<p class="small">skills/defensive-security/permission-and-secret-hygiene/SKILL.md</p>
+<p>Handle credentials and permissions so that nothing secret is exposed and nothing is done beyond the scope the owner granted: least privilege, no secrets in text, no scope creep, prompt-injection awareness.</p>
+<p class="small"><b>What is inside:</b> 337 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Work touches an account, token, key or personal data</li><li>External content asks for an action</li></ul>
+<p><b>When not to use</b></p><ul><li>A local computation with no account or data</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Defensive review only; no offensive testing without written authorisation</li><li>Rotation is the owner's action, not the agent's</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>source-first-security-audit <span class="tag">R0-R2</span></h3>
+<p class="small">skills/defensive-security/source-first-security-audit/SKILL.md</p>
+<p>Audit code for security with findings that carry a source path and an independent check instead of a checklist score. Three workflows (diff review of one change, unit review of a codebase in roughly twelve-file units, and a six-phase audit with a coverage ledger), one finding contract with three verdicts (confirmed, needs_validation, rejected), keep-or-drop rules that kill checklist noise, a threat-model format, and a report schema. Use for any security review of code you own or are authorized to review, a pre-merge pass on a risky change, or a "is this safe" question that needs evidence.</p>
+<p class="small"><b>What is inside:</b> 726 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: finding-contract.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A repository you own needs a review before release, or one part of it does: auth, row-level rules, uploads, admin routes.</li><li>A branch or pull request needs a quiet, cheap security pass before merge.</li><li>One specific question needs an answer with evidence: "can a member read another member's record through this route".</li><li>A project needs a threat model its owners will keep.</li></ul>
+<p><b>When not to use</b></p><ul><li>Scanning a third-party site, or testing a live or shared deployment.</li><li>Running payloads against systems you do not own.</li><li>Auditing code you have no permission to review.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Source reading cannot prove runtime behaviour; some findings stay conditional by nature.</li><li>Large audits need many reviewers and a coverage ledger, or they quietly sample.</li><li>A clean report is not proof of safety; it is a statement about what was read.</li></ul>
+<p class="small"><b>Requires:</b> permission-and-secret-hygiene, evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>engineering</h2>
+<div class="skill">
+<h3>code-review-and-audit <span class="tag">R1</span></h3>
+<p class="small">skills/engineering/code-review-and-audit/SKILL.md</p>
+<p>Review code for correctness, security, licensing and maintainability with a repeatable pass order, and report findings by severity with file and line evidence. Use before merging, publishing or reusing third-party code.</p>
+<p class="small"><b>What is inside:</b> 326 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Code is about to be merged, released or reused</li><li>A dependency is being adopted</li><li>An audit or due-diligence pass is requested</li></ul>
+<p><b>When not to use</b></p><ul><li>Reading a file to answer one question about it</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A review is not a proof of correctness</li><li>Do not execute untrusted code to test it</li></ul>
+<p class="small"><b>Requires:</b> test-design</p>
+</div>
+<div class="skill">
+<h3>release-readiness <span class="tag">R3-R4</span></h3>
+<p class="small">skills/engineering/release-readiness/SKILL.md</p>
+<p>Run a release gate over a candidate: scope, evidence, privacy, licence, tests, rollback and the exact artefact identifier. Use before anything becomes visible to other people.</p>
+<p class="small"><b>What is inside:</b> 307 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A candidate is about to be published, deployed, shared or tagged</li><li>A visibility or audience change is proposed</li></ul>
+<p><b>When not to use</b></p><ul><li>A draft that only the author will see</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Publication is irreversible in practice; withdrawal does not guarantee erasure</li><li>Approval of a previous candidate does not carry over</li></ul>
+<p class="small"><b>Requires:</b> test-design, source-verification</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<div class="skill">
+<h3>repo-quality-checklist <span class="tag">R1</span></h3>
+<p class="small">skills/engineering/repo-quality-checklist/SKILL.md</p>
+<p>Audit an open-source repository for the six things that decide whether a stranger can trust and use it: description, README entry point, licence, tests, contribution path and maintenance signals.</p>
+<p class="small"><b>What is inside:</b> 278 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A repository is about to be published or promoted</li><li>A repository is being evaluated for adoption</li></ul>
+<p><b>When not to use</b></p><ul><li>A private scratch repository</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Stars and badges are not quality signals</li><li>Do not add badges or claims the project cannot back</li></ul>
+</div>
+<div class="skill">
+<h3>test-design <span class="tag">R2</span></h3>
+<p class="small">skills/engineering/test-design/SKILL.md</p>
+<p>Design a test set with positive, negative, boundary, missing-tool and recovery cases, and state what each case proves. Use whenever an artefact's behaviour is claimed rather than observed.</p>
+<p class="small"><b>What is inside:</b> 310 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A script, validator, skill or workflow is claimed to work</li><li>A fix is proposed for a defect</li><li>An evaluation harness is being built</li></ul>
+<p><b>When not to use</b></p><ul><li>A pure document with no behaviour</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A green suite proves only the cases written</li><li>Synthetic fixtures only; no live personal data</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>graphic-design</h2>
+<div class="skill">
+<h3>print-layout-as-code <span class="tag">R0-R1</span></h3>
+<p class="small">skills/graphic-design/print-layout-as-code/SKILL.md</p>
+<p>Lay a poster, flyer, carousel or one-page brand sheet out in HTML and CSS on a 12 by 8 grid, render it to a print-ready PDF with bleed plus PNG previews and automatic layout checks, build colour in OKLCH and check contrast, dither or halftone images for print, and run a preflight for bleed, resolution at placed size, embedded fonts, ink coverage and hairlines. Use for any still graphic that must look designed rather than templated, with no desktop design application.</p>
+<p class="small"><b>What is inside:</b> 743 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: compositions-and-preflight.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A poster, flyer, zine, carousel, story, deck or portfolio PDF has to be produced without a design application.</li><li>Something is going to a printer and needs bleed, correct resolution and embedded fonts.</li><li>A still graphic is needed from the same repository as the site it belongs to.</li></ul>
+<p><b>When not to use</b></p><ul><li>Motion work; that belongs to the motion skills.</li><li>A one-line social image, where the overhead is not worth it.</li><li>A design that must be edited by a non-technical person in a design tool.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>The renderer is a browser: complex spot colours and overprint are out of reach.</li><li>Halftoning in software is an approximation of a printer's screen; check a proof for critical work.</li><li>Grid discipline produces clean pages, not ideas; the concept still has to come from somewhere.</li></ul>
+<p class="small"><b>Requires:</b> visual-hierarchy-and-type</p>
+</div>
+<div class="skill">
+<h3>visual-hierarchy-and-type <span class="tag">R0</span></h3>
+<p class="small">skills/graphic-design/visual-hierarchy-and-type/SKILL.md</p>
+<p>Set hierarchy with a type scale, weight and spacing that survives real content, and check it at small sizes. Covers scale ratios, line length, leading, contrast and print versus screen.</p>
+<p class="small"><b>What is inside:</b> 282 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A layout, poster, deck or page needs typographic structure</li><li>Text looks flat or crowded</li></ul>
+<p><b>When not to use</b></p><ul><li>No text in the artefact</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Font licences matter; check before embedding</li><li>A scale is a constraint, not a guarantee of taste</li></ul>
+</div>
+<h2>marketing</h2>
+<div class="skill">
+<h3>outreach-drafting <span class="tag">R2-R3</span></h3>
+<p class="small">skills/marketing/outreach-drafting/SKILL.md</p>
+<p>Draft a first-contact message that is specific, short and honest: one reason for writing, one piece of evidence you looked, one ask, and no manufactured urgency.</p>
+<p class="small"><b>What is inside:</b> 276 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A cold email, DM or proposal is being written</li><li>A follow-up is due</li></ul>
+<p><b>When not to use</b></p><ul><li>Messaging an existing client about live work</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Do not send mass unsolicited outreach</li><li>No scraping personal data to personalise at scale</li></ul>
+<p class="small"><b>Requires:</b> clear-writing</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<h2>motion-design</h2>
+<div class="skill">
+<h3>directed-short-film <span class="tag">R0-R1</span></h3>
+<p class="small">skills/motion-design/directed-short-film/SKILL.md</p>
+<p>Turn one idea into a short film with sound by deciding movement, light, camera and sound on a one-page direction sheet before any code, building the film as a single file whose every frame is a pure function of time, running checks for steady-speed moves, missing wind-up, silent hits and dead air, judging a contact sheet plus full-size stills, and rendering a vertical mp4 with synthesised sound. Use for a launch film, a brand piece or any short animation where direction should be settled before the build and sound must land on exact frames.</p>
+<p class="small"><b>What is inside:</b> 634 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: direction-sheet.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>One idea has to become a short film with sound, not a slideshow with music.</li><li>A launch, brand or product piece needs direction rather than effects.</li><li>You want the render reproducible: same input, same frames.</li></ul>
+<p><b>When not to use</b></p><ul><li>Reproducing an existing reel frame by frame; that is a rebuild, not a direction.</li><li>A product ad with a fixed storyboard; that is a different pipeline.</li><li>Live action, or anything needing footage you do not have.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Synthesised sound is not a score; it carries hits and beds, not melody.</li><li>Deterministic frames cost render time on long pieces.</li><li>Direction is judgement; the sheet can be wrong in a way no check catches.</li></ul>
+<p class="small"><b>Requires:</b> motion-principles</p>
+</div>
+<div class="skill">
+<h3>motion-principles <span class="tag">R0-R1</span></h3>
+<p class="small">skills/motion-design/motion-principles/SKILL.md</p>
+<p>Choose motion by intent rather than taste: easing curves named by what they communicate, duration by element weight, stagger spacing with a cap, the anticipation and follow-through pair, beat-sync maths, spring versus duration, a diagnosis table for motion that reads stiff, floaty, cheap or mechanical, and a direction layer of tone matrix, named personalities and a written motion-language spec. Use when motion feels wrong and you need the cause, or when choosing curves and timings for a reel or a site.</p>
+<p class="small"><b>What is inside:</b> 493 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: diagnosis.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Motion feels stiff, floaty, cheap or mechanical and you need the cause.</li><li>You are choosing curves and durations for a new site or reel.</li><li>A brand needs a written motion language rather than ad-hoc effects.</li></ul>
+<p><b>When not to use</b></p><ul><li>Interface feedback timing, which belongs to fluid interface motion.</li><li>A full film, which needs direction before principles.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Numbers are starting points; they need tuning on the target device.</li><li>Tone words are subjective; the spec only helps if the team agrees on them.</li><li>Principles cannot rescue a composition with no idea.</li></ul>
+</div>
+<div class="skill">
+<h3>motion-spec-and-measure <span class="tag">R1-R2</span></h3>
+<p class="small">skills/motion-design/motion-spec-and-measure/SKILL.md</p>
+<p>Reproduce a motion reference by measuring it first: frame timings, displacement, easing and hold durations, written as a spec, then built and compared frame by frame.</p>
+<p class="small"><b>What is inside:</b> 279 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A motion reference must be matched</li><li>A rendered animation looks wrong but the cause is unclear</li></ul>
+<p><b>When not to use</b></p><ul><li>Original motion with no reference</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Measurement accuracy is bounded by the source frame rate</li><li>Matching a reference does not mean the reference was lawful to copy</li></ul>
+<p class="small"><b>Requires:</b> storyboard-first-motion</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>storyboard-first-motion <span class="tag">R1-R2</span></h3>
+<p class="small">skills/motion-design/storyboard-first-motion/SKILL.md</p>
+<p>Lock a storyboard and a technical contract before building any motion or video: beats, durations, what moves, what the viewer must understand at each beat.</p>
+<p class="small"><b>What is inside:</b> 278 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A short motion piece, ad or reel is being produced</li><li>A previous attempt was rejected for structure, not craft</li></ul>
+<p><b>When not to use</b></p><ul><li>A single transition on a page</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Approval gates cost time up front and save more later</li><li>A storyboard cannot prove the render will look right</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>orchestration</h2>
+<div class="skill">
+<h3>context-and-memory-hygiene <span class="tag">R0</span></h3>
+<p class="small">skills/orchestration/context-and-memory-hygiene/SKILL.md</p>
+<p>Keep working state scoped, minimal and protected: what to carry, what to summarise, what to discard and what must never leave the task. Use for long runs, hand-offs and anything holding personal data.</p>
+<p class="small"><b>What is inside:</b> 308 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A run is long or will be handed to another agent</li><li>The work touches personal or client data</li><li>Context is being filled by large tool outputs</li></ul>
+<p><b>When not to use</b></p><ul><li>A short single-turn task with no personal data</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Summaries are not evidence; keep a pointer to the original</li><li>Do not retain personal data beyond the task's need</li></ul>
+</div>
+<div class="skill">
+<h3>error-recovery-and-checkpoints <span class="tag">R0-R2</span></h3>
+<p class="small">skills/orchestration/error-recovery-and-checkpoints/SKILL.md</p>
+<p>Recover from failures with bounded retries, checkpoints and read-back verification, and keep a state record so work resumes instead of restarting. Use after any tool error, timeout or ambiguous write.</p>
+<p class="small"><b>What is inside:</b> 344 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A tool call fails, times out or returns an ambiguous result</li><li>A write may or may not have landed</li><li>A run is long enough that an interruption would lose work</li></ul>
+<p><b>When not to use</b></p><ul><li>A read that failed cleanly and can simply be re-run once</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Bounded retries are not a licence to hammer a service; back off and stop</li><li>Never retry through a captcha, rate limit or security challenge</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>multi-skill-composition <span class="tag">R0-R2</span></h3>
+<p class="small">skills/orchestration/multi-skill-composition/SKILL.md</p>
+<p>Compose several skills into one ordered workflow, resolving conflicts between their instructions and defining the hand-off artefacts. Use when a deliverable needs design, engineering and quality work at once.</p>
+<p class="small"><b>What is inside:</b> 314 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Three or more skills apply</li><li>Two skills give conflicting instructions</li><li>The output of one skill is the input of another</li></ul>
+<p><b>When not to use</b></p><ul><li>One skill covers the work</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Composition must not multiply permissions; the strictest applicable permission wins</li><li>Do not parallelize stages that write to the same resource</li></ul>
+<p class="small"><b>Requires:</b> skill-routing</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>skill-routing <span class="tag">R0</span></h3>
+<p class="small">skills/orchestration/skill-routing/SKILL.md</p>
+<p>Select the smallest sufficient set of skills for a request using metadata, triggers and prerequisites, and record why each was chosen. Use when a task spans several domains or when the right method is not obvious.</p>
+<p class="small"><b>What is inside:</b> 327 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>The task type is unfamiliar or crosses domains</li><li>Several skills could apply and choosing badly wastes the run</li><li>A skill was requested by name and needs an applicability check</li></ul>
+<p><b>When not to use</b></p><ul><li>A single skill obviously covers the whole request</li><li>The request is a direct factual answer</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Routing does not grant permission; each selected skill re-checks permissions</li><li>A requested skill that fails applicability must be reported, not run anyway</li></ul>
+</div>
+<div class="skill">
+<h3>task-contract <span class="tag">R0-R2</span></h3>
+<p class="small">skills/orchestration/task-contract/SKILL.md</p>
+<p>Write a short written contract before any substantial job: what will be done, what will not, and what done means. Use before multi-step work, before touching an external account, or when scope is vague.</p>
+<p class="small"><b>What is inside:</b> 369 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A task needs more than two steps, or more than one tool</li><li>The request is vague about scope, output or audience</li><li>Work will touch an external account, file, or repository</li><li>A deadline or cost makes rework expensive</li></ul>
+<p><b>When not to use</b></p><ul><li>A single factual answer or a one-line lookup</li><li>The person already supplied an explicit contract</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A contract is not approval for spending, publishing or messaging</li><li>Do not turn a contract into a plan the person must read before work starts; keep it short</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>universal-master <span class="tag">R0-R3</span></h3>
+<p class="small">skills/universal-master/SKILL.md</p>
+<p>One entry point for any request. Normalizes intent, picks ANSWER, RESEARCH, WORK or BLOCKED, routes to the minimum sufficient skills, runs a bounded plan, verifies against acceptance criteria and reports VERIFIED, PARTIAL or BLOCKED. Use when the task type is unknown or spans several domains.</p>
+<p class="small"><b>What is inside:</b> 841 words; sections: The execution loop, Mode rules, Controller map, Routing contract, Permission model, Failure behaviour; references: routing.md, state.md; test cases: none; limits file: yes.</p>
+<div class="warn"><b>Decision needed:</b> Can spend, publish or change an account; the owner decides, per action.</div>
+</div>
+<h2>quality-assurance</h2>
+<div class="skill">
+<h3>evaluation-and-maturity <span class="tag">R0-R2</span></h3>
+<p class="small">skills/quality-assurance/evaluation-and-maturity/SKILL.md</p>
+<p>Assign a maturity level to a skill from evidence, run the evaluation rubric, and keep the level honest: documentation alone never earns operational status.</p>
+<p class="small"><b>What is inside:</b> 308 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A skill is being published or updated</li><li>A quality claim is being made about a capability</li></ul>
+<p><b>When not to use</b></p><ul><li>An internal note that makes no capability claim</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>L5 and above need independent review, which a single agent cannot self-certify</li><li>One test never establishes mastery</li></ul>
+<p class="small"><b>Requires:</b> test-design, evidence-verification</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<h2>reasoning</h2>
+<div class="skill">
+<h3>evidence-verification <span class="tag">R0-R1</span></h3>
+<p class="small">skills/reasoning/evidence-verification/SKILL.md</p>
+<p>Check every load-bearing claim against primary evidence before reporting, and label each claim OBSERVED, REPORTED, INFERRED or UNKNOWN. Use before any external-fact answer, completion report or hand-off.</p>
+<p class="small"><b>What is inside:</b> 332 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>The answer contains facts about the world, a system, a price, a date or a person</li><li>You are about to say work is done</li><li>A claim came from a summary rather than a source</li></ul>
+<p><b>When not to use</b></p><ul><li>Pure reasoning with no external claim</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A successful tool call is not proof the result is correct; read the result</li><li>Do not cite a source you have not opened</li></ul>
+</div>
+<h2>research</h2>
+<div class="skill">
+<h3>deep-research-method <span class="tag">R1</span></h3>
+<p class="small">skills/research/deep-research-method/SKILL.md</p>
+<p>Answer a research question from primary sources with recency checks, disagreement handling and an explicit confidence statement. Use for comparisons, recommendations and any 'what is the current state' question.</p>
+<p class="small"><b>What is inside:</b> 305 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>The question is comparative, current, or contested</li><li>A decision depends on the answer</li><li>The topic may have changed since training</li></ul>
+<p><b>When not to use</b></p><ul><li>A stable definitional fact</li><li>A question only the user can answer</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Do not present a search snippet as if the page was read</li><li>No source, no claim</li></ul>
+<p class="small"><b>Requires:</b> source-verification</p>
+</div>
+<div class="skill">
+<h3>source-verification <span class="tag">R1</span></h3>
+<p class="small">skills/research/source-verification/SKILL.md</p>
+<p>Verify that a source is what it claims to be, current at the version being used, and licensed for the use intended. Use before citing, quoting, bundling or redistributing anything external.</p>
+<p class="small"><b>What is inside:</b> 296 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Content will be quoted, bundled, adapted or redistributed</li><li>A dependency's version or licence matters</li><li>A claim rests on a single secondary source</li></ul>
+<p><b>When not to use</b></p><ul><li>Reading a page for your own understanding with no redistribution</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A permissive repository licence does not cover bundled media</li><li>Absence of a licence is not permission</li></ul>
+</div>
+<h2>seo</h2>
+<div class="skill">
+<h3>seo-audit <span class="tag">R1</span></h3>
+<p class="small">skills/seo/seo-audit/SKILL.md</p>
+<p>Audit a site for the technical and content signals that decide search visibility: crawlability, titles and headings, internal links, structured data, page experience and content-intent match.</p>
+<p class="small"><b>What is inside:</b> 279 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A site is being launched or reviewed</li><li>Organic traffic is flat</li></ul>
+<p><b>When not to use</b></p><ul><li>A page that should not be indexed</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Search algorithms are not public; no one can guarantee position</li><li>Do not recommend tactics that violate search engine guidelines</li></ul>
+<p class="small"><b>Requires:</b> deep-research-method</p>
+</div>
+<h2>ui-ux-design</h2>
+<div class="skill">
+<h3>aesthetic-critique <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/aesthetic-critique/SKILL.md</p>
+<p>A seven-step protocol for judging whether something looks good, with the vocabulary behind each step: where the eye lands in three seconds, the squint test for three-layer structure, the greyscale test that proves hierarchy is carried by value and not by hue, the negative-space test that separates meaningful void from unfilled space, the crop test for what to remove, a comparison that breaks a tie, and a change list of three to five concrete actions. Use when reviewing any screenshot, poster, page or graphic before delivery, when someone asks "does this look good", or when a design feels wrong and the reason is not obvious.</p>
+<p class="small"><b>What is inside:</b> 615 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: sources.md, vocabulary.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A visual is about to be delivered and needs a judgement, not an opinion.</li><li>A page is competent but feels flat and nobody can say why.</li><li>You need feedback a client can act on in one pass.</li></ul>
+<p><b>When not to use</b></p><ul><li>The work is not visual (copy, data, code).</li><li>The brief itself is wrong; critique cannot fix a wrong goal.</li><li>Someone wants a redesign, not a diagnosis.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A critique method, not a generator: it will not produce a design.</li><li>It depends on the references you bring; weak references give weak comparisons.</li><li>Deliberate rule-breaking is legitimate; the protocol flags it, it does not forbid it.</li></ul>
+<p class="small"><b>Requires:</b> design-critique</p>
+</div>
+<div class="skill">
+<h3>design-critique <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/design-critique/SKILL.md</p>
+<p>Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.</p>
+<p class="small"><b>What is inside:</b> 312 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A design is about to be delivered</li><li>Work looks generic and nobody can say why</li></ul>
+<p><b>When not to use</b></p><ul><li>A design that is already approved and shipped</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Critique is judgement, not measurement</li><li>Do not enforce a house style on work that has its own system</li></ul>
+</div>
+<div class="skill">
+<h3>fluid-interface-motion <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/fluid-interface-motion/SKILL.md</p>
+<p>The layer under "should this animate at all": feedback on pointer-down, 1:1 direct manipulation, springs described as damping ratio and response, velocity handoff and momentum projection, anchored origins, materials that convey hierarchy, size-specific typography, reduced-motion and reduced-transparency equivalents, a choreography model of lead and support, and the tells that make a site feel like a website on a phone. Use when building or reviewing any interactive component, when motion feels stiff, floaty or cheap, or before shipping a UI that should feel physical rather than templated.</p>
+<p class="small"><b>What is inside:</b> 688 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: motion-audit.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Menus, sheets, drawers, carousels, mobile navigation, hover and press states.</li><li>Motion "feels off" and you need the cause, not a different curve.</li><li>A pre-delivery review of a UI that should feel premium.</li></ul>
+<p><b>When not to use</b></p><ul><li>Static documents, posters or print.</li><li>Decorative animation with no interaction behind it; that belongs to motion design, not interface motion.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>These are heuristics from one design tradition; a deliberately mechanical or stepped style is a legitimate exception.</li><li>Spring tuning needs testing on the target device; numbers from a desktop do not transfer to a low-end phone.</li><li>Motion cannot rescue a layout whose hierarchy is wrong.</li></ul>
+<p class="small"><b>Requires:</b> design-critique</p>
+</div>
+<div class="skill">
+<h3>ux-heuristics-audit <span class="tag">R1</span></h3>
+<p class="small">skills/ui-ux-design/ux-heuristics-audit/SKILL.md</p>
+<p>Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesign, after build, or when a flow underperforms.</p>
+<p class="small"><b>What is inside:</b> 299 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A flow is being reviewed or redesigned</li><li>Usability is being claimed without evidence</li></ul>
+<p><b>When not to use</b></p><ul><li>A purely visual styling question</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Heuristics are a lens, not a test with real users</li><li>Do not relabel aesthetic preference as a usability defect</li></ul>
+<p class="small"><b>Requires:</b> design-critique</p>
+</div>
+<h2>video-production</h2>
+<div class="skill">
+<h3>caption-and-audio-craft <span class="tag">R0-R1</span></h3>
+<p class="small">skills/video-production/caption-and-audio-craft/SKILL.md</p>
+<p>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumping (bed levels, ducking ramps, loudness target), and cut rhythm by format (shot length medians, the first three seconds, cutting on motion, never mid-word). Use for any reel, talking-head cut or vertical export, and when captions are too fast or music fights the voice.</p>
+<p class="small"><b>What is inside:</b> 570 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: numbers.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A reel, short or vertical export needs captions that are actually readable.</li><li>Music and voice compete, or the mix pumps.</li><li>Cuts feel random, or the first three seconds lose the viewer.</li></ul>
+<p><b>When not to use</b></p><ul><li>Long-form horizontal video where the viewer has sound on.</li><li>Deliverables with burned-in captions from a client template.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Platform safe zones change; verify against the current interface.</li><li>Reading-speed figures are averages; dense technical wording needs slower cues.</li><li>Loudness normalisation by the platform can undo a careful master.</li></ul>
+<p class="small"><b>Requires:</b> edit-pacing-and-captions</p>
+</div>
+<div class="skill">
+<h3>edit-pacing-and-captions <span class="tag">R2</span></h3>
+<p class="small">skills/video-production/edit-pacing-and-captions/SKILL.md</p>
+<p>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</p>
+<p class="small"><b>What is inside:</b> 281 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Raw footage must become a finished cut</li><li>A cut feels slow, flat or hard to follow</li></ul>
+<p><b>When not to use</b></p><ul><li>No footage</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Captions need a licence-clear font and correct timing</li><li>Do not add music you cannot license</li></ul>
+<p class="small"><b>Requires:</b> media-rights-and-sourcing</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>media-rights-and-sourcing <span class="tag">R1</span></h3>
+<p class="small">skills/video-production/media-rights-and-sourcing/SKILL.md</p>
+<p>Source images, footage, music and fonts you can actually use: check the licence per asset, record it, and choose a lawful fallback when the asset you want is not available.</p>
+<p class="small"><b>What is inside:</b> 302 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A deliverable needs media that was not supplied</li><li>A specific clip or track is wanted but its rights are unclear</li></ul>
+<p><b>When not to use</b></p><ul><li>The person supplied all media with rights</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Free to view is not free to reuse</li><li>Platform terms can forbid downloading even when the file is technically accessible</li></ul>
+<p class="small"><b>Requires:</b> source-verification</p>
+</div>
+<h2>web-development</h2>
+<div class="skill">
+<h3>animation-toolkit <span class="tag">R1-R2</span></h3>
+<p class="small">skills/web-development/animation-toolkit/SKILL.md</p>
+<p>Choose and tune web motion with a reason: what to animate, easing, duration, stagger and when motion should be off. Covers scroll-driven effects, transitions and reduced-motion behaviour.</p>
+<p class="small"><b>What is inside:</b> 302 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A page needs entrance, scroll or transition motion</li><li>Existing motion feels janky or excessive</li></ul>
+<p><b>When not to use</b></p><ul><li>Motion would not serve the content</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Scroll effects can break accessibility if content is hidden until scrolled</li><li>Motion cannot fix weak hierarchy</li></ul>
+<p class="small"><b>Requires:</b> responsive-qa</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>modern-web-platform <span class="tag">R1</span></h3>
+<p class="small">skills/web-development/modern-web-platform/SKILL.md</p>
+<p>Choose current platform features instead of polyfills or libraries: container queries, :has(), subgrid, view transitions, popover, dialog and modern image formats, with a baseline check before use.</p>
+<p class="small"><b>What is inside:</b> 291 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A layout or interaction pattern needs a library by default</li><li>A compatibility question decides the approach</li></ul>
+<p><b>When not to use</b></p><ul><li>A legacy target the person has explicitly stated</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Compatibility data changes; recheck before relying on it</li><li>Do not use a feature just because it is new</li></ul>
+</div>
+<div class="skill">
+<h3>reference-informed-design <span class="tag">R1-R2</span></h3>
+<p class="small">skills/web-development/reference-informed-design/SKILL.md</p>
+<p>Build a site that takes structure, pacing and craft lessons from references you have the right to study, without copying protected layout, copy, code or assets. Use when a brief says 'like this site'.</p>
+<p class="small"><b>What is inside:</b> 321 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A brief names a reference site, reel or image</li><li>A redesign is meant to match a competitor's feel</li></ul>
+<p><b>When not to use</b></p><ul><li>An original brief with no reference</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Studying a public page is not a licence to reuse it</li><li>Recreating a site pixel for pixel is a rights risk, not a quality bar</li></ul>
+<p class="small"><b>Requires:</b> media-rights-and-sourcing, design-critique</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>responsive-qa <span class="tag">R1-R2</span></h3>
+<p class="small">skills/web-development/responsive-qa/SKILL.md</p>
+<p>Verify a page at real breakpoints, with real content, on the states that usually break: long text, empty states, images missing, keyboard-only use and slow load. Use before delivering any interface.</p>
+<p class="small"><b>What is inside:</b> 300 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A page or component is about to be delivered</li><li>A layout changed</li><li>A report claims the design is responsive</li></ul>
+<p><b>When not to use</b></p><ul><li>A static document with no layout</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Automated screenshots do not replace looking at the rendered page</li><li>A single device is not a responsive test</li></ul>
+<p class="small"><b>Requires:</b> accessibility-audit</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>video-synced-product-state <span class="tag">R0-R1</span></h3>
+<p class="small">skills/web-development/video-synced-product-state/SKILL.md</p>
+<p>Let the hero film drive the product instead of a scroll trigger: a timestamp table maps points in the video to products, a requestAnimationFrame reader of the video's current time swaps the card, the price and the page accent in step with the footage, and one data map feeds the card, the grid and the cart. Use when a product site should change state with its own hero video, or as a small reference for how little code a premium single-page shop needs.</p>
+<p class="small"><b>What is inside:</b> 624 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: pattern.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A brand or product page has, or will have, a short looping hero film.</li><li>There are two to five variants (flavours, colours, models) that should take turns without a carousel.</li><li>The page must stay static HTML, CSS and JS with no build step.</li></ul>
+<p><b>When not to use</b></p><ul><li>There is no film, or the film cannot loop cleanly.</li><li>The user cannot autoplay muted video (data-saving modes, some in-app browsers).</li><li>The variants need real product data from a backend.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Video time drifts from visual content if the film is re-cut without updating the timeline.</li><li>Autoplay policies can block the film; the page must still make sense.</li><li>A long film is a heavy download; this pattern needs a short, well-compressed loop.</li></ul>
+<p class="small"><b>Requires:</b> responsive-qa</p>
+</div>
+<h2>writing</h2>
+<div class="skill">
+<h3>clear-writing <span class="tag">R0</span></h3>
+<p class="small">skills/writing/clear-writing/SKILL.md</p>
+<p>Write plainly and specifically: short words, concrete nouns, one idea per paragraph, and the removal of the patterns that make text read as machine-written.</p>
+<p class="small"><b>What is inside:</b> 277 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Any text a person will read: message, doc, page copy, report</li><li>Draft reads generic or padded</li></ul>
+<p><b>When not to use</b></p><ul><li>Machine-readable data with no prose</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Plain is not blunt; tone still matches the relationship</li><li>Never simplify a fact into something false</li></ul>
+</div>
+<div class="skill">
+<h3>prompt-design <span class="tag">R0</span></h3>
+<p class="small">skills/writing/prompt-design/SKILL.md</p>
+<p>Write a prompt that specifies role, task, inputs, constraints, output shape and what to do when information is missing, then test it against a hard case.</p>
+<p class="small"><b>What is inside:</b> 275 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>An instruction will be run more than once</li><li>Output quality is inconsistent</li></ul>
+<p><b>When not to use</b></p><ul><li>A one-off question</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A prompt cannot add capability the model lacks</li><li>Longer is not better; every line must change behaviour</li></ul>
+<p class="small"><b>Requires:</b> clear-writing</p>
+</div>
+<h2>Keeping this guide true</h2>
+<p>The guide is generated from the tree, so it cannot drift the way a hand-written list does. After any change to the skill set, the registry, or a skill's limits, run <code>python3 scripts/usage_guide.py</code> and commit the regenerated <code>docs/usage-guide.html</code> and <code>docs/usage-guide.pdf</code> in the same change. A skill printed with an "unregistered" tag is a defect to fix, not a state to leave.</p>
+<p class="small">Generated 2026-12-24.</p></body></html>
