@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 71,
+  "count": 72,
   "skills": [
     {
       "id": "master-adaptive-execution",
@@ -3047,6 +3047,55 @@
       "version": "1.0.0",
       "source_ids": [
         "src-060"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "youtube-channel-skills",
+      "path": "skills/video-production/youtube-channel-skills/SKILL.md",
+      "type": "skill",
+      "category": "video-production",
+      "summary": "Run a channel as jobs with evidence: hook scored before the take, title and thumbnail as one pairing, retention read second by second, edit decisions, Shorts found inside long videos, niche ranked by over-performance.",
+      "triggers": [
+        "YouTube",
+        "video hook",
+        "thumbnail and title",
+        "retention drop",
+        "Shorts",
+        "channel audit"
+      ],
+      "exclusions": [
+        "publishing",
+        "monetisation",
+        "copyright clearance"
+      ],
+      "requires": [
+        "edit-pacing-and-captions"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "retention export",
+        "transcript"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "channel and exports"
+      ],
+      "outputs": [
+        "script and hook score",
+        "packaging",
+        "edit decisions"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-064"
       ],
       "eval_ids": [],
       "compatibility_targets": [

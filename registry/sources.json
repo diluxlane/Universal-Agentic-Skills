@@ -1,6 +1,6 @@
 {
   "schema": "uas/sources/v1",
-  "count": 60,
+  "count": 61,
   "sources": [
     {
       "source_id": "src-001",
@@ -1020,6 +1020,23 @@
       "decision": "cite",
       "public_skill_ids": [
         "interaction-laws"
+      ]
+    },
+    {
+      "source_id": "src-064",
+      "creator": "Jakeschincariol",
+      "title": "youtube-agent-skill",
+      "canonical_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the skills or helper scripts",
+      "decision": "cite",
+      "public_skill_ids": [
+        "youtube-channel-skills"
       ]
     }
   ]
