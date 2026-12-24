@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 54,
+  "count": 70,
   "skills": [
     {
       "id": "master-adaptive-execution",
@@ -2766,6 +2766,237 @@
       "eval_ids": [
         "skills/video-production/caption-and-audio-craft/tests/cases.md"
       ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "brand-mark-design",
+      "path": "skills/graphic-design/brand-mark-design/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "A logo or wordmark as a process: brief, category cliches, concepts, SVG construction in black, optical correction, the small-size and shelf tests, a concept checkpoint, then the kit.",
+      "triggers": [
+        "logo",
+        "wordmark",
+        "monogram",
+        "app icon",
+        "identity refresh",
+        "logo critique"
+      ],
+      "exclusions": [
+        "brand strategy and naming",
+        "full identity systems",
+        "print production"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "svg",
+        "renderer"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "brand name and adjectives",
+        "audience and competitors",
+        "where the mark must work"
+      ],
+      "outputs": [
+        "mark concepts",
+        "SVG masters",
+        "variant exports",
+        "usage guide"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-055"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "ui-review-rules",
+      "path": "skills/graphic-design/ui-review-rules/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Review an interface against ten ranked categories with anti-patterns, from accessibility and touch to charts and data.",
+      "triggers": [
+        "UI review",
+        "design review",
+        "pre-ship check",
+        "accessibility pass",
+        "interface audit"
+      ],
+      "exclusions": [
+        "usability testing",
+        "WCAG conformance audit",
+        "brand direction"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "screenshot",
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the screen and the task it serves"
+      ],
+      "outputs": [
+        "ranked findings with evidence"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-056"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "style-direction-registry",
+      "path": "skills/graphic-design/style-direction-registry/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Name, shortlist, choose and hold a visual direction, with the token shape each family implies and what it excludes.",
+      "triggers": [
+        "visual direction",
+        "art direction",
+        "style choice",
+        "design language"
+      ],
+      "exclusions": [
+        "producing a token set",
+        "contrast verification",
+        "brand strategy"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "none"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "product type and audience",
+        "the feeling wanted"
+      ],
+      "outputs": [
+        "chosen direction with rules and exclusions"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-057"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "figma-file-structure",
+      "path": "skills/graphic-design/figma-file-structure/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Structure a Figma file so it survives editing: token foundations first, a bound Foundations frame, auto layout everywhere, bind rather than type.",
+      "triggers": [
+        "Figma file",
+        "design system in Figma",
+        "variables and text styles",
+        "file structure review"
+      ],
+      "exclusions": [
+        "choosing visual values",
+        "prototyping",
+        "handoff specification"
+      ],
+      "requires": [
+        "style-direction-registry"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "figma"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "the file and its existing tokens"
+      ],
+      "outputs": [
+        "token layers",
+        "named styles",
+        "a structured file"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-058"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "paste-safe-html-typesetting",
+      "path": "skills/marketing/paste-safe-html-typesetting/SKILL.md",
+      "type": "skill",
+      "category": "marketing",
+      "summary": "Article to inline-styled HTML that survives an editor which strips CSS: normalise, pick a theme, choose components from a recipe, assemble from the library, validate.",
+      "triggers": [
+        "paste-safe HTML",
+        "newsletter HTML",
+        "CMS rich text",
+        "WeChat typesetting",
+        "styled article"
+      ],
+      "exclusions": [
+        "web pages",
+        "landing pages",
+        "image production"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "Markdown, Word, PDF or plain text article"
+      ],
+      "outputs": [
+        "inline-styled HTML",
+        "preview"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-059"
+      ],
+      "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
         "router"

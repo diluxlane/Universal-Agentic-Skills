@@ -1,6 +1,6 @@
 {
   "schema": "uas/sources/v1",
-  "count": 54,
+  "count": 59,
   "sources": [
     {
       "source_id": "src-001",
@@ -918,6 +918,91 @@
       "decision": "cite",
       "public_skill_ids": [
         "motion-principles"
+      ]
+    },
+    {
+      "source_id": "src-055",
+      "creator": "kaankiziltug",
+      "title": "logo-design-skill",
+      "canonical_url": "https://github.com/kaankiziltug/logo-design-skill",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/kaankiziltug/logo-design-skill",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content or the reference logo library",
+      "decision": "cite",
+      "public_skill_ids": [
+        "brand-mark-design"
+      ]
+    },
+    {
+      "source_id": "src-056",
+      "creator": "nextlevelbuilder",
+      "title": "ui-ux-pro-max-skill",
+      "canonical_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the searchable corpus",
+      "decision": "cite",
+      "public_skill_ids": [
+        "ui-review-rules"
+      ]
+    },
+    {
+      "source_id": "src-057",
+      "creator": "bergside",
+      "title": "awesome-design-skills",
+      "canonical_url": "https://github.com/bergside/awesome-design-skills",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/bergside/awesome-design-skills",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the style files or token values",
+      "decision": "cite",
+      "public_skill_ids": [
+        "style-direction-registry"
+      ]
+    },
+    {
+      "source_id": "src-058",
+      "creator": "elayadesign",
+      "title": "ai-design-skills",
+      "canonical_url": "https://github.com/elayadesign/ai-design-skills",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/elayadesign/ai-design-skills",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the house token values",
+      "decision": "cite",
+      "public_skill_ids": [
+        "figma-file-structure"
+      ]
+    },
+    {
+      "source_id": "src-059",
+      "creator": "isjiamu",
+      "title": "gzh-design-skill",
+      "canonical_url": "https://github.com/isjiamu/gzh-design-skill",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "AGPL-3.0",
+      "license_evidence_url": "https://github.com/isjiamu/gzh-design-skill",
+      "usage_type": "citation-only",
+      "obligations": "cite; no code or theme library reproduced; AGPL applies to the original software",
+      "decision": "cite",
+      "public_skill_ids": [
+        "paste-safe-html-typesetting"
       ]
     }
   ]

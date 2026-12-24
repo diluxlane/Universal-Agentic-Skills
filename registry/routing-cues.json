@@ -371,6 +371,41 @@
       "what did we learn from this run",
       "improve the skill from evidence",
       "feedback into the library"
+    ],
+    "brand-mark-design": [
+      "design a logo for my studio",
+      "need a wordmark and an app icon",
+      "this logo looks amateur, fix it",
+      "critique this logo",
+      "refresh our logo without losing recognition"
+    ],
+    "ui-review-rules": [
+      "review this screen before it ships",
+      "what is wrong with this interface",
+      "check this page against the basics",
+      "audit this UI for accessibility and touch targets",
+      "the page looks fine but feels wrong"
+    ],
+    "style-direction-registry": [
+      "which visual direction should we use",
+      "make it feel premium, what does that mean",
+      "compare two art directions",
+      "pick a design language for this product",
+      "how do we keep this style consistent"
+    ],
+    "figma-file-structure": [
+      "our figma file has no variables",
+      "set up tokens and text styles in figma",
+      "the figma file cannot be edited by anyone else",
+      "bind spacing and colour to variables",
+      "organise this figma file properly"
+    ],
+    "paste-safe-html-typesetting": [
+      "the styling disappears when I paste into the editor",
+      "format this article for the newsletter",
+      "turn this markdown into paste-ready html",
+      "styles break after pasting into the cms",
+      "make these articles look like one publication"
     ]
   }
 }
