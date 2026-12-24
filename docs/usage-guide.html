@@ -26,7 +26,7 @@ li { margin: 0 0 .8mm; }
 <p class="kicker">Universal Agentic Skills</p>
 <h1>Usage guide</h1>
 <p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
-<p class="small">Generated 2026-12-24 from the tree itself: 70 skills across 19 categories, 44 with test cases, 50 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<p class="small">Generated 2026-12-24 from the tree itself: 71 skills across 19 categories, 44 with test cases, 51 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
 <h2>How to use this guide</h2>
 <ol>
 <li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
@@ -104,6 +104,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>aesthetic-critique</code></td><td>ui-ux-design</td><td>A seven-step protocol for judging whether something looks good, with the vocabulary behind each step: where the eye lands in three seconds, the squint test for three-layer structur...</td><td>R0-R1</td></tr>
 <tr><td><code>design-critique</code></td><td>ui-ux-design</td><td>Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.</td><td>R0-R1</td></tr>
 <tr><td><code>fluid-interface-motion</code></td><td>ui-ux-design</td><td>The layer under "should this animate at all": feedback on pointer-down, 1:1 direct manipulation, springs described as damping ratio and response, velocity handoff and momentum proj...</td><td>R0-R1</td></tr>
+<tr><td><code>interaction-laws</code></td><td>ui-ux-design</td><td>The perception and behaviour rules that settle interaction decisions, each with the number behind it: Fitts on target size, Hick on how many options a screen offers, Miller on chun...</td><td>R0-R1</td></tr>
 <tr><td><code>ux-heuristics-audit</code></td><td>ui-ux-design</td><td>Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesig...</td><td>R1</td></tr>
 <tr><td><code>caption-and-audio-craft</code></td><td>video-production</td><td>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumpi...</td><td>R0-R1</td></tr>
 <tr><td><code>edit-pacing-and-captions</code></td><td>video-production</td><td>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</td><td>R2</td></tr>
@@ -668,6 +669,13 @@ li { margin: 0 0 .8mm; }
 <p><b>When not to use</b></p><ul><li>Static documents, posters or print.</li><li>Decorative animation with no interaction behind it; that belongs to motion design, not interface motion.</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>These are heuristics from one design tradition; a deliberately mechanical or stepped style is a legitimate exception.</li><li>Spring tuning needs testing on the target device; numbers from a desktop do not transfer to a low-end phone.</li><li>Motion cannot rescue a layout whose hierarchy is wrong.</li></ul>
 <p class="small"><b>Requires:</b> design-critique</p>
+</div>
+<div class="skill">
+<h3>interaction-laws <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/interaction-laws/SKILL.md</p>
+<p>The perception and behaviour rules that settle interaction decisions, each with the number behind it: Fitts on target size, Hick on how many options a screen offers, Miller on chunking, Doherty on the response threshold, Jakob on convention, Tesler on who absorbs complexity, plus Zeigarnik, Peak-End and Serial Position, and the patterns they govern (navigation, search, forms, feedback, loading, gestures, onboarding, error recovery) including writing a component as a state machine. Use when a screen offers too much at once, an action is hard to hit, the product feels slow, an error has to be worded, or one interaction must be specified for engineering.</p>
+<p class="small"><b>What is inside:</b> 876 words; sections: The laws and the decision each settles, Patterns that follow, Modelling a component as a state machine, The emotional layer, Order of work; test cases: none; limits file: yes.</p>
+<p class="small"><b>Requires:</b> ux-heuristics-audit</p>
 </div>
 <div class="skill">
 <h3>ux-heuristics-audit <span class="tag">R1</span></h3>
