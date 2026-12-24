@@ -2259,6 +2259,519 @@
       ],
       "verified_platforms": [],
       "status": "active"
+    },
+    {
+      "id": "supervised-desktop-control",
+      "path": "skills/computer-use/supervised-desktop-control/SKILL.md",
+      "type": "skill",
+      "category": "computer-use",
+      "summary": "Drive a real desktop from an agent with an instant human stop and a local approval gate for destructive steps.",
+      "triggers": [
+        "desktop control",
+        "native app automation",
+        "computer use safety"
+      ],
+      "exclusions": [
+        "API-reachable task",
+        "unattended destructive work"
+      ],
+      "requires": [
+        "human-paced-computer-use"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "desktop-runtime",
+        "screenshot"
+      ],
+      "permission_class": "R1-R3",
+      "inputs": [
+        "task as an observable end state",
+        "machine and OS"
+      ],
+      "outputs": [
+        "step record",
+        "verified end state"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-044"
+      ],
+      "eval_ids": [
+        "skills/computer-use/supervised-desktop-control/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "voice-desktop-agent",
+      "path": "skills/computer-use/voice-desktop-agent/SKILL.md",
+      "type": "skill",
+      "category": "computer-use",
+      "summary": "Bound a vision model's desktop actions with one tool, a small command grammar, a by-id element path and a re-observe loop.",
+      "triggers": [
+        "computer-use agent",
+        "vision model desktop",
+        "accessibility tree actions"
+      ],
+      "exclusions": [
+        "single API call",
+        "no grounding source"
+      ],
+      "requires": [
+        "supervised-desktop-control"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "screenshot",
+        "input-injector"
+      ],
+      "permission_class": "R1-R3",
+      "inputs": [
+        "platform capabilities",
+        "model tool format"
+      ],
+      "outputs": [
+        "command grammar",
+        "risk gate",
+        "verification signal"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-045"
+      ],
+      "eval_ids": [
+        "skills/computer-use/voice-desktop-agent/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "video-synced-product-state",
+      "path": "skills/web-development/video-synced-product-state/SKILL.md",
+      "type": "skill",
+      "category": "web-development",
+      "summary": "Let a hero video's own timeline drive product, price and accent state, with one data map behind card, grid and cart.",
+      "triggers": [
+        "video-driven product site",
+        "hero film state",
+        "static shop pattern"
+      ],
+      "exclusions": [
+        "no film",
+        "server-side product data"
+      ],
+      "requires": [
+        "responsive-qa"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "looping film and timings",
+        "variant data"
+      ],
+      "outputs": [
+        "page with time-driven state"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-046"
+      ],
+      "eval_ids": [
+        "skills/web-development/video-synced-product-state/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "fluid-interface-motion",
+      "path": "skills/ui-ux-design/fluid-interface-motion/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Make interactive motion feel physical: instant response, direct manipulation, interruptible springs, momentum projection and reduced-motion equivalents.",
+      "triggers": [
+        "interaction motion",
+        "feels janky",
+        "spring tuning"
+      ],
+      "exclusions": [
+        "print",
+        "decorative motion"
+      ],
+      "requires": [
+        "design-critique"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "component and input types",
+        "product tone"
+      ],
+      "outputs": [
+        "motion decisions",
+        "audit result"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-047"
+      ],
+      "eval_ids": [
+        "skills/ui-ux-design/fluid-interface-motion/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "aesthetic-critique",
+      "path": "skills/ui-ux-design/aesthetic-critique/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Judge a visual in a fixed seven-step order and turn the judgement into three to five concrete changes.",
+      "triggers": [
+        "does this look good",
+        "design review",
+        "flat design"
+      ],
+      "exclusions": [
+        "copy or data review",
+        "wrong brief"
+      ],
+      "requires": [
+        "design-critique"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "image-editor",
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "artefact at real size",
+        "purpose and audience"
+      ],
+      "outputs": [
+        "ordered critique",
+        "change list"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-048"
+      ],
+      "eval_ids": [
+        "skills/ui-ux-design/aesthetic-critique/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "print-layout-as-code",
+      "path": "skills/graphic-design/print-layout-as-code/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Lay out posters, carousels and PDFs in HTML/CSS on a grid, render with bleed and previews, and preflight for print.",
+      "triggers": [
+        "poster",
+        "flyer",
+        "carousel",
+        "print PDF"
+      ],
+      "exclusions": [
+        "motion work",
+        "non-technical editing"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "headless-browser",
+        "python"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "format and content",
+        "print requirements"
+      ],
+      "outputs": [
+        "PDF with bleed",
+        "preflight report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-049"
+      ],
+      "eval_ids": [
+        "skills/graphic-design/print-layout-as-code/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "source-first-security-audit",
+      "path": "skills/defensive-security/source-first-security-audit/SKILL.md",
+      "type": "skill",
+      "category": "defensive-security",
+      "summary": "Audit code with findings that carry a source trace and three verdicts instead of a checklist score.",
+      "triggers": [
+        "security review",
+        "pre-merge security pass",
+        "threat model"
+      ],
+      "exclusions": [
+        "third-party systems",
+        "no permission"
+      ],
+      "requires": [
+        "permission-and-secret-hygiene",
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "code-search",
+        "sandbox"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "repository and permission",
+        "trust boundaries"
+      ],
+      "outputs": [
+        "findings",
+        "coverage ledger"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-050"
+      ],
+      "eval_ids": [
+        "skills/defensive-security/source-first-security-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "photos-to-3d-reconstruction",
+      "path": "skills/3d-cad/photos-to-3d-reconstruction/SKILL.md",
+      "type": "skill",
+      "category": "3d-cad",
+      "summary": "Turn photos or video into depth, point clouds, meshes or COLMAP scenes, with the GPU cost and the weight licence stated.",
+      "triggers": [
+        "depth parallax",
+        "point cloud",
+        "GLB from photos"
+      ],
+      "exclusions": [
+        "clean product render",
+        "no GPU"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "gpu-runtime",
+        "viewer"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "capture",
+        "intended output"
+      ],
+      "outputs": [
+        "mesh or point cloud",
+        "licence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-051"
+      ],
+      "eval_ids": [
+        "skills/3d-cad/photos-to-3d-reconstruction/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "motion-principles",
+      "path": "skills/motion-design/motion-principles/SKILL.md",
+      "type": "skill",
+      "category": "motion-design",
+      "summary": "Choose curves, durations, stagger and springs by intent, and diagnose motion that reads stiff, floaty, cheap or mechanical.",
+      "triggers": [
+        "motion feels wrong",
+        "curve choice",
+        "stagger"
+      ],
+      "exclusions": [
+        "interface press feedback",
+        "film direction"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "animation-runtime"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "element role and tone",
+        "medium"
+      ],
+      "outputs": [
+        "curve decisions",
+        "motion-language spec"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-054"
+      ],
+      "eval_ids": [
+        "skills/motion-design/motion-principles/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "directed-short-film",
+      "path": "skills/motion-design/directed-short-film/SKILL.md",
+      "type": "skill",
+      "category": "motion-design",
+      "summary": "Direct one idea into a short film with sound: a direction sheet, deterministic frames, checks and a rendered mp4.",
+      "triggers": [
+        "launch film",
+        "brand piece",
+        "short animation"
+      ],
+      "exclusions": [
+        "reproduce a reel",
+        "live action"
+      ],
+      "requires": [
+        "motion-principles"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "headless-browser",
+        "ffmpeg"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "one idea",
+        "format and duration"
+      ],
+      "outputs": [
+        "direction sheet",
+        "film source",
+        "render"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-052"
+      ],
+      "eval_ids": [
+        "skills/motion-design/directed-short-film/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "caption-and-audio-craft",
+      "path": "skills/video-production/caption-and-audio-craft/SKILL.md",
+      "type": "skill",
+      "category": "video-production",
+      "summary": "Captions that read muted, a mix that ducks under the voice, and cut rhythm by format.",
+      "triggers": [
+        "captions",
+        "reel mix",
+        "vertical export"
+      ],
+      "exclusions": [
+        "long-form horizontal",
+        "client caption template"
+      ],
+      "requires": [
+        "edit-pacing-and-captions"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "ffmpeg",
+        "loudness-meter"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "cut and platform",
+        "transcript timings"
+      ],
+      "outputs": [
+        "caption file",
+        "measured mix"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-053"
+      ],
+      "eval_ids": [
+        "skills/video-production/caption-and-audio-craft/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
     }
   ]
 }

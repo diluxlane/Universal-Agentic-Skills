@@ -1,6 +1,6 @@
 {
   "schema": "uas/sources/v1",
-  "count": 43,
+  "count": 54,
   "sources": [
     {
       "source_id": "src-001",
@@ -731,6 +731,193 @@
       "decision": "cite",
       "public_skill_ids": [
         "permission-and-secret-hygiene"
+      ]
+    },
+    {
+      "source_id": "src-044",
+      "creator": "lymvista/DeskDive",
+      "title": "DeskDive",
+      "canonical_url": "https://github.com/lymvista/DeskDive",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT OR Apache-2.0",
+      "license_evidence_url": "https://github.com/lymvista/DeskDive",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "supervised-desktop-control"
+      ]
+    },
+    {
+      "source_id": "src-045",
+      "creator": "zicojiao/opendive",
+      "title": "OpenDive",
+      "canonical_url": "https://github.com/zicojiao/opendive",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/zicojiao/opendive",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "voice-desktop-agent"
+      ]
+    },
+    {
+      "source_id": "src-046",
+      "creator": "gireeshkumarreddy/huely",
+      "title": "Huely reference site",
+      "canonical_url": "https://github.com/gireeshkumarreddy/huely",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://github.com/gireeshkumarreddy/huely",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "video-synced-product-state"
+      ]
+    },
+    {
+      "source_id": "src-047",
+      "creator": "emilkowalski",
+      "title": "emilkowalski/skills",
+      "canonical_url": "https://github.com/emilkowalski/skills",
+      "revision": "read 2026-12-22",
+      "reviewed_at": "2026-12-22",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/emilkowalski/skills",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "fluid-interface-motion"
+      ]
+    },
+    {
+      "source_id": "src-048",
+      "creator": "caoxg",
+      "title": "claude-skill-aesthetic-foundations",
+      "canonical_url": "https://github.com/caoxg/claude-skill-aesthetic-foundations",
+      "revision": "read 2026-12-22",
+      "reviewed_at": "2026-12-22",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/caoxg/claude-skill-aesthetic-foundations",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "aesthetic-critique"
+      ]
+    },
+    {
+      "source_id": "src-049",
+      "creator": "Remicht0",
+      "title": "graphic-design-skills",
+      "canonical_url": "https://github.com/Remicht0/graphic-design-skills",
+      "revision": "read 2026-12-22",
+      "reviewed_at": "2026-12-22",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/Remicht0/graphic-design-skills",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "print-layout-as-code"
+      ]
+    },
+    {
+      "source_id": "src-050",
+      "creator": "Cloudflare",
+      "title": "security-audit-skill",
+      "canonical_url": "https://github.com/cloudflare/security-audit-skill",
+      "revision": "read 2026-12-22",
+      "reviewed_at": "2026-12-22",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/cloudflare/security-audit-skill",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "source-first-security-audit"
+      ]
+    },
+    {
+      "source_id": "src-051",
+      "creator": "facebookresearch",
+      "title": "MapAnything",
+      "canonical_url": "https://github.com/facebookresearch/map-anything",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "Apache-2.0",
+      "license_evidence_url": "https://github.com/facebookresearch/map-anything",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "photos-to-3d-reconstruction"
+      ]
+    },
+    {
+      "source_id": "src-052",
+      "creator": "supplied package",
+      "title": "Director skill package",
+      "canonical_url": "",
+      "revision": "read 2026-12-20",
+      "reviewed_at": "2026-12-20",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "directed-short-film"
+      ]
+    },
+    {
+      "source_id": "src-053",
+      "creator": "vidmoat",
+      "title": "vidmoat/skills",
+      "canonical_url": "https://github.com/vidmoat/skills",
+      "revision": "read 2026-12-22",
+      "reviewed_at": "2026-12-22",
+      "source_path": "",
+      "license_spdx": "CC-BY-4.0",
+      "license_evidence_url": "https://github.com/vidmoat/skills",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "caption-and-audio-craft"
+      ]
+    },
+    {
+      "source_id": "src-054",
+      "creator": "iart-ai",
+      "title": "motion-skills",
+      "canonical_url": "https://github.com/iart-ai/motion-skills",
+      "revision": "read 2026-12-22",
+      "reviewed_at": "2026-12-22",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/iart-ai/motion-skills",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce content",
+      "decision": "cite",
+      "public_skill_ids": [
+        "motion-principles"
       ]
     }
   ]
