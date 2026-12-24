@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 72,
+  "count": 76,
   "skills": [
     {
       "id": "master-adaptive-execution",
@@ -3096,6 +3096,192 @@
       "version": "1.0.0",
       "source_ids": [
         "src-064"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "isometric-explainer-figures",
+      "path": "skills/graphic-design/isometric-explainer-figures/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Explain a mechanism by drawing it as a real isometric object with one model driving parts and readout, verified geometry and a framed card.",
+      "triggers": [
+        "isometric illustration",
+        "explanatory figure",
+        "technical drawing",
+        "how it works figure",
+        "interactive explainer"
+      ],
+      "exclusions": [
+        "charts",
+        "offline 3D rendering",
+        "article copy"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "svg",
+        "renderer"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "the mechanism and its audience"
+      ],
+      "outputs": [
+        "isometric figure",
+        "readout card",
+        "print or page"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-061"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "antialgorithm",
+      "path": "skills/writing/antialgorithm/SKILL.md",
+      "type": "skill",
+      "category": "writing",
+      "summary": "Move a creative choice away from the average answer: name the default, leave it for a reason from this case, and never swap a cliche for its opposite.",
+      "triggers": [
+        "too generic",
+        "feels like AI wrote it",
+        "needs a name",
+        "slogan",
+        "title",
+        "creative direction"
+      ],
+      "exclusions": [
+        "code identifiers",
+        "choices the user made",
+        "forms fixed by standing rules"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "none"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the open creative choice and the case"
+      ],
+      "outputs": [
+        "a choice with a one-sentence reason"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-062"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "seo-audit-suite",
+      "path": "skills/seo/seo-audit-suite/SKILL.md",
+      "type": "skill",
+      "category": "seo",
+      "summary": "Audit search performance in cause-first order: indexation, rendering, structure, content, authority, specialist surfaces, AI-search citability, drift, each finding with evidence.",
+      "triggers": [
+        "SEO audit",
+        "not ranking",
+        "indexing problem",
+        "content clusters",
+        "AI search visibility",
+        "search traffic dropped"
+      ],
+      "exclusions": [
+        "paid search",
+        "CMS implementation",
+        "legal review"
+      ],
+      "requires": [
+        "modern-web-platform"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "browser",
+        "search console exports"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "site scope and locale"
+      ],
+      "outputs": [
+        "ranked findings with evidence",
+        "fix owners"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-063"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "landing-page-build",
+      "path": "skills/marketing/landing-page-build/SKILL.md",
+      "type": "skill",
+      "category": "marketing",
+      "summary": "One offer, one audience, one primary action: intake in a batch, structure from objections, conversion and copy rules, real content, states, pre-ship check.",
+      "triggers": [
+        "landing page",
+        "marketing page",
+        "conversion page",
+        "hero section",
+        "nobody signs up"
+      ],
+      "exclusions": [
+        "visual system values",
+        "analytics implementation",
+        "A/B testing"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "offer",
+        "audience",
+        "traffic source",
+        "proof"
+      ],
+      "outputs": [
+        "page structure and copy direction"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-058"
       ],
       "eval_ids": [],
       "compatibility_targets": [

@@ -1,6 +1,6 @@
 {
   "schema": "uas/sources/v1",
-  "count": 61,
+  "count": 64,
   "sources": [
     {
       "source_id": "src-001",
@@ -985,7 +985,8 @@
       "obligations": "cite; do not reproduce the house token values",
       "decision": "cite",
       "public_skill_ids": [
-        "figma-file-structure"
+        "figma-file-structure",
+        "landing-page-build"
       ]
     },
     {
@@ -1037,6 +1038,57 @@
       "decision": "cite",
       "public_skill_ids": [
         "youtube-channel-skills"
+      ]
+    },
+    {
+      "source_id": "src-061",
+      "creator": "wheresryan22",
+      "title": "anatomy",
+      "canonical_url": "https://github.com/wheresryan22/anatomy",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/wheresryan22/anatomy",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the kit, examples or audit tooling",
+      "decision": "cite",
+      "public_skill_ids": [
+        "isometric-explainer-figures"
+      ]
+    },
+    {
+      "source_id": "src-062",
+      "creator": "mankidev",
+      "title": "antialgorithm",
+      "canonical_url": "https://github.com/mankidev/antialgorithm",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/mankidev/antialgorithm",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the seed helpers",
+      "decision": "cite",
+      "public_skill_ids": [
+        "antialgorithm"
+      ]
+    },
+    {
+      "source_id": "src-063",
+      "creator": "AgriciDaniel",
+      "title": "claude-seo",
+      "canonical_url": "https://github.com/AgriciDaniel/claude-seo",
+      "revision": "read 2026-12-24",
+      "reviewed_at": "2026-12-24",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://github.com/AgriciDaniel/claude-seo",
+      "usage_type": "citation-only",
+      "obligations": "cite; do not reproduce the sub-skill checklists or agents",
+      "decision": "cite",
+      "public_skill_ids": [
+        "seo-audit-suite"
       ]
     }
   ]

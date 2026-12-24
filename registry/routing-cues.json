@@ -48,7 +48,9 @@
       "layout breaks at some widths",
       "test the breakpoints",
       "mobile view is broken",
-      "does it work on a phone"
+      "does it work on a phone",
+      "landing page on a phone",
+      "order button on a phone"
     ],
     "modern-web-platform": [
       "do we still need this library",
@@ -413,6 +415,34 @@
       "find shorts in this video",
       "script for YouTube",
       "what is working in my niche"
+    ],
+    "isometric-explainer-figures": [
+      "explain how this works with a drawing",
+      "isometric illustration for the docs",
+      "technical figure for a blog post",
+      "make an interactive explainer",
+      "diagram that shows the mechanism"
+    ],
+    "antialgorithm": [
+      "this feels like AI wrote it",
+      "everything I get back is generic",
+      "give me a name that is not boring",
+      "the slogan is too safe",
+      "make it less typical"
+    ],
+    "seo-audit-suite": [
+      "our search traffic dropped",
+      "pages are not getting indexed",
+      "audit the site for SEO",
+      "plan topic clusters",
+      "get cited by AI search"
+    ],
+    "landing-page-build": [
+      "build a landing page that converts",
+      "the page gets traffic but nobody signs up",
+      "write and structure a marketing page",
+      "what should the landing page say",
+      "one page for one offer"
     ]
   }
 }
