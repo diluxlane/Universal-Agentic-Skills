@@ -64,7 +64,7 @@ Simple requests must not trigger the full loop. A one-line question gets a one-l
 | Graphic design | visual-hierarchy-and-type, print-layout-as-code, brand-mark-design, ui-review-rules, style-direction-registry, figma-file-structure |
 | Accessibility | accessibility-contrast-check, accessibility-audit |
 | Motion design | motion-spec-and-measure, storyboard-first-motion, motion-principles, directed-short-film |
-| Video production | edit-pacing-and-captions, media-rights-and-sourcing, caption-and-audio-craft |
+| Video production | edit-pacing-and-captions, media-rights-and-sourcing, caption-and-audio-craft, youtube-channel-skills |
 | Writing | clear-writing, prompt-design |
 | SEO | seo-audit |
 | Marketing | outreach-drafting, paste-safe-html-typesetting |

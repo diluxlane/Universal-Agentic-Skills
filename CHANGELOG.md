@@ -2,6 +2,28 @@
 
 All notable changes to this project are recorded here. The format follows Keep a Changelog; versioning follows Semantic Versioning once a licence and a first release exist.
 
+## [1.3.0] - 2026-12-24
+
+### Added
+
+- One domain skill from a second source batch, rewritten and re-scoped: `youtube-channel-skills` (video production).
+- `registry/skills.json` grows from 71 to 72 entries; `registry/sources.json` from 60 to 61 sources.
+
+### Changed
+
+- `README.md` catalogue and `docs/maturity.md` counts updated to 51 domain skills; usage guide regenerated.
+
+### Notes on the filter
+
+- Sources read and not published in this batch: a frontend craft system whose playbooks and scripts are third-party code, a marketing operations set whose benchmarks are uncited, a paid-media system that is an installer rather than a method, a Blender automation package and an engineering lifecycle set. They stay in the private library as pointers; the two ideas worth carrying from the last one, a written constraint contract and a fresh-context adversarial review, are noted privately for a future skill.
+- Three further candidates (isometric explanatory figures, a search audit order, and a skill against generic creative output) were written and held back: with any of them in the registry the six-slot routing shortlist lost a more specific skill on an existing case and the top-five recall floor broke. At seven slots the recall returns to 13 of 26, so the constraint is the shortlist size, not the skills. That is a deliberate decision for the owner rather than a quiet change to the router.
+- No source's assets, examples, checklists or partner integrations are bundled.
+
+### Known gaps
+
+- The new skills are L2: structurally validated and self-checked, not independently run against real fixtures.
+- No host compatibility verified.
+
 ## [1.2.0] - 2026-12-24
 
 ### Added
