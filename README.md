@@ -76,6 +76,10 @@ Simple requests must not trigger the full loop. A one-line question gets a one-l
 
 Each skill lists its own triggers and exclusions in `registry/skills.json`.
 
+## Usage guide
+
+`docs/usage-guide.pdf` — every skill in the library, what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner. Regenerate it with `python3 scripts/usage_guide.py` after any change to the skill set; the HTML source sits beside it as `docs/usage-guide.html`.
+
 ## Realistic examples
 
 - `examples/landing-page-run.md` — a bakery page from brief to release gate, including the QA failure that was found and fixed.
