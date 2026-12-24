@@ -6,8 +6,8 @@ All notable changes to this project are recorded here. The format follows Keep a
 
 ### Added
 
-- Five domain skills from a design and marketing source batch, each rewritten and re-scoped: `brand-mark-design`, `ui-review-rules`, `style-direction-registry` and `figma-file-structure` (graphic design) and `paste-safe-html-typesetting` (marketing).
-- `registry/skills.json` grows from 65 to 70 entries; `registry/sources.json` from 54 to 59 sources, each with a licence and a usage decision.
+- Six domain skills from a design and marketing source batch, each rewritten and re-scoped: `brand-mark-design`, `ui-review-rules`, `style-direction-registry` and `figma-file-structure` (graphic design), `paste-safe-html-typesetting` (marketing) and `interaction-laws` (UI/UX design).
+- `registry/skills.json` grows from 65 to 71 entries; `registry/sources.json` from 54 to 60 sources, each with a licence and a usage decision.
 
 ### Changed
 

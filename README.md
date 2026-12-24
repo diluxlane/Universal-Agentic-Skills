@@ -60,7 +60,7 @@ Simple requests must not trigger the full loop. A one-line question gets a one-l
 | Research | deep-research-method, source-verification |
 | Engineering | code-review-and-audit, test-design, release-readiness, repo-quality-checklist |
 | Web development | responsive-qa, modern-web-platform, reference-informed-design, animation-toolkit, video-synced-product-state |
-| UI/UX design | ux-heuristics-audit, design-critique, aesthetic-critique, fluid-interface-motion |
+| UI/UX design | ux-heuristics-audit, design-critique, aesthetic-critique, fluid-interface-motion, interaction-laws |
 | Graphic design | visual-hierarchy-and-type, print-layout-as-code, brand-mark-design, ui-review-rules, style-direction-registry, figma-file-structure |
 | Accessibility | accessibility-contrast-check, accessibility-audit |
 | Motion design | motion-spec-and-measure, storyboard-first-motion, motion-principles, directed-short-film |
