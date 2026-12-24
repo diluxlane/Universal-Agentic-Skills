@@ -5,8 +5,8 @@ A level is a claim about evidence, not about effort.
 | Level | Meaning | In this repository |
 |---|---|---|
 | L0 | Discovered | — |
-| L1 | Knowledge verified | The twelve knowledge modules |
-| L2 | Operational: complete workflow, constraints, examples, rubric | All 33 domain skills and the controllers |
+| L1 | Knowledge verified | The fifteen knowledge modules |
+| L2 | Operational: complete workflow, constraints, examples, rubric | All 44 domain skills and the controllers |
 | L3 | Tested: a practical test passed with a log | `accessibility-contrast-check` (script tests), `test-design` (its own suite is the worked example) |
 | L4+ | Independent review, varied tasks, reproducibility | None claimed |
 
