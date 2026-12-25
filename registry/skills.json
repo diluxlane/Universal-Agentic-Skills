@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 76,
+  "count": 79,
   "skills": [
     {
       "id": "master-adaptive-execution",
@@ -3283,6 +3283,130 @@
       "source_ids": [
         "src-058"
       ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "gsap-official-skills",
+      "path": "skills/motion-design/gsap-official-skills/SKILL.md",
+      "type": "skill",
+      "category": "motion-design",
+      "summary": "Correct GSAP API usage from the library author's own agent skills: tweens and transform aliases, timelines and the position parameter, ScrollTrigger start and end, scrub versus toggleActions, pin, batch and containerAnimation, every plugin, utils, React and framework cleanup, performance.",
+      "triggers": [
+        "gsap",
+        "scrolltrigger",
+        "animation library",
+        "splittext",
+        "scroll animation",
+        "timeline sequencing",
+        "useGSAP"
+      ],
+      "exclusions": [
+        "choosing what should move",
+        "non-GSAP animation libraries the user already chose"
+      ],
+      "requires": [
+        "motion-principles"
+      ],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": "the animation intent and the page or component",
+      "outputs": [
+        "correct GSAP implementation",
+        "pitfalls checked"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "taste-skill",
+      "path": "skills/ui-ux-design/taste-skill/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Design and build a site, portfolio or dashboard from a brief: a dealt plan with one value per decision, a measured motion floor, one held moment a page, an effects fit rule, checkable copy rules and a finish gate.",
+      "triggers": [
+        "design a site from a brief",
+        "generated page looks templated",
+        "motion needs numbers",
+        "weak page copy",
+        "finish check"
+      ],
+      "exclusions": [
+        "recreating an existing site",
+        "print and poster layout",
+        "backend work"
+      ],
+      "requires": [
+        "animation-toolkit",
+        "fluid-interface-motion"
+      ],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": "the brief and its supplied assets",
+      "outputs": [
+        "built page",
+        "motion plan",
+        "gate report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "threeui-webgl-ui-components",
+      "path": "skills/ui-ux-design/threeui-webgl-ui-components/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "How to build one premium WebGL or CSS interface element: signed distance shapes, ripple and pointer warp, rim light by arc length, noise grain, uniform-driven state, iframe isolation with a message bridge, variant adapters, and the fallback and cost rules.",
+      "triggers": [
+        "shader button",
+        "webgl element",
+        "premium cta",
+        "particle wordmark",
+        "background field",
+        "does webgl belong here"
+      ],
+      "exclusions": [
+        "full 3d scene work",
+        "plain css transition is enough",
+        "place, service or product page"
+      ],
+      "requires": [
+        "motion-principles"
+      ],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": "the element and its job",
+      "outputs": [
+        "one self-contained effect",
+        "fallback and cost note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
       "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
