@@ -26,7 +26,7 @@ li { margin: 0 0 .8mm; }
 <p class="kicker">Universal Agentic Skills</p>
 <h1>Usage guide</h1>
 <p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
-<p class="small">Generated 2026-12-24 from the tree itself: 76 skills across 19 categories, 44 with test cases, 56 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<p class="small">Generated 2026-12-25 from the tree itself: 79 skills across 19 categories, 44 with test cases, 56 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
 <h2>How to use this guide</h2>
 <ol>
 <li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
@@ -89,6 +89,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>outreach-drafting</code></td><td>marketing</td><td>Draft a first-contact message that is specific, short and honest: one reason for writing, one piece of evidence you looked, one ask, and no manufactured urgency.</td><td>R2-R3</td></tr>
 <tr><td><code>paste-safe-html-typesetting</code></td><td>marketing</td><td>Turn a Markdown, Word, PDF or plain-text article into HTML that keeps its styling when pasted into an editor that strips CSS (newsletter builders, CMS rich-text fields, social publ...</td><td>R0-R2</td></tr>
 <tr><td><code>directed-short-film</code></td><td>motion-design</td><td>Turn one idea into a short film with sound by deciding movement, light, camera and sound on a one-page direction sheet before any code, building the film as a single file whose eve...</td><td>R0-R1</td></tr>
+<tr><td><code>gsap-official-skills</code></td><td>motion-design</td><td>The base GSAP layer, taken from GreenSock's own agent skills. Correct API usage for tweens, easing and stagger, timelines and the position parameter, ScrollTrigger start and end, s...</td><td>R0-R1</td></tr>
 <tr><td><code>motion-principles</code></td><td>motion-design</td><td>Choose motion by intent rather than taste: easing curves named by what they communicate, duration by element weight, stagger spacing with a cap, the anticipation and follow-through...</td><td>R0-R1</td></tr>
 <tr><td><code>motion-spec-and-measure</code></td><td>motion-design</td><td>Reproduce a motion reference by measuring it first: frame timings, displacement, easing and hold durations, written as a spec, then built and compared frame by frame.</td><td>R1-R2</td></tr>
 <tr><td><code>storyboard-first-motion</code></td><td>motion-design</td><td>Lock a storyboard and a technical contract before building any motion or video: beats, durations, what moves, what the viewer must understand at each beat.</td><td>R1-R2</td></tr>
@@ -108,6 +109,8 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>design-critique</code></td><td>ui-ux-design</td><td>Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.</td><td>R0-R1</td></tr>
 <tr><td><code>fluid-interface-motion</code></td><td>ui-ux-design</td><td>The layer under "should this animate at all": feedback on pointer-down, 1:1 direct manipulation, springs described as damping ratio and response, velocity handoff and momentum proj...</td><td>R0-R1</td></tr>
 <tr><td><code>interaction-laws</code></td><td>ui-ux-design</td><td>The perception and behaviour rules that settle interaction decisions, each with the number behind it: Fitts on target size, Hick on how many options a screen offers, Miller on chun...</td><td>R0-R1</td></tr>
+<tr><td><code>taste-skill</code></td><td>ui-ux-design</td><td>Design and build a website, portfolio or dashboard from a brief and its assets, with a separate copywriting skill, a dealt motion system and a finish gate. Covers how a page's arch...</td><td>R0-R1</td></tr>
+<tr><td><code>threeui-webgl-ui-components</code></td><td>ui-ux-design</td><td>How to build the class of UI that ThreeUI ships, one self-contained WebGL or CSS effect per element, isolated in an iframe and configured by message. Covers the shader method (sign...</td><td>R0-R1</td></tr>
 <tr><td><code>ux-heuristics-audit</code></td><td>ui-ux-design</td><td>Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesig...</td><td>R1</td></tr>
 <tr><td><code>caption-and-audio-craft</code></td><td>video-production</td><td>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumpi...</td><td>R0-R1</td></tr>
 <tr><td><code>edit-pacing-and-captions</code></td><td>video-production</td><td>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</td><td>R2</td></tr>
@@ -521,6 +524,15 @@ li { margin: 0 0 .8mm; }
 <p class="small"><b>Requires:</b> motion-principles</p>
 </div>
 <div class="skill">
+<h3>gsap-official-skills <span class="tag">R0-R1</span></h3>
+<p class="small">skills/motion-design/gsap-official-skills/SKILL.md</p>
+<p>The base GSAP layer, taken from GreenSock's own agent skills. Correct API usage for tweens, easing and stagger, timelines and the position parameter, ScrollTrigger start and end, scrub versus toggleActions, pin, batch and containerAnimation, every plugin including SplitText, DrawSVG, MorphSVG, Flip, Draggable, Observer and CustomEase, the gsap.utils helpers, React useGSAP, Vue and Svelte cleanup, and the performance rules. Use whenever GSAP code is written or reviewed, when a scroll scene is built, when a plugin question comes up, or when an animation leaks, janks or fires at the wrong scroll position. Our motion skills sit above this one and supply the taste and the timings.</p>
+<p class="small"><b>What is inside:</b> 2293 words; sections: When to use, When not to use, The licence fact that changes how we answer, The method, The overlay on top of the official rules, Pitfalls we check before shipping, Acceptance checks, Credit; test cases: none; limits inside SKILL.md.</p>
+<p><b>When to use</b></p><ul><li>Any GSAP code is being written, reviewed or debugged, in vanilla JS, React, Vue, Svelte, Nuxt or a plain HTML page.</li><li>A scroll-linked scene, pin, scrub, parallax or horizontal pan is being built.</li><li>A plugin question comes up (text splitting, drawing SVG, morphing shapes, FLIP, drag, smooth scroll, scroll-to, custom eases, physics).</li><li>An animation leaks, runs on detached nodes, fires at the wrong scroll position, janks, or breaks after a font or image loads.</li></ul>
+<p><b>When not to use</b></p><ul><li>Deciding the timing, easing, choreography or personality of a motion. Use the motion principles skill and the brand motion system skill.</li><li>Deciding whether a page should move at all, or how much. Use the taste-skill motion rules and the fluid interface motion skill.</li><li>Rebuilding a specific reel frame by frame. Use the reel rebuild workflow or the reanimate skill.</li></ul>
+<p class="small"><b>Requires:</b> motion-principles</p>
+</div>
+<div class="skill">
 <h3>motion-principles <span class="tag">R0-R1</span></h3>
 <p class="small">skills/motion-design/motion-principles/SKILL.md</p>
 <p>Choose motion by intent rather than taste: easing curves named by what they communicate, duration by element weight, stagger spacing with a cap, the anticipation and follow-through pair, beat-sync maths, spring versus duration, a diagnosis table for motion that reads stiff, floaty, cheap or mechanical, and a direction layer of tone matrix, named personalities and a written motion-language spec. Use when motion feels wrong and you need the cause, or when choosing curves and timings for a reel or a site.</p>
@@ -706,6 +718,24 @@ li { margin: 0 0 .8mm; }
 <p class="small"><b>Requires:</b> ux-heuristics-audit</p>
 </div>
 <div class="skill">
+<h3>taste-skill <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/taste-skill/SKILL.md</p>
+<p>Design and build a website, portfolio or dashboard from a brief and its assets, with a separate copywriting skill, a dealt motion system and a finish gate. Covers how a page's architecture is chosen, how the hero entrance and section reveals are dealt rather than picked, the numbers that keep reveals quiet, the one held moment a page is allowed, the rule that shaders stay on tech pages, the copy tests worth keeping, and the browser checks that decide whether a page is finished. Use when a site has to be designed and built end to end from a brief, when generated pages look templated, when motion feels like a template rather than a page, or when the copy is the weak part.</p>
+<p class="small"><b>What is inside:</b> 2008 words; sections: When to use, When not to use, The idea that makes this skill different: things are dealt, not chosen, Architecture before layout, The motion floor, with its numbers, The one big moment, Effects are dealt by fit, The copy rules worth keeping; test cases: none; limits inside SKILL.md.</p>
+<p><b>When to use</b></p><ul><li>A site, portfolio, product page or working dashboard has to be designed and built end to end from a brief and supplied assets.</li><li>A generated page looks generic: correct sections, correct spacing, and still obviously a template.</li><li>Motion on a page needs a decision, not an opinion: what moves, how far, how long, how many things move.</li><li>The copy is the weak part of a build, or a page needs its wording tested rather than rewritten.</li></ul>
+<p><b>When not to use</b></p><ul><li>A recreated site or a reel rebuild. Those have their own pipelines in an internal recreation pipeline and the motion skills.</li><li>Backend or data work. This skill stops at the rendered page.</li><li>A one-page internal document, a poster or a print layout. the print layout skill covers print.</li></ul>
+<p class="small"><b>Requires:</b> animation-toolkit, fluid-interface-motion</p>
+</div>
+<div class="skill">
+<h3>threeui-webgl-ui-components <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/threeui-webgl-ui-components/SKILL.md</p>
+<p>How to build the class of UI that ThreeUI ships, one self-contained WebGL or CSS effect per element, isolated in an iframe and configured by message. Covers the shader method (signed distance shapes, ripple and pointer warp, rim light with per-pixel chroma, value noise grain), the effect families worth stealing (liquid metal buttons, constellation and ribbon fields, text on a path, typography vortex, CRT, globe, spark badge, shader CTAs), and the packaging pattern that makes them reusable (raw HTML source, React wrapper, postMessage config bridge, variant adapters, per-component npm subpaths). Use when a page needs one premium shader or glass element, a button or loader that has to feel expensive, a wordmark built from particles, or when deciding whether WebGL belongs on a page at all.</p>
+<p class="small"><b>What is inside:</b> 1928 words; sections: When to use, When not to use, The shader method, as their code actually does it, The effect families worth knowing, The packaging pattern, How we use it without shipping the catalogue, Licence and assets, Acceptance checks; test cases: none; limits inside SKILL.md.</p>
+<p><b>When to use</b></p><ul><li>A page needs one element that feels expensive: a hero button, a loader, a badge, a wordmark, a CTA, a background field.</li><li>A shader element has to be built from scratch and the question is how to structure it (one canvas, one fragment pass, uniforms in, message out).</li><li>Deciding whether a WebGL element belongs on a page at all.</li><li>Building a component catalogue or demo shell for our own effects.</li></ul>
+<p><b>When not to use</b></p><ul><li>A page that is not tech, gaming, AI or premium hardware. Shader and WebGL stay on those pages; on a restaurant, a hotel or a service site they read as decoration. The taste-skill effects rule and the effects references decide this.</li><li>A full 3D scene, a product turning in space, a living world. That is `three.js` scene work (the director skill has a 3D stage), not a UI element.</li><li>Motion timing and choreography questions. Use the motion principles skill and the brand motion system skill.</li></ul>
+<p class="small"><b>Requires:</b> motion-principles</p>
+</div>
+<div class="skill">
 <h3>ux-heuristics-audit <span class="tag">R1</span></h3>
 <p class="small">skills/ui-ux-design/ux-heuristics-audit/SKILL.md</p>
 <p>Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesign, after build, or when a flow underperforms.</p>
@@ -835,4 +865,4 @@ li { margin: 0 0 .8mm; }
 </div>
 <h2>Keeping this guide true</h2>
 <p>The guide is generated from the tree, so it cannot drift the way a hand-written list does. After any change to the skill set, the registry, or a skill's limits, run <code>python3 scripts/usage_guide.py</code> and commit the regenerated <code>docs/usage-guide.html</code> and <code>docs/usage-guide.pdf</code> in the same change. A skill printed with an "unregistered" tag is a defect to fix, not a state to leave.</p>
-<p class="small">Generated 2026-12-24.</p></body></html>
+<p class="small">Generated 2026-12-25.</p></body></html>
