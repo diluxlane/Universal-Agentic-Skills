@@ -23,7 +23,7 @@ This is the shortest and most useful of the UGC repos. It says why AI video look
 
 ## When not to use
 
-- Script, hook or platform-rule decisions. Those are in the varg entry and the marketing entries.
+- Script, hook or platform-rule decisions. Those are separate from how a clip is made to look real.
 - The edit, captions, loudness and export. Those are in the edit chain and the site media entries.
 - Our own code-based motion work, which is not generated video at all.
 

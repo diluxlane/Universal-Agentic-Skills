@@ -1,6 +1,6 @@
 ---
 name: silent-ugc-hook-cloning
-description: Clone a viral silent TikTok app-ad hook with your own AI actor and your own app demo, and scale it into an account of 10 to 20 videos around one face. Covers the two modes, the interview, the Arcads MCP call sequence, the yt-dlp and ffmpeg steps that split hook from demo, the nano-banana and gpt-image face-swap prompts, the Seedance 2.5 motion transfer prompt that carries the original performance, the text overlay and stitch, the gesture and scene libraries, and the credit model. Use when a viral app ad should be recreated with our actor, when a TikTok account has to look like one consistent creator, or when hook text variants are needed cheaply.
+description: Clone a viral silent TikTok app-ad hook with your own AI actor and your own app demo, and scale it into an account of 10 to 20 videos around one face. Covers the two modes, the interview, the Arcads MCP call sequence, the yt-dlp and ffmpeg steps that split hook from demo, the nano-banana and gpt-image face-swap prompts, the Seedance 2.5 motion transfer prompt that carries the original performance, the text overlay and stitch, the gesture and scene libraries, and the credit model. Use when a viral app ad should be recreated with your own actor, when a TikTok account has to look like one consistent creator, or when hook text variants are needed cheaply.
 metadata:
   version: "1.0.0"
   maturity: "L2"

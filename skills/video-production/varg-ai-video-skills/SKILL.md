@@ -25,9 +25,9 @@ The 85 skills are not 85 separate things to learn. They are one production syste
 
 ## When not to use
 
-- Our own reel pipeline and the motion graphics rebuild work. Those are `motion-graphics-animation` entries, and they do not need credits.
-- A site recording or showcase video: `site-recording-method` and `site-media-encoding`.
-- Colour grading and voice mastering of real footage: `colour-grading-and-voice`.
+- Code-based motion work and motion graphics rebuilt from a reference: no generation credits are involved.
+- Recording a website for a showcase video, or encoding the clips afterwards.
+- Colour grading and voice mastering of footage you already have.
 
 ## The tool surface
 

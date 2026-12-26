@@ -23,7 +23,7 @@ Where the other repos give one pipeline, this one gives the campaign around it: 
 
 ## When not to use
 
-- Deciding whether the claim is allowed. That is the varg entry and the marketing entry.
+- Deciding whether a claim is allowed. That is a compliance and platform-rules question, not a production one.
 - Editing real footage. That is the FFmpeg chain.
 
 ## Settled defaults, never re-asked
