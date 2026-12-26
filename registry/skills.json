@@ -1,7 +1,274 @@
 {
   "schema": "uas/registry/v1",
-  "count": 79,
+  "count": 87,
   "skills": [
+    {
+      "id": "photos-to-3d-reconstruction",
+      "path": "skills/3d-cad/photos-to-3d-reconstruction/SKILL.md",
+      "type": "skill",
+      "category": "3d-cad",
+      "summary": "Turn photos or video into depth, point clouds, meshes or COLMAP scenes, with the GPU cost and the weight licence stated.",
+      "triggers": [
+        "depth parallax",
+        "point cloud",
+        "GLB from photos"
+      ],
+      "exclusions": [
+        "clean product render",
+        "no GPU"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "gpu-runtime",
+        "viewer"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "capture",
+        "intended output"
+      ],
+      "outputs": [
+        "mesh or point cloud",
+        "licence note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-051"
+      ],
+      "eval_ids": [
+        "skills/3d-cad/photos-to-3d-reconstruction/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "accessibility-audit",
+      "path": "skills/accessibility/accessibility-audit/SKILL.md",
+      "type": "domain-skill",
+      "category": "accessibility",
+      "summary": "Audit an interface against the WCAG 2.2 criteria that actually get missed: names and roles, focus order and visibility, keyboard traps, form labelling, error identification, target size and motion.",
+      "triggers": [
+        "An interface is being delivered or reviewed",
+        "An accessibility statement is being made"
+      ],
+      "exclusions": [
+        "A non-interactive artefact"
+      ],
+      "requires": [
+        "accessibility-contrast-check"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "The page or app",
+        "The interaction set"
+      ],
+      "outputs": [
+        "Findings mapped to WCAG criteria",
+        "Keyboard walk notes",
+        "Untested areas"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/accessibility/accessibility-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "accessibility-contrast-check",
+      "path": "skills/accessibility/accessibility-contrast-check/SKILL.md",
+      "type": "domain-skill",
+      "category": "accessibility",
+      "summary": "Compute the WCAG 2.2 contrast ratio between two hex colours and report AA and AAA results for normal and large text. Ships with a tested script; use it instead of eyeballing contrast.",
+      "triggers": [
+        "Text or UI colour pair is being chosen or reviewed",
+        "An accessibility claim is being made"
+      ],
+      "exclusions": [
+        "No colour pair is involved"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Foreground hex (3 or 6 digits, optional leading #)",
+        "Background hex"
+      ],
+      "outputs": [
+        "Ratio to two decimals",
+        "Pass or fail per level",
+        "Input echo for reproducibility"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/accessibility/accessibility-contrast-check/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "human-paced-computer-use",
+      "path": "skills/computer-use/human-paced-computer-use/SKILL.md",
+      "type": "domain-skill",
+      "category": "computer-use",
+      "summary": "Operate a browser or app like a careful person: read before clicking, wait for the state change, type at a human rate, verify the result, and stop on anything that looks like a security challenge.",
+      "triggers": [
+        "Any browser or UI operation is being driven",
+        "An automation is being blocked or misclicking"
+      ],
+      "exclusions": [
+        "A native API covers the same operation"
+      ],
+      "requires": [
+        "error-recovery-and-checkpoints"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "cloud_browser"
+      ],
+      "permission_class": "R1-R3",
+      "inputs": [
+        "The site and the goal",
+        "What the page must show before the next step"
+      ],
+      "outputs": [
+        "Action log",
+        "Verified page state after each step",
+        "Block reports"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "skills/computer-use/human-paced-computer-use/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "supervised-desktop-control",
+      "path": "skills/computer-use/supervised-desktop-control/SKILL.md",
+      "type": "skill",
+      "category": "computer-use",
+      "summary": "Drive a real desktop from an agent with an instant human stop and a local approval gate for destructive steps.",
+      "triggers": [
+        "desktop control",
+        "native app automation",
+        "computer use safety"
+      ],
+      "exclusions": [
+        "API-reachable task",
+        "unattended destructive work"
+      ],
+      "requires": [
+        "human-paced-computer-use"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "desktop-runtime",
+        "screenshot"
+      ],
+      "permission_class": "R1-R3",
+      "inputs": [
+        "task as an observable end state",
+        "machine and OS"
+      ],
+      "outputs": [
+        "step record",
+        "verified end state"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-044"
+      ],
+      "eval_ids": [
+        "skills/computer-use/supervised-desktop-control/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "voice-desktop-agent",
+      "path": "skills/computer-use/voice-desktop-agent/SKILL.md",
+      "type": "skill",
+      "category": "computer-use",
+      "summary": "Bound a vision model's desktop actions with one tool, a small command grammar, a by-id element path and a re-observe loop.",
+      "triggers": [
+        "computer-use agent",
+        "vision model desktop",
+        "accessibility tree actions"
+      ],
+      "exclusions": [
+        "single API call",
+        "no grounding source"
+      ],
+      "requires": [
+        "supervised-desktop-control"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "screenshot",
+        "input-injector"
+      ],
+      "permission_class": "R1-R3",
+      "inputs": [
+        "platform capabilities",
+        "model tool format"
+      ],
+      "outputs": [
+        "command grammar",
+        "risk gate",
+        "verification signal"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-045"
+      ],
+      "eval_ids": [
+        "skills/computer-use/voice-desktop-agent/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
     {
       "id": "master-adaptive-execution",
       "path": "skills/universal-master/controllers/master-adaptive-execution/SKILL.md",
@@ -772,133 +1039,6 @@
       "status": "active"
     },
     {
-      "id": "accessibility-audit",
-      "path": "skills/accessibility/accessibility-audit/SKILL.md",
-      "type": "domain-skill",
-      "category": "accessibility",
-      "summary": "Audit an interface against the WCAG 2.2 criteria that actually get missed: names and roles, focus order and visibility, keyboard traps, form labelling, error identification, target size and motion.",
-      "triggers": [
-        "An interface is being delivered or reviewed",
-        "An accessibility statement is being made"
-      ],
-      "exclusions": [
-        "A non-interactive artefact"
-      ],
-      "requires": [
-        "accessibility-contrast-check"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "cloud_browser"
-      ],
-      "permission_class": "R1",
-      "inputs": [
-        "The page or app",
-        "The interaction set"
-      ],
-      "outputs": [
-        "Findings mapped to WCAG criteria",
-        "Keyboard walk notes",
-        "Untested areas"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [
-        "skills/accessibility/accessibility-audit/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "accessibility-contrast-check",
-      "path": "skills/accessibility/accessibility-contrast-check/SKILL.md",
-      "type": "domain-skill",
-      "category": "accessibility",
-      "summary": "Compute the WCAG 2.2 contrast ratio between two hex colours and report AA and AAA results for normal and large text. Ships with a tested script; use it instead of eyeballing contrast.",
-      "triggers": [
-        "Text or UI colour pair is being chosen or reviewed",
-        "An accessibility claim is being made"
-      ],
-      "exclusions": [
-        "No colour pair is involved"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "python3"
-      ],
-      "permission_class": "R2",
-      "inputs": [
-        "Foreground hex (3 or 6 digits, optional leading #)",
-        "Background hex"
-      ],
-      "outputs": [
-        "Ratio to two decimals",
-        "Pass or fail per level",
-        "Input echo for reproducibility"
-      ],
-      "maturity": "L3",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [
-        "skills/accessibility/accessibility-contrast-check/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "human-paced-computer-use",
-      "path": "skills/computer-use/human-paced-computer-use/SKILL.md",
-      "type": "domain-skill",
-      "category": "computer-use",
-      "summary": "Operate a browser or app like a careful person: read before clicking, wait for the state change, type at a human rate, verify the result, and stop on anything that looks like a security challenge.",
-      "triggers": [
-        "Any browser or UI operation is being driven",
-        "An automation is being blocked or misclicking"
-      ],
-      "exclusions": [
-        "A native API covers the same operation"
-      ],
-      "requires": [
-        "error-recovery-and-checkpoints"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "cloud_browser"
-      ],
-      "permission_class": "R1-R3",
-      "inputs": [
-        "The site and the goal",
-        "What the page must show before the next step"
-      ],
-      "outputs": [
-        "Action log",
-        "Verified page state after each step",
-        "Block reports"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [
-        "skills/computer-use/human-paced-computer-use/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
       "id": "csv-data-quality",
       "path": "skills/data-analysis/csv-data-quality/SKILL.md",
       "type": "domain-skill",
@@ -975,6 +1115,54 @@
       "source_ids": [],
       "eval_ids": [
         "skills/defensive-security/permission-and-secret-hygiene/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "source-first-security-audit",
+      "path": "skills/defensive-security/source-first-security-audit/SKILL.md",
+      "type": "skill",
+      "category": "defensive-security",
+      "summary": "Audit code with findings that carry a source trace and three verdicts instead of a checklist score.",
+      "triggers": [
+        "security review",
+        "pre-merge security pass",
+        "threat model"
+      ],
+      "exclusions": [
+        "third-party systems",
+        "no permission"
+      ],
+      "requires": [
+        "permission-and-secret-hygiene",
+        "evidence-verification"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "code-search",
+        "sandbox"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "repository and permission",
+        "trust boundaries"
+      ],
+      "outputs": [
+        "findings",
+        "coverage ledger"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-050"
+      ],
+      "eval_ids": [
+        "skills/defensive-security/source-first-security-audit/tests/cases.md"
       ],
       "compatibility_targets": [
         "markdown-only",
@@ -1159,6 +1347,289 @@
       "status": "active"
     },
     {
+      "id": "brand-mark-design",
+      "path": "skills/graphic-design/brand-mark-design/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "A logo or wordmark as a process: brief, category cliches, concepts, SVG construction in black, optical correction, the small-size and shelf tests, a concept checkpoint, then the kit.",
+      "triggers": [
+        "logo",
+        "wordmark",
+        "monogram",
+        "app icon",
+        "identity refresh",
+        "logo critique"
+      ],
+      "exclusions": [
+        "brand strategy and naming",
+        "full identity systems",
+        "print production"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "svg",
+        "renderer"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "brand name and adjectives",
+        "audience and competitors",
+        "where the mark must work"
+      ],
+      "outputs": [
+        "mark concepts",
+        "SVG masters",
+        "variant exports",
+        "usage guide"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-055"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "figma-file-structure",
+      "path": "skills/graphic-design/figma-file-structure/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Structure a Figma file so it survives editing: token foundations first, a bound Foundations frame, auto layout everywhere, bind rather than type.",
+      "triggers": [
+        "Figma file",
+        "design system in Figma",
+        "variables and text styles",
+        "file structure review"
+      ],
+      "exclusions": [
+        "choosing visual values",
+        "prototyping",
+        "handoff specification"
+      ],
+      "requires": [
+        "style-direction-registry"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "figma"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "the file and its existing tokens"
+      ],
+      "outputs": [
+        "token layers",
+        "named styles",
+        "a structured file"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-058"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "isometric-explainer-figures",
+      "path": "skills/graphic-design/isometric-explainer-figures/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Explain a mechanism by drawing it as a real isometric object with one model driving parts and readout, verified geometry and a framed card.",
+      "triggers": [
+        "isometric illustration",
+        "explanatory figure",
+        "technical drawing",
+        "how it works figure",
+        "interactive explainer"
+      ],
+      "exclusions": [
+        "charts",
+        "offline 3D rendering",
+        "article copy"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "svg",
+        "renderer"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "the mechanism and its audience"
+      ],
+      "outputs": [
+        "isometric figure",
+        "readout card",
+        "print or page"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-061"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "print-layout-as-code",
+      "path": "skills/graphic-design/print-layout-as-code/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Lay out posters, carousels and PDFs in HTML/CSS on a grid, render with bleed and previews, and preflight for print.",
+      "triggers": [
+        "poster",
+        "flyer",
+        "carousel",
+        "print PDF"
+      ],
+      "exclusions": [
+        "motion work",
+        "non-technical editing"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "headless-browser",
+        "python"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "format and content",
+        "print requirements"
+      ],
+      "outputs": [
+        "PDF with bleed",
+        "preflight report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-049"
+      ],
+      "eval_ids": [
+        "skills/graphic-design/print-layout-as-code/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "style-direction-registry",
+      "path": "skills/graphic-design/style-direction-registry/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Name, shortlist, choose and hold a visual direction, with the token shape each family implies and what it excludes.",
+      "triggers": [
+        "visual direction",
+        "art direction",
+        "style choice",
+        "design language"
+      ],
+      "exclusions": [
+        "producing a token set",
+        "contrast verification",
+        "brand strategy"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "none"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "product type and audience",
+        "the feeling wanted"
+      ],
+      "outputs": [
+        "chosen direction with rules and exclusions"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-057"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "ui-review-rules",
+      "path": "skills/graphic-design/ui-review-rules/SKILL.md",
+      "type": "skill",
+      "category": "graphic-design",
+      "summary": "Review an interface against ten ranked categories with anti-patterns, from accessibility and touch to charts and data.",
+      "triggers": [
+        "UI review",
+        "design review",
+        "pre-ship check",
+        "accessibility pass",
+        "interface audit"
+      ],
+      "exclusions": [
+        "usability testing",
+        "WCAG conformance audit",
+        "brand direction"
+      ],
+      "requires": [
+        "visual-hierarchy-and-type"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "screenshot",
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the screen and the task it serves"
+      ],
+      "outputs": [
+        "ranked findings with evidence"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-056"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
       "id": "visual-hierarchy-and-type",
       "path": "skills/graphic-design/visual-hierarchy-and-type/SKILL.md",
       "type": "domain-skill",
@@ -1192,6 +1663,52 @@
       "eval_ids": [
         "skills/graphic-design/visual-hierarchy-and-type/tests/cases.md"
       ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "landing-page-build",
+      "path": "skills/marketing/landing-page-build/SKILL.md",
+      "type": "skill",
+      "category": "marketing",
+      "summary": "One offer, one audience, one primary action: intake in a batch, structure from objections, conversion and copy rules, real content, states, pre-ship check.",
+      "triggers": [
+        "landing page",
+        "marketing page",
+        "conversion page",
+        "hero section",
+        "nobody signs up"
+      ],
+      "exclusions": [
+        "visual system values",
+        "analytics implementation",
+        "A/B testing"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "offer",
+        "audience",
+        "traffic source",
+        "proof"
+      ],
+      "outputs": [
+        "page structure and copy direction"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-058"
+      ],
+      "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
         "router"
@@ -1235,6 +1752,185 @@
       "source_ids": [],
       "eval_ids": [
         "skills/marketing/outreach-drafting/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "paste-safe-html-typesetting",
+      "path": "skills/marketing/paste-safe-html-typesetting/SKILL.md",
+      "type": "skill",
+      "category": "marketing",
+      "summary": "Article to inline-styled HTML that survives an editor which strips CSS: normalise, pick a theme, choose components from a recipe, assemble from the library, validate.",
+      "triggers": [
+        "paste-safe HTML",
+        "newsletter HTML",
+        "CMS rich text",
+        "WeChat typesetting",
+        "styled article"
+      ],
+      "exclusions": [
+        "web pages",
+        "landing pages",
+        "image production"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "python3"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "Markdown, Word, PDF or plain text article"
+      ],
+      "outputs": [
+        "inline-styled HTML",
+        "preview"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-059"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "directed-short-film",
+      "path": "skills/motion-design/directed-short-film/SKILL.md",
+      "type": "skill",
+      "category": "motion-design",
+      "summary": "Direct one idea into a short film with sound: a direction sheet, deterministic frames, checks and a rendered mp4.",
+      "triggers": [
+        "launch film",
+        "brand piece",
+        "short animation"
+      ],
+      "exclusions": [
+        "reproduce a reel",
+        "live action"
+      ],
+      "requires": [
+        "motion-principles"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "headless-browser",
+        "ffmpeg"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "one idea",
+        "format and duration"
+      ],
+      "outputs": [
+        "direction sheet",
+        "film source",
+        "render"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-052"
+      ],
+      "eval_ids": [
+        "skills/motion-design/directed-short-film/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "gsap-official-skills",
+      "path": "skills/motion-design/gsap-official-skills/SKILL.md",
+      "type": "skill",
+      "category": "motion-design",
+      "summary": "Correct GSAP API usage from the library author's own agent skills: tweens and transform aliases, timelines and the position parameter, ScrollTrigger start and end, scrub versus toggleActions, pin, batch and containerAnimation, every plugin, utils, React and framework cleanup, performance.",
+      "triggers": [
+        "gsap",
+        "scrolltrigger",
+        "animation library",
+        "splittext",
+        "scroll animation",
+        "timeline sequencing",
+        "useGSAP"
+      ],
+      "exclusions": [
+        "choosing what should move",
+        "non-GSAP animation libraries the user already chose"
+      ],
+      "requires": [
+        "motion-principles"
+      ],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the animation intent and the page or component"
+      ],
+      "outputs": [
+        "correct GSAP implementation",
+        "pitfalls checked"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "motion-principles",
+      "path": "skills/motion-design/motion-principles/SKILL.md",
+      "type": "skill",
+      "category": "motion-design",
+      "summary": "Choose curves, durations, stagger and springs by intent, and diagnose motion that reads stiff, floaty, cheap or mechanical.",
+      "triggers": [
+        "motion feels wrong",
+        "curve choice",
+        "stagger"
+      ],
+      "exclusions": [
+        "interface press feedback",
+        "film direction"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "animation-runtime"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "element role and tone",
+        "medium"
+      ],
+      "outputs": [
+        "curve decisions",
+        "motion-language spec"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-054"
+      ],
+      "eval_ids": [
+        "skills/motion-design/motion-principles/tests/cases.md"
       ],
       "compatibility_targets": [
         "markdown-only",
@@ -1547,6 +2243,67 @@
       "status": "active"
     },
     {
+      "id": "universal-master",
+      "path": "skills/universal-master/SKILL.md",
+      "type": "master",
+      "category": "orchestration",
+      "summary": "One entry point: normalize intent, choose a mode, route to the minimum sufficient skills, run a bounded plan, verify and report.",
+      "triggers": [
+        "unknown task type",
+        "multi-domain request",
+        "no obvious skill"
+      ],
+      "exclusions": [
+        "a single skill obviously covers the request"
+      ],
+      "requires": [],
+      "optional_dependencies": [
+        "master-universal-orchestrator",
+        "master-intent-intelligence",
+        "master-strategic-planning",
+        "master-skill-discovery",
+        "master-multi-skill-composition",
+        "master-tool-intelligence",
+        "master-deep-research",
+        "master-critical-thinking",
+        "master-problem-solving",
+        "master-software-engineering",
+        "master-creative-intelligence",
+        "master-computer-use",
+        "master-data-intelligence",
+        "master-context-management",
+        "master-adaptive-execution",
+        "master-error-recovery",
+        "master-security-privacy",
+        "master-quality-assurance",
+        "master-evidence-verification",
+        "master-continuous-improvement"
+      ],
+      "tools": [
+        "any"
+      ],
+      "permission_class": "R0-R3",
+      "inputs": [
+        "the request"
+      ],
+      "outputs": [
+        "VERIFIED, PARTIAL or BLOCKED report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [
+        "evaluations/routing-cases.jsonl",
+        "evaluations/gate-cases.jsonl"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
       "id": "evaluation-and-maturity",
       "path": "skills/quality-assurance/evaluation-and-maturity/SKILL.md",
       "type": "domain-skill",
@@ -1767,6 +2524,101 @@
       "status": "active"
     },
     {
+      "id": "seo-audit-suite",
+      "path": "skills/seo/seo-audit-suite/SKILL.md",
+      "type": "skill",
+      "category": "seo",
+      "summary": "Audit search performance in cause-first order: indexation, rendering, structure, content, authority, specialist surfaces, AI-search citability, drift, each finding with evidence.",
+      "triggers": [
+        "SEO audit",
+        "not ranking",
+        "indexing problem",
+        "content clusters",
+        "AI search visibility",
+        "search traffic dropped"
+      ],
+      "exclusions": [
+        "paid search",
+        "CMS implementation",
+        "legal review"
+      ],
+      "requires": [
+        "modern-web-platform"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "browser",
+        "search console exports"
+      ],
+      "permission_class": "R0-R2",
+      "inputs": [
+        "site scope and locale"
+      ],
+      "outputs": [
+        "ranked findings with evidence",
+        "fix owners"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-063"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "aesthetic-critique",
+      "path": "skills/ui-ux-design/aesthetic-critique/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Judge a visual in a fixed seven-step order and turn the judgement into three to five concrete changes.",
+      "triggers": [
+        "does this look good",
+        "design review",
+        "flat design"
+      ],
+      "exclusions": [
+        "copy or data review",
+        "wrong brief"
+      ],
+      "requires": [
+        "design-critique"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "image-editor",
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "artefact at real size",
+        "purpose and audience"
+      ],
+      "outputs": [
+        "ordered critique",
+        "change list"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-048"
+      ],
+      "eval_ids": [
+        "skills/ui-ux-design/aesthetic-critique/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
       "id": "design-critique",
       "path": "skills/ui-ux-design/design-critique/SKILL.md",
       "type": "domain-skill",
@@ -1800,6 +2652,191 @@
       "eval_ids": [
         "skills/ui-ux-design/design-critique/tests/cases.md"
       ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "fluid-interface-motion",
+      "path": "skills/ui-ux-design/fluid-interface-motion/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Make interactive motion feel physical: instant response, direct manipulation, interruptible springs, momentum projection and reduced-motion equivalents.",
+      "triggers": [
+        "interaction motion",
+        "feels janky",
+        "spring tuning"
+      ],
+      "exclusions": [
+        "print",
+        "decorative motion"
+      ],
+      "requires": [
+        "design-critique"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "component and input types",
+        "product tone"
+      ],
+      "outputs": [
+        "motion decisions",
+        "audit result"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-047"
+      ],
+      "eval_ids": [
+        "skills/ui-ux-design/fluid-interface-motion/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "interaction-laws",
+      "path": "skills/ui-ux-design/interaction-laws/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "The laws that settle interaction decisions, with the number behind each, and the patterns they govern, including state-machine modelling.",
+      "triggers": [
+        "interaction law",
+        "Fitts",
+        "Hick",
+        "Miller",
+        "Doherty",
+        "Jakob",
+        "Tesler",
+        "state machine",
+        "target size",
+        "response time",
+        "options on screen"
+      ],
+      "exclusions": [
+        "visual system values",
+        "motion tokens",
+        "usability sessions"
+      ],
+      "requires": [
+        "ux-heuristics-audit"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "none"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the interaction and its platform"
+      ],
+      "outputs": [
+        "specified behaviour",
+        "state machine"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-060"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "taste-skill",
+      "path": "skills/ui-ux-design/taste-skill/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Design and build a site, portfolio or dashboard from a brief: a dealt plan with one value per decision, a measured motion floor, one held moment a page, an effects fit rule, checkable copy rules and a finish gate.",
+      "triggers": [
+        "design a site from a brief",
+        "generated page looks templated",
+        "motion needs numbers",
+        "weak page copy",
+        "finish check"
+      ],
+      "exclusions": [
+        "recreating an existing site",
+        "print and poster layout",
+        "backend work"
+      ],
+      "requires": [
+        "animation-toolkit",
+        "fluid-interface-motion"
+      ],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the brief and its supplied assets"
+      ],
+      "outputs": [
+        "built page",
+        "motion plan",
+        "gate report"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "threeui-webgl-ui-components",
+      "path": "skills/ui-ux-design/threeui-webgl-ui-components/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "How to build one premium WebGL or CSS interface element: signed distance shapes, ripple and pointer warp, rim light by arc length, noise grain, uniform-driven state, iframe isolation with a message bridge, variant adapters, and the fallback and cost rules.",
+      "triggers": [
+        "shader button",
+        "webgl element",
+        "premium cta",
+        "particle wordmark",
+        "background field",
+        "does webgl belong here"
+      ],
+      "exclusions": [
+        "full 3d scene work",
+        "plain css transition is enough",
+        "place, service or product page"
+      ],
+      "requires": [
+        "motion-principles"
+      ],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the element and its job"
+      ],
+      "outputs": [
+        "one self-contained effect",
+        "fallback and cost note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
         "router"
@@ -1851,6 +2888,94 @@
       "status": "active"
     },
     {
+      "id": "caption-and-audio-craft",
+      "path": "skills/video-production/caption-and-audio-craft/SKILL.md",
+      "type": "skill",
+      "category": "video-production",
+      "summary": "Captions that read muted, a mix that ducks under the voice, and cut rhythm by format.",
+      "triggers": [
+        "captions",
+        "reel mix",
+        "vertical export"
+      ],
+      "exclusions": [
+        "long-form horizontal",
+        "client caption template"
+      ],
+      "requires": [
+        "edit-pacing-and-captions"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "ffmpeg",
+        "loudness-meter"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "cut and platform",
+        "transcript timings"
+      ],
+      "outputs": [
+        "caption file",
+        "measured mix"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-053"
+      ],
+      "eval_ids": [
+        "skills/video-production/caption-and-audio-craft/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "contentskills-production-system",
+      "path": "skills/video-production/contentskills-production-system/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Produce short vertical video to a measured standard: language decided first, visual density and pace floors, reference copied by measured pace, hooks from a 100-framework library, draft-then-animate with a QA gate, and a spend ledger with hard caps.",
+      "triggers": [
+        "A vertical video has to be produced at volume",
+        "A reference look and pace has to be copied",
+        "Generated footage has to stay inside a budget"
+      ],
+      "tools": [
+        "ffmpeg",
+        "image and video models"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Brief or script",
+        "Reference media",
+        "Budget cap"
+      ],
+      "outputs": [
+        "Storyboard",
+        "Cut video",
+        "Hooks and captions",
+        "Ledger entries"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
       "id": "edit-pacing-and-captions",
       "path": "skills/video-production/edit-pacing-and-captions/SKILL.md",
       "type": "domain-skill",
@@ -1896,6 +3021,47 @@
       "status": "active"
     },
     {
+      "id": "ugc-script-and-montage",
+      "path": "skills/video-production/ugc-script-and-montage/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Write and audit a UGC ad script, then montage it: the causal angle, the hook and body test matrix, 2.5 words per second with per-model ceilings, a ten-gate anti-slop audit, competitor pace analysis, and an edit with captions in the safe zone at the right loudness.",
+      "triggers": [
+        "A UGC ad script has to be written or audited",
+        "A competitor's edit rhythm has to be matched",
+        "Recorded clips have to be assembled into a captioned vertical ad"
+      ],
+      "tools": [
+        "ffmpeg",
+        "python"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Product brief",
+        "Niche research",
+        "Clips"
+      ],
+      "outputs": [
+        "Three scripts",
+        "Beat sheets",
+        "Montage settings",
+        "Finished ad"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
       "id": "media-rights-and-sourcing",
       "path": "skills/video-production/media-rights-and-sourcing/SKILL.md",
       "type": "domain-skill",
@@ -1931,6 +3097,300 @@
       "eval_ids": [
         "skills/video-production/media-rights-and-sourcing/tests/cases.md"
       ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "muse-ugc-walkthrough",
+      "path": "skills/video-production/muse-ugc-walkthrough/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Run a seven-step UGC walkthrough with a person: project folder and progress file, manual and automatic routes, the master-image rule that stops face drift, English prompts for realism, per-step self-checks, and the graduation rule that removes checkpoints.",
+      "triggers": [
+        "A person has to be walked through a UGC video",
+        "Work spans several sessions",
+        "A reference photo has to become a reusable prompt"
+      ],
+      "tools": [
+        "image and video models"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "Reference photo",
+        "Product facts",
+        "Purpose and audience"
+      ],
+      "outputs": [
+        "Master image",
+        "Shot list",
+        "Clips",
+        "Cut video",
+        "Rules file"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
+      "id": "silent-ugc-hook-cloning",
+      "path": "skills/video-production/silent-ugc-hook-cloning/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Clone a silent TikTok app-ad hook onto your own actor and app demo, then scale it into a one-face account: hook boundary detection, face swap, motion transfer, text overlay, stitching and the credit model.",
+      "triggers": [
+        "A viral app ad has to be recreated",
+        "An account has to look like one consistent creator",
+        "Hook text variants are needed cheaply"
+      ],
+      "tools": [
+        "arcads mcp",
+        "yt-dlp",
+        "ffmpeg"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "TikTok source URL",
+        "Actor image",
+        "App demo recording"
+      ],
+      "outputs": [
+        "Hook clip",
+        "Actor scene image",
+        "Finished variations"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
+      "id": "supercmo-campaign-skills",
+      "path": "skills/video-production/supercmo-campaign-skills/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Run a full ad campaign from one product: the product description that holds a product identical across shots, primary actions of two to three seconds, no rendered state changes, prompt writing per model with media labelling, plus product photos, image ads, actors, storyboards and competitor research.",
+      "triggers": [
+        "A product has to become a campaign",
+        "A generated clip breaks the product or the hands",
+        "A prompt has to be written for a named model"
+      ],
+      "tools": [
+        "image and video models"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Product photo or link",
+        "Brief",
+        "Campaign goal"
+      ],
+      "outputs": [
+        "Product description",
+        "Storyboards",
+        "Stills, clips and audio",
+        "Campaign plan"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
+      "id": "seedance-prompt-packs",
+      "path": "skills/video-production/seedance-prompt-packs/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Write Seedance 2.0 prompts for a specific look: the model's input limits, the two-second hook framework with twelve opener techniques, fifteen style packs, and a stateless casting routine that holds one creator and one product across an ad.",
+      "triggers": [
+        "A Seedance prompt is needed for a specific look",
+        "An opener has to stop the scroll in two seconds",
+        "A UGC ad has to be cast without a saved avatar"
+      ],
+      "tools": [
+        "higgsfield",
+        "image model"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Product",
+        "Offer",
+        "Persona and length"
+      ],
+      "outputs": [
+        "Style prompt",
+        "Keyframes",
+        "Clips",
+        "Stitched ad"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
+      "id": "ugc-realism-six-rules",
+      "path": "skills/video-production/ugc-realism-six-rules/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Make AI UGC read as phone footage: six realism rules, the character-sheet build, one reference per surviving detail, and a ten-block prompt with three-beat timing and an unfinished ending.",
+      "triggers": [
+        "An AI clip looks too clean or too perfect",
+        "A creator has to stay the same across clips",
+        "A prompt has to be written for any reference-capable model"
+      ],
+      "tools": [
+        "image and video models"
+      ],
+      "permission_class": "R1",
+      "inputs": [
+        "Character brief",
+        "Product references",
+        "Scene"
+      ],
+      "outputs": [
+        "Character sheet",
+        "Ten-block prompt",
+        "Reviewed clip"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [],
+      "optional_dependencies": []
+    },
+    {
+      "id": "varg-ai-video-skills",
+      "path": "skills/video-production/varg-ai-video-skills/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Plan and price an AI video or UGC ad on the varg API: model choice with duration limits, credits and dollars quoted before spending, stills-first approval, the UGC ad pipeline with claim rules, the three-layer hook system, and the FFmpeg edit chain to a captioned 9:16 file.",
+      "triggers": [
+        "An AI video or UGC ad has to be made on varg",
+        "A model has to be chosen and priced before generating",
+        "A clip has to be cut, captioned and delivered"
+      ],
+      "tools": [
+        "varg api",
+        "ffmpeg"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Product facts and assets",
+        "Where it runs",
+        "Budget"
+      ],
+      "outputs": [
+        "Priced plan",
+        "Generated stills and clips",
+        "Captioned 9:16 master",
+        "Cost record"
+      ],
+      "maturity": "L3",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [
+        "No budget approval"
+      ],
+      "optional_dependencies": []
+    },
+    {
+      "id": "youtube-channel-skills",
+      "path": "skills/video-production/youtube-channel-skills/SKILL.md",
+      "type": "skill",
+      "category": "video-production",
+      "summary": "Run a channel as jobs with evidence: hook scored before the take, title and thumbnail as one pairing, retention read second by second, edit decisions, Shorts found inside long videos, niche ranked by over-performance.",
+      "triggers": [
+        "YouTube",
+        "video hook",
+        "thumbnail and title",
+        "retention drop",
+        "Shorts",
+        "channel audit"
+      ],
+      "exclusions": [
+        "publishing",
+        "monetisation",
+        "copyright clearance"
+      ],
+      "requires": [
+        "edit-pacing-and-captions"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "retention export",
+        "transcript"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "channel and exports"
+      ],
+      "outputs": [
+        "script and hook score",
+        "packaging",
+        "edit decisions"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-064"
+      ],
+      "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
         "router"
@@ -2116,6 +3576,95 @@
       "status": "active"
     },
     {
+      "id": "video-synced-product-state",
+      "path": "skills/web-development/video-synced-product-state/SKILL.md",
+      "type": "skill",
+      "category": "web-development",
+      "summary": "Let a hero video's own timeline drive product, price and accent state, with one data map behind card, grid and cart.",
+      "triggers": [
+        "video-driven product site",
+        "hero film state",
+        "static shop pattern"
+      ],
+      "exclusions": [
+        "no film",
+        "server-side product data"
+      ],
+      "requires": [
+        "responsive-qa"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "browser"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "looping film and timings",
+        "variant data"
+      ],
+      "outputs": [
+        "page with time-driven state"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-046"
+      ],
+      "eval_ids": [
+        "skills/web-development/video-synced-product-state/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "antialgorithm",
+      "path": "skills/writing/antialgorithm/SKILL.md",
+      "type": "skill",
+      "category": "writing",
+      "summary": "Move a creative choice away from the average answer: name the default, leave it for a reason from this case, and never swap a cliche for its opposite.",
+      "triggers": [
+        "too generic",
+        "feels like AI wrote it",
+        "needs a name",
+        "slogan",
+        "title",
+        "creative direction"
+      ],
+      "exclusions": [
+        "code identifiers",
+        "choices the user made",
+        "forms fixed by standing rules"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "none"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "the open creative choice and the case"
+      ],
+      "outputs": [
+        "a choice with a one-sentence reason"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-062"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
       "id": "clear-writing",
       "path": "skills/writing/clear-writing/SKILL.md",
       "type": "domain-skill",
@@ -2192,1222 +3741,6 @@
       "eval_ids": [
         "skills/writing/prompt-design/tests/cases.md"
       ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "universal-master",
-      "path": "skills/universal-master/SKILL.md",
-      "type": "master",
-      "category": "orchestration",
-      "summary": "One entry point: normalize intent, choose a mode, route to the minimum sufficient skills, run a bounded plan, verify and report.",
-      "triggers": [
-        "unknown task type",
-        "multi-domain request",
-        "no obvious skill"
-      ],
-      "exclusions": [
-        "a single skill obviously covers the request"
-      ],
-      "requires": [],
-      "optional_dependencies": [
-        "master-universal-orchestrator",
-        "master-intent-intelligence",
-        "master-strategic-planning",
-        "master-skill-discovery",
-        "master-multi-skill-composition",
-        "master-tool-intelligence",
-        "master-deep-research",
-        "master-critical-thinking",
-        "master-problem-solving",
-        "master-software-engineering",
-        "master-creative-intelligence",
-        "master-computer-use",
-        "master-data-intelligence",
-        "master-context-management",
-        "master-adaptive-execution",
-        "master-error-recovery",
-        "master-security-privacy",
-        "master-quality-assurance",
-        "master-evidence-verification",
-        "master-continuous-improvement"
-      ],
-      "tools": [
-        "any"
-      ],
-      "permission_class": "R0-R3",
-      "inputs": [
-        "the request"
-      ],
-      "outputs": [
-        "VERIFIED, PARTIAL or BLOCKED report"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [
-        "evaluations/routing-cases.jsonl",
-        "evaluations/gate-cases.jsonl"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "supervised-desktop-control",
-      "path": "skills/computer-use/supervised-desktop-control/SKILL.md",
-      "type": "skill",
-      "category": "computer-use",
-      "summary": "Drive a real desktop from an agent with an instant human stop and a local approval gate for destructive steps.",
-      "triggers": [
-        "desktop control",
-        "native app automation",
-        "computer use safety"
-      ],
-      "exclusions": [
-        "API-reachable task",
-        "unattended destructive work"
-      ],
-      "requires": [
-        "human-paced-computer-use"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "desktop-runtime",
-        "screenshot"
-      ],
-      "permission_class": "R1-R3",
-      "inputs": [
-        "task as an observable end state",
-        "machine and OS"
-      ],
-      "outputs": [
-        "step record",
-        "verified end state"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-044"
-      ],
-      "eval_ids": [
-        "skills/computer-use/supervised-desktop-control/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "voice-desktop-agent",
-      "path": "skills/computer-use/voice-desktop-agent/SKILL.md",
-      "type": "skill",
-      "category": "computer-use",
-      "summary": "Bound a vision model's desktop actions with one tool, a small command grammar, a by-id element path and a re-observe loop.",
-      "triggers": [
-        "computer-use agent",
-        "vision model desktop",
-        "accessibility tree actions"
-      ],
-      "exclusions": [
-        "single API call",
-        "no grounding source"
-      ],
-      "requires": [
-        "supervised-desktop-control"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "screenshot",
-        "input-injector"
-      ],
-      "permission_class": "R1-R3",
-      "inputs": [
-        "platform capabilities",
-        "model tool format"
-      ],
-      "outputs": [
-        "command grammar",
-        "risk gate",
-        "verification signal"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-045"
-      ],
-      "eval_ids": [
-        "skills/computer-use/voice-desktop-agent/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "video-synced-product-state",
-      "path": "skills/web-development/video-synced-product-state/SKILL.md",
-      "type": "skill",
-      "category": "web-development",
-      "summary": "Let a hero video's own timeline drive product, price and accent state, with one data map behind card, grid and cart.",
-      "triggers": [
-        "video-driven product site",
-        "hero film state",
-        "static shop pattern"
-      ],
-      "exclusions": [
-        "no film",
-        "server-side product data"
-      ],
-      "requires": [
-        "responsive-qa"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "browser"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "looping film and timings",
-        "variant data"
-      ],
-      "outputs": [
-        "page with time-driven state"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-046"
-      ],
-      "eval_ids": [
-        "skills/web-development/video-synced-product-state/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "fluid-interface-motion",
-      "path": "skills/ui-ux-design/fluid-interface-motion/SKILL.md",
-      "type": "skill",
-      "category": "ui-ux-design",
-      "summary": "Make interactive motion feel physical: instant response, direct manipulation, interruptible springs, momentum projection and reduced-motion equivalents.",
-      "triggers": [
-        "interaction motion",
-        "feels janky",
-        "spring tuning"
-      ],
-      "exclusions": [
-        "print",
-        "decorative motion"
-      ],
-      "requires": [
-        "design-critique"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "browser"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "component and input types",
-        "product tone"
-      ],
-      "outputs": [
-        "motion decisions",
-        "audit result"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-047"
-      ],
-      "eval_ids": [
-        "skills/ui-ux-design/fluid-interface-motion/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "aesthetic-critique",
-      "path": "skills/ui-ux-design/aesthetic-critique/SKILL.md",
-      "type": "skill",
-      "category": "ui-ux-design",
-      "summary": "Judge a visual in a fixed seven-step order and turn the judgement into three to five concrete changes.",
-      "triggers": [
-        "does this look good",
-        "design review",
-        "flat design"
-      ],
-      "exclusions": [
-        "copy or data review",
-        "wrong brief"
-      ],
-      "requires": [
-        "design-critique"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "image-editor",
-        "browser"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "artefact at real size",
-        "purpose and audience"
-      ],
-      "outputs": [
-        "ordered critique",
-        "change list"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-048"
-      ],
-      "eval_ids": [
-        "skills/ui-ux-design/aesthetic-critique/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "print-layout-as-code",
-      "path": "skills/graphic-design/print-layout-as-code/SKILL.md",
-      "type": "skill",
-      "category": "graphic-design",
-      "summary": "Lay out posters, carousels and PDFs in HTML/CSS on a grid, render with bleed and previews, and preflight for print.",
-      "triggers": [
-        "poster",
-        "flyer",
-        "carousel",
-        "print PDF"
-      ],
-      "exclusions": [
-        "motion work",
-        "non-technical editing"
-      ],
-      "requires": [
-        "visual-hierarchy-and-type"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "headless-browser",
-        "python"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "format and content",
-        "print requirements"
-      ],
-      "outputs": [
-        "PDF with bleed",
-        "preflight report"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-049"
-      ],
-      "eval_ids": [
-        "skills/graphic-design/print-layout-as-code/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "source-first-security-audit",
-      "path": "skills/defensive-security/source-first-security-audit/SKILL.md",
-      "type": "skill",
-      "category": "defensive-security",
-      "summary": "Audit code with findings that carry a source trace and three verdicts instead of a checklist score.",
-      "triggers": [
-        "security review",
-        "pre-merge security pass",
-        "threat model"
-      ],
-      "exclusions": [
-        "third-party systems",
-        "no permission"
-      ],
-      "requires": [
-        "permission-and-secret-hygiene",
-        "evidence-verification"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "code-search",
-        "sandbox"
-      ],
-      "permission_class": "R0-R2",
-      "inputs": [
-        "repository and permission",
-        "trust boundaries"
-      ],
-      "outputs": [
-        "findings",
-        "coverage ledger"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-050"
-      ],
-      "eval_ids": [
-        "skills/defensive-security/source-first-security-audit/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "photos-to-3d-reconstruction",
-      "path": "skills/3d-cad/photos-to-3d-reconstruction/SKILL.md",
-      "type": "skill",
-      "category": "3d-cad",
-      "summary": "Turn photos or video into depth, point clouds, meshes or COLMAP scenes, with the GPU cost and the weight licence stated.",
-      "triggers": [
-        "depth parallax",
-        "point cloud",
-        "GLB from photos"
-      ],
-      "exclusions": [
-        "clean product render",
-        "no GPU"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "gpu-runtime",
-        "viewer"
-      ],
-      "permission_class": "R0-R2",
-      "inputs": [
-        "capture",
-        "intended output"
-      ],
-      "outputs": [
-        "mesh or point cloud",
-        "licence note"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-051"
-      ],
-      "eval_ids": [
-        "skills/3d-cad/photos-to-3d-reconstruction/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "motion-principles",
-      "path": "skills/motion-design/motion-principles/SKILL.md",
-      "type": "skill",
-      "category": "motion-design",
-      "summary": "Choose curves, durations, stagger and springs by intent, and diagnose motion that reads stiff, floaty, cheap or mechanical.",
-      "triggers": [
-        "motion feels wrong",
-        "curve choice",
-        "stagger"
-      ],
-      "exclusions": [
-        "interface press feedback",
-        "film direction"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "animation-runtime"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "element role and tone",
-        "medium"
-      ],
-      "outputs": [
-        "curve decisions",
-        "motion-language spec"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-054"
-      ],
-      "eval_ids": [
-        "skills/motion-design/motion-principles/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "directed-short-film",
-      "path": "skills/motion-design/directed-short-film/SKILL.md",
-      "type": "skill",
-      "category": "motion-design",
-      "summary": "Direct one idea into a short film with sound: a direction sheet, deterministic frames, checks and a rendered mp4.",
-      "triggers": [
-        "launch film",
-        "brand piece",
-        "short animation"
-      ],
-      "exclusions": [
-        "reproduce a reel",
-        "live action"
-      ],
-      "requires": [
-        "motion-principles"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "headless-browser",
-        "ffmpeg"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "one idea",
-        "format and duration"
-      ],
-      "outputs": [
-        "direction sheet",
-        "film source",
-        "render"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-052"
-      ],
-      "eval_ids": [
-        "skills/motion-design/directed-short-film/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "caption-and-audio-craft",
-      "path": "skills/video-production/caption-and-audio-craft/SKILL.md",
-      "type": "skill",
-      "category": "video-production",
-      "summary": "Captions that read muted, a mix that ducks under the voice, and cut rhythm by format.",
-      "triggers": [
-        "captions",
-        "reel mix",
-        "vertical export"
-      ],
-      "exclusions": [
-        "long-form horizontal",
-        "client caption template"
-      ],
-      "requires": [
-        "edit-pacing-and-captions"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "ffmpeg",
-        "loudness-meter"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "cut and platform",
-        "transcript timings"
-      ],
-      "outputs": [
-        "caption file",
-        "measured mix"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-053"
-      ],
-      "eval_ids": [
-        "skills/video-production/caption-and-audio-craft/tests/cases.md"
-      ],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "brand-mark-design",
-      "path": "skills/graphic-design/brand-mark-design/SKILL.md",
-      "type": "skill",
-      "category": "graphic-design",
-      "summary": "A logo or wordmark as a process: brief, category cliches, concepts, SVG construction in black, optical correction, the small-size and shelf tests, a concept checkpoint, then the kit.",
-      "triggers": [
-        "logo",
-        "wordmark",
-        "monogram",
-        "app icon",
-        "identity refresh",
-        "logo critique"
-      ],
-      "exclusions": [
-        "brand strategy and naming",
-        "full identity systems",
-        "print production"
-      ],
-      "requires": [
-        "visual-hierarchy-and-type"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "svg",
-        "renderer"
-      ],
-      "permission_class": "R0-R2",
-      "inputs": [
-        "brand name and adjectives",
-        "audience and competitors",
-        "where the mark must work"
-      ],
-      "outputs": [
-        "mark concepts",
-        "SVG masters",
-        "variant exports",
-        "usage guide"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-055"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "ui-review-rules",
-      "path": "skills/graphic-design/ui-review-rules/SKILL.md",
-      "type": "skill",
-      "category": "graphic-design",
-      "summary": "Review an interface against ten ranked categories with anti-patterns, from accessibility and touch to charts and data.",
-      "triggers": [
-        "UI review",
-        "design review",
-        "pre-ship check",
-        "accessibility pass",
-        "interface audit"
-      ],
-      "exclusions": [
-        "usability testing",
-        "WCAG conformance audit",
-        "brand direction"
-      ],
-      "requires": [
-        "visual-hierarchy-and-type"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "screenshot",
-        "browser"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "the screen and the task it serves"
-      ],
-      "outputs": [
-        "ranked findings with evidence"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-056"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "style-direction-registry",
-      "path": "skills/graphic-design/style-direction-registry/SKILL.md",
-      "type": "skill",
-      "category": "graphic-design",
-      "summary": "Name, shortlist, choose and hold a visual direction, with the token shape each family implies and what it excludes.",
-      "triggers": [
-        "visual direction",
-        "art direction",
-        "style choice",
-        "design language"
-      ],
-      "exclusions": [
-        "producing a token set",
-        "contrast verification",
-        "brand strategy"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "none"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "product type and audience",
-        "the feeling wanted"
-      ],
-      "outputs": [
-        "chosen direction with rules and exclusions"
-      ],
-      "maturity": "L1",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-057"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "figma-file-structure",
-      "path": "skills/graphic-design/figma-file-structure/SKILL.md",
-      "type": "skill",
-      "category": "graphic-design",
-      "summary": "Structure a Figma file so it survives editing: token foundations first, a bound Foundations frame, auto layout everywhere, bind rather than type.",
-      "triggers": [
-        "Figma file",
-        "design system in Figma",
-        "variables and text styles",
-        "file structure review"
-      ],
-      "exclusions": [
-        "choosing visual values",
-        "prototyping",
-        "handoff specification"
-      ],
-      "requires": [
-        "style-direction-registry"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "figma"
-      ],
-      "permission_class": "R0-R2",
-      "inputs": [
-        "the file and its existing tokens"
-      ],
-      "outputs": [
-        "token layers",
-        "named styles",
-        "a structured file"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-058"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "paste-safe-html-typesetting",
-      "path": "skills/marketing/paste-safe-html-typesetting/SKILL.md",
-      "type": "skill",
-      "category": "marketing",
-      "summary": "Article to inline-styled HTML that survives an editor which strips CSS: normalise, pick a theme, choose components from a recipe, assemble from the library, validate.",
-      "triggers": [
-        "paste-safe HTML",
-        "newsletter HTML",
-        "CMS rich text",
-        "WeChat typesetting",
-        "styled article"
-      ],
-      "exclusions": [
-        "web pages",
-        "landing pages",
-        "image production"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "python3"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "Markdown, Word, PDF or plain text article"
-      ],
-      "outputs": [
-        "inline-styled HTML",
-        "preview"
-      ],
-      "maturity": "L1",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-059"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "interaction-laws",
-      "path": "skills/ui-ux-design/interaction-laws/SKILL.md",
-      "type": "skill",
-      "category": "ui-ux-design",
-      "summary": "The laws that settle interaction decisions, with the number behind each, and the patterns they govern, including state-machine modelling.",
-      "triggers": [
-        "interaction law",
-        "Fitts",
-        "Hick",
-        "Miller",
-        "Doherty",
-        "Jakob",
-        "Tesler",
-        "state machine",
-        "target size",
-        "response time",
-        "options on screen"
-      ],
-      "exclusions": [
-        "visual system values",
-        "motion tokens",
-        "usability sessions"
-      ],
-      "requires": [
-        "ux-heuristics-audit"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "none"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "the interaction and its platform"
-      ],
-      "outputs": [
-        "specified behaviour",
-        "state machine"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-060"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "youtube-channel-skills",
-      "path": "skills/video-production/youtube-channel-skills/SKILL.md",
-      "type": "skill",
-      "category": "video-production",
-      "summary": "Run a channel as jobs with evidence: hook scored before the take, title and thumbnail as one pairing, retention read second by second, edit decisions, Shorts found inside long videos, niche ranked by over-performance.",
-      "triggers": [
-        "YouTube",
-        "video hook",
-        "thumbnail and title",
-        "retention drop",
-        "Shorts",
-        "channel audit"
-      ],
-      "exclusions": [
-        "publishing",
-        "monetisation",
-        "copyright clearance"
-      ],
-      "requires": [
-        "edit-pacing-and-captions"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "retention export",
-        "transcript"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "channel and exports"
-      ],
-      "outputs": [
-        "script and hook score",
-        "packaging",
-        "edit decisions"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-064"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "isometric-explainer-figures",
-      "path": "skills/graphic-design/isometric-explainer-figures/SKILL.md",
-      "type": "skill",
-      "category": "graphic-design",
-      "summary": "Explain a mechanism by drawing it as a real isometric object with one model driving parts and readout, verified geometry and a framed card.",
-      "triggers": [
-        "isometric illustration",
-        "explanatory figure",
-        "technical drawing",
-        "how it works figure",
-        "interactive explainer"
-      ],
-      "exclusions": [
-        "charts",
-        "offline 3D rendering",
-        "article copy"
-      ],
-      "requires": [
-        "visual-hierarchy-and-type"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "svg",
-        "renderer"
-      ],
-      "permission_class": "R0-R2",
-      "inputs": [
-        "the mechanism and its audience"
-      ],
-      "outputs": [
-        "isometric figure",
-        "readout card",
-        "print or page"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-061"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "antialgorithm",
-      "path": "skills/writing/antialgorithm/SKILL.md",
-      "type": "skill",
-      "category": "writing",
-      "summary": "Move a creative choice away from the average answer: name the default, leave it for a reason from this case, and never swap a cliche for its opposite.",
-      "triggers": [
-        "too generic",
-        "feels like AI wrote it",
-        "needs a name",
-        "slogan",
-        "title",
-        "creative direction"
-      ],
-      "exclusions": [
-        "code identifiers",
-        "choices the user made",
-        "forms fixed by standing rules"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "none"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "the open creative choice and the case"
-      ],
-      "outputs": [
-        "a choice with a one-sentence reason"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-062"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "seo-audit-suite",
-      "path": "skills/seo/seo-audit-suite/SKILL.md",
-      "type": "skill",
-      "category": "seo",
-      "summary": "Audit search performance in cause-first order: indexation, rendering, structure, content, authority, specialist surfaces, AI-search citability, drift, each finding with evidence.",
-      "triggers": [
-        "SEO audit",
-        "not ranking",
-        "indexing problem",
-        "content clusters",
-        "AI search visibility",
-        "search traffic dropped"
-      ],
-      "exclusions": [
-        "paid search",
-        "CMS implementation",
-        "legal review"
-      ],
-      "requires": [
-        "modern-web-platform"
-      ],
-      "optional_dependencies": [],
-      "tools": [
-        "browser",
-        "search console exports"
-      ],
-      "permission_class": "R0-R2",
-      "inputs": [
-        "site scope and locale"
-      ],
-      "outputs": [
-        "ranked findings with evidence",
-        "fix owners"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-063"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "landing-page-build",
-      "path": "skills/marketing/landing-page-build/SKILL.md",
-      "type": "skill",
-      "category": "marketing",
-      "summary": "One offer, one audience, one primary action: intake in a batch, structure from objections, conversion and copy rules, real content, states, pre-ship check.",
-      "triggers": [
-        "landing page",
-        "marketing page",
-        "conversion page",
-        "hero section",
-        "nobody signs up"
-      ],
-      "exclusions": [
-        "visual system values",
-        "analytics implementation",
-        "A/B testing"
-      ],
-      "requires": [],
-      "optional_dependencies": [],
-      "tools": [
-        "browser"
-      ],
-      "permission_class": "R0-R1",
-      "inputs": [
-        "offer",
-        "audience",
-        "traffic source",
-        "proof"
-      ],
-      "outputs": [
-        "page structure and copy direction"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [
-        "src-058"
-      ],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "gsap-official-skills",
-      "path": "skills/motion-design/gsap-official-skills/SKILL.md",
-      "type": "skill",
-      "category": "motion-design",
-      "summary": "Correct GSAP API usage from the library author's own agent skills: tweens and transform aliases, timelines and the position parameter, ScrollTrigger start and end, scrub versus toggleActions, pin, batch and containerAnimation, every plugin, utils, React and framework cleanup, performance.",
-      "triggers": [
-        "gsap",
-        "scrolltrigger",
-        "animation library",
-        "splittext",
-        "scroll animation",
-        "timeline sequencing",
-        "useGSAP"
-      ],
-      "exclusions": [
-        "choosing what should move",
-        "non-GSAP animation libraries the user already chose"
-      ],
-      "requires": [
-        "motion-principles"
-      ],
-      "optional_dependencies": [],
-      "tools": [],
-      "permission_class": "R0-R1",
-      "inputs": "the animation intent and the page or component",
-      "outputs": [
-        "correct GSAP implementation",
-        "pitfalls checked"
-      ],
-      "maturity": "L3",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "taste-skill",
-      "path": "skills/ui-ux-design/taste-skill/SKILL.md",
-      "type": "skill",
-      "category": "ui-ux-design",
-      "summary": "Design and build a site, portfolio or dashboard from a brief: a dealt plan with one value per decision, a measured motion floor, one held moment a page, an effects fit rule, checkable copy rules and a finish gate.",
-      "triggers": [
-        "design a site from a brief",
-        "generated page looks templated",
-        "motion needs numbers",
-        "weak page copy",
-        "finish check"
-      ],
-      "exclusions": [
-        "recreating an existing site",
-        "print and poster layout",
-        "backend work"
-      ],
-      "requires": [
-        "animation-toolkit",
-        "fluid-interface-motion"
-      ],
-      "optional_dependencies": [],
-      "tools": [],
-      "permission_class": "R0-R1",
-      "inputs": "the brief and its supplied assets",
-      "outputs": [
-        "built page",
-        "motion plan",
-        "gate report"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [],
-      "compatibility_targets": [
-        "markdown-only",
-        "router"
-      ],
-      "verified_platforms": [],
-      "status": "active"
-    },
-    {
-      "id": "threeui-webgl-ui-components",
-      "path": "skills/ui-ux-design/threeui-webgl-ui-components/SKILL.md",
-      "type": "skill",
-      "category": "ui-ux-design",
-      "summary": "How to build one premium WebGL or CSS interface element: signed distance shapes, ripple and pointer warp, rim light by arc length, noise grain, uniform-driven state, iframe isolation with a message bridge, variant adapters, and the fallback and cost rules.",
-      "triggers": [
-        "shader button",
-        "webgl element",
-        "premium cta",
-        "particle wordmark",
-        "background field",
-        "does webgl belong here"
-      ],
-      "exclusions": [
-        "full 3d scene work",
-        "plain css transition is enough",
-        "place, service or product page"
-      ],
-      "requires": [
-        "motion-principles"
-      ],
-      "optional_dependencies": [],
-      "tools": [],
-      "permission_class": "R0-R1",
-      "inputs": "the element and its job",
-      "outputs": [
-        "one self-contained effect",
-        "fallback and cost note"
-      ],
-      "maturity": "L2",
-      "version": "1.0.0",
-      "source_ids": [],
-      "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
         "router"
