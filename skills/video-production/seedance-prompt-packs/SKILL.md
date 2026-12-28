@@ -75,3 +75,5 @@ Cinematic, 3D CGI, cartoon, comic-to-video, fight scenes, motion-design ad, ecom
 - An opener technique chosen on purpose, with its timing written into the prompt.
 - Style pack matched to the request, not defaulted to cinematic.
 - Creator and product held consistent across every clip of the one ad.
+
+For the production order and the shot contract these prompts sit inside, see `ai-film-production-system`.

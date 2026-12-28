@@ -2,6 +2,21 @@
 
 All notable changes to this project are recorded here. The format follows Keep a Changelog; versioning follows Semantic Versioning once a licence and a first release exist.
 
+## [Unreleased]
+
+### Added
+
+- `ai-film-production-system` (video production): the production order for a model-generated film, asset IDs and versioning, the shot-list contract, the five-part prompt anatomy, the three-depth slop ladder with one change per run, the location and material method, character sheets by selection, and credit discipline. L1: distilled from a 104-slide vendor workshop deck and structurally validated, not yet run end to end against a real film.
+
+### Changed
+
+- `registry/skills.json` grows from 87 to 88 entries; `registry/sources.json` from 64 to 65 sources; new request-language cues for the router.
+- Usage guide regenerated.
+
+### Notes on the filter
+
+- The source is a vendor workshop deck with no open licence. Only the method is published, in our own words, credited as citation-only; the vendor pitch, product and model names, credit prices, UI steps, promotional code and course offers are excluded by decision, and no slide text or image is reproduced.
+
 ## [1.4.0] - 2026-12-24
 
 ### Added

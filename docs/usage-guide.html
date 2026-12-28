@@ -26,7 +26,7 @@ li { margin: 0 0 .8mm; }
 <p class="kicker">Universal Agentic Skills</p>
 <h1>Usage guide</h1>
 <p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
-<p class="small">Generated 2026-12-26 from the tree itself: 87 skills across 19 categories, 44 with test cases, 56 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<p class="small">Generated 2026-12-28 from the tree itself: 88 skills across 19 categories, 44 with test cases, 56 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
 <h2>How to use this guide</h2>
 <ol>
 <li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
@@ -42,7 +42,7 @@ li { margin: 0 0 .8mm; }
 <tr><td>Licence calls</td><td>Any source whose licence is unknown or non-commercial, and any output built on it.</td></tr>
 <tr><td>Risky desktop or repository actions</td><td>The skills marked R2 and R3, listed with their reason in the catalogue.</td></tr>
 </table>
-<p class="small">56 skills carry R2 or R3.</p>
+<p class="small">57 skills carry R2 or R3.</p>
 </div>
 <h2>Catalogue</h2><table><tr><th>Skill</th><th>Category</th><th>What it is for</th><th>Access</th></tr>
 <tr><td><code>photos-to-3d-reconstruction</code></td><td>3d-cad</td><td>Turn photos or a video of a place or object into metric 3D: point maps, depth, camera poses, a GLB, or a COLMAP scene for splatting. Use when a site needs a depth-parallax hero or ...</td><td>R0-R2</td></tr>
@@ -112,6 +112,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>taste-skill</code></td><td>ui-ux-design</td><td>Design and build a website, portfolio or dashboard from a brief and its assets, with a separate copywriting skill, a dealt motion system and a finish gate. Covers how a page's arch...</td><td>R0-R1</td></tr>
 <tr><td><code>threeui-webgl-ui-components</code></td><td>ui-ux-design</td><td>How to build the class of UI that ThreeUI ships, one self-contained WebGL or CSS effect per element, isolated in an iframe and configured by message. Covers the shader method (sign...</td><td>R0-R1</td></tr>
 <tr><td><code>ux-heuristics-audit</code></td><td>ui-ux-design</td><td>Audit an interface against Nielsen's ten heuristics and the UX laws that decide most calls, producing a prioritised issue list with the user consequence of each. Use before redesig...</td><td>R1</td></tr>
+<tr><td><code>ai-film-production-system</code></td><td>video-production</td><td>Make a model-generated short film in the order that stops wasted generations: script, assets, shot list, prompt, video, edit, with video always last. Owns asset IDs and versioning ...</td><td>R0-R2</td></tr>
 <tr><td><code>caption-and-audio-craft</code></td><td>video-production</td><td>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumpi...</td><td>R0-R1</td></tr>
 <tr><td><code>contentskills-production-system</code></td><td>video-production</td><td>A complete short-vertical-video production system: language decided before a word is written, the storyboard standard that enforces visual density and pace, reference analysis by c...</td><td>R0-R2</td></tr>
 <tr><td><code>edit-pacing-and-captions</code></td><td>video-production</td><td>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</td><td>R2</td></tr>
@@ -525,7 +526,7 @@ li { margin: 0 0 .8mm; }
 <h3>directed-short-film <span class="tag">R0-R1</span></h3>
 <p class="small">skills/motion-design/directed-short-film/SKILL.md</p>
 <p>Turn one idea into a short film with sound by deciding movement, light, camera and sound on a one-page direction sheet before any code, building the film as a single file whose every frame is a pure function of time, running checks for steady-speed moves, missing wind-up, silent hits and dead air, judging a contact sheet plus full-size stills, and rendering a vertical mp4 with synthesised sound. Use for a launch film, a brand piece or any short animation where direction should be settled before the build and sound must land on exact frames.</p>
-<p class="small"><b>What is inside:</b> 634 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: direction-sheet.md, sources.md; test cases: yes; limits file: yes.</p>
+<p class="small"><b>What is inside:</b> 648 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: direction-sheet.md, sources.md; test cases: yes; limits file: yes.</p>
 <p><b>When to use</b></p><ul><li>One idea has to become a short film with sound, not a slideshow with music.</li><li>A launch, brand or product piece needs direction rather than effects.</li><li>You want the render reproducible: same input, same frames.</li></ul>
 <p><b>When not to use</b></p><ul><li>Reproducing an existing reel frame by frame; that is a rebuild, not a direction.</li><li>A product ad with a fixed storyboard; that is a different pipeline.</li><li>Live action, or anything needing footage you do not have.</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>Synthesised sound is not a score; it carries hits and beds, not melody.</li><li>Deterministic frames cost render time on long pieces.</li><li>Direction is judgement; the sheet can be wrong in a way no check catches.</li></ul>
@@ -755,6 +756,14 @@ li { margin: 0 0 .8mm; }
 </div>
 <h2>video-production</h2>
 <div class="skill">
+<h3>ai-film-production-system <span class="tag">R0-R2</span></h3>
+<p class="small">skills/video-production/ai-film-production-system/SKILL.md</p>
+<p>Make a model-generated short film in the order that stops wasted generations: script, assets, shot list, prompt, video, edit, with video always last. Owns asset IDs and versioning (one ID per element, prompts call @ids instead of re-describing), the shot-list contract (size, angle and lens on line one, four mandatory fields, the writing model decides and the video model only executes), the five-part prompt anatomy, the three-depth slop ladder (integrity, logic, cinema) repaired bottom-up one change per run, the location and material method (motivated light, anchor object, three-quarter angle, reverse view, material swatches), character sheets by selection (3/4 portrait share, panels cut at the neck, one sheet per story state, imperfection over uncanny), and credit discipline (draft low, upscale only locked cuts, clips as takes). Use for any model-made film, trailer or scene sequence, and when a take needs diagnosing.</p>
+<p class="small"><b>What is inside:</b> 2434 words; sections: When to use this, When not to use, The order, and why video comes last, 1. Asset IDs and versioning, 2. The shot list contract, 3. The prompt anatomy, 4. The three-depth slop ladder, 5. Locations and material method; test cases: none; limits inside SKILL.md.</p>
+<p><b>When not to use</b></p><ul><li>Films built from code, where every frame is a function of time: use `directed-short-film`.</li><li>Product promos built from a fixed template: `edit-pacing-and-captions` and the production-system skills cover the edit side.</li><li>UGC ads, talking heads and caption work: the other video-production skills.</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
 <h3>caption-and-audio-craft <span class="tag">R0-R1</span></h3>
 <p class="small">skills/video-production/caption-and-audio-craft/SKILL.md</p>
 <p>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumping (bed levels, ducking ramps, loudness target), and cut rhythm by format (shot length medians, the first three seconds, cutting on motion, never mid-word). Use for any reel, talking-head cut or vertical export, and when captions are too fast or music fights the voice.</p>
@@ -777,7 +786,7 @@ li { margin: 0 0 .8mm; }
 <h3>edit-pacing-and-captions <span class="tag">R2</span></h3>
 <p class="small">skills/video-production/edit-pacing-and-captions/SKILL.md</p>
 <p>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</p>
-<p class="small"><b>What is inside:</b> 281 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p class="small"><b>What is inside:</b> 307 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
 <p><b>When to use</b></p><ul><li>Raw footage must become a finished cut</li><li>A cut feels slow, flat or hard to follow</li></ul>
 <p><b>When not to use</b></p><ul><li>No footage</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>Captions need a licence-clear font and correct timing</li><li>Do not add music you cannot license</li></ul>
@@ -806,7 +815,7 @@ li { margin: 0 0 .8mm; }
 <h3>seedance-prompt-packs <span class="tag">R0-R2</span></h3>
 <p class="small">skills/video-production/seedance-prompt-packs/SKILL.md</p>
 <p>Fifteen Seedance 2.0 style prompt packs plus an interview-driven UGC ad pipeline, from the UGC-Factory repo. Covers the input limits of Seedance on Higgsfield (up to 9 images, 3 videos, 3 audio, 12 assets total, 4 to 15 seconds at 720p, the @material reference syntax), the two-second hook framework with a dozen cinematic opener techniques and their prompt phrasing, the fifteen style packs (cinematic, 3d-cgi, cartoon, comic-to-video, fight-scenes, motion-design-ad, ecommerce-ad, anime-action, product-360, music-video, social-hook, brand-story, fashion-lookbook, food-beverage, real-estate), and the stateless casting flow that keeps one creator and one product consistent across an ad. Use when writing a Seedance prompt for a specific look, when an opener has to stop the scroll in two seconds, or when a UGC ad has to be cast and shot without a saved avatar.</p>
-<p class="small"><b>What is inside:</b> 765 words; sections: When to use, When not to use, What Seedance 2.0 on Higgsfield accepts, The two-second hook framework, The fifteen style packs, The casting flow, Pitfalls, Acceptance checks; test cases: none; limits inside SKILL.md.</p>
+<p class="small"><b>What is inside:</b> 779 words; sections: When to use, When not to use, What Seedance 2.0 on Higgsfield accepts, The two-second hook framework, The fifteen style packs, The casting flow, Pitfalls, Acceptance checks; test cases: none; limits inside SKILL.md.</p>
 <p><b>When to use</b></p><ul><li>Writing a Seedance 2.0 prompt for a specific look: cinematic, cartoon, anime, product 360, food, fashion lookbook, real estate, and the rest.</li><li>An opener that has to earn the next two seconds.</li><li>Casting a creator and a product for a one-off ad without keeping an avatar between runs.</li></ul>
 <p><b>When not to use</b></p><ul><li>Long-form or multi-shot narrative video. This is a 4 to 15 second tool.</li><li>Anything needing a persisted character across campaigns; the flow is deliberately stateless.</li></ul>
 <div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
@@ -943,4 +952,4 @@ li { margin: 0 0 .8mm; }
 </div>
 <h2>Keeping this guide true</h2>
 <p>The guide is generated from the tree, so it cannot drift the way a hand-written list does. After any change to the skill set, the registry, or a skill's limits, run <code>python3 scripts/usage_guide.py</code> and commit the regenerated <code>docs/usage-guide.html</code> and <code>docs/usage-guide.pdf</code> in the same change. A skill printed with an "unregistered" tag is a defect to fix, not a state to leave.</p>
-<p class="small">Generated 2026-12-26.</p></body></html>
+<p class="small">Generated 2026-12-28.</p></body></html>

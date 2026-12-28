@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 87,
+  "count": 88,
   "skills": [
     {
       "id": "photos-to-3d-reconstruction",
@@ -3747,6 +3747,59 @@
       ],
       "verified_platforms": [],
       "status": "active"
+    },
+    {
+      "id": "ai-film-production-system",
+      "path": "skills/video-production/ai-film-production-system/SKILL.md",
+      "type": "domain-skill",
+      "category": "video-production",
+      "summary": "Run a model-generated film in the order that stops wasted generations: assets before shots before prompts before video. One ID per element with versions, a shot-list contract with size, angle and lens on line one, a five-part prompt anatomy, a three-depth slop ladder repaired bottom-up one change at a time, a location and material method, character sheets built by selection, and credit discipline that treats clips as takes.",
+      "triggers": [
+        "An idea has to become a multi-shot film made by a video model",
+        "The same character or room has to survive across many shots",
+        "A generated take looks wrong and the fault has to be named",
+        "Generations are being spent on frames that should be stills"
+      ],
+      "tools": [
+        "image model",
+        "video model",
+        "writing model",
+        "3D previs"
+      ],
+      "permission_class": "R2",
+      "inputs": [
+        "Script or scene beats",
+        "Character, location and prop briefs",
+        "Shot count and total length",
+        "Generation budget"
+      ],
+      "outputs": [
+        "Asset IDs and a master map",
+        "Shot list",
+        "Per-shot prompts",
+        "Takes",
+        "Cut sequence"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-065"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [
+        "code-rendered animation",
+        "caption styling",
+        "product photo shoot",
+        "live action"
+      ],
+      "optional_dependencies": []
     }
   ]
 }

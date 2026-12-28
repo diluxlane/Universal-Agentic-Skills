@@ -69,3 +69,5 @@ Make the edit serve attention without losing the meaning.
 - W3C, WCAG 2.2 captions — https://www.w3.org/TR/WCAG22/#captions-prerecorded — the accessibility requirement behind captions
 
 See `references/` for the workflow, worked examples, quality checklist and source notes. See `LIMITS.md` for scope and change history.
+
+For footage that comes out of a video model rather than a camera, `ai-film-production-system` covers takes, intercutting across generations and when an upscale is worth it.

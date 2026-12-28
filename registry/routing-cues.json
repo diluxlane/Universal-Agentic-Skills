@@ -443,6 +443,17 @@
       "write and structure a marketing page",
       "what should the landing page say",
       "one page for one offer"
+    ],
+    "ai-film-production-system": [
+      "turn this idea into a short film with a video model",
+      "the same character keeps changing between shots",
+      "write the shot list for this scene",
+      "write the video prompt for this shot",
+      "the hands melt and the props change size",
+      "this take looks wrong, find what broke",
+      "the character sheet keeps the face consistent",
+      "the room looks flat and the camera invents walls",
+      "draft the clips cheap and upscale the locked ones"
     ]
   }
 }
