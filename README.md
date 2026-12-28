@@ -67,7 +67,7 @@ Simple requests must not trigger the full loop. A one-line question gets a one-l
 | Video production | edit-pacing-and-captions, media-rights-and-sourcing, caption-and-audio-craft, youtube-channel-skills, varg-ai-video-skills, contentskills-production-system, supercmo-campaign-skills, ugc-realism-six-rules, silent-ugc-hook-cloning, muse-ugc-walkthrough, ugc-script-and-montage, seedance-prompt-packs, ai-film-production-system |
 | Writing | clear-writing, prompt-design, antialgorithm |
 | SEO | seo-audit, seo-audit-suite |
-| Marketing | outreach-drafting, paste-safe-html-typesetting, landing-page-build |
+| Marketing | outreach-drafting, paste-safe-html-typesetting, landing-page-build, short-form-video-marketing |
 | Data analysis | csv-data-quality |
 | Computer use | human-paced-computer-use, supervised-desktop-control, voice-desktop-agent |
 | Defensive security | permission-and-secret-hygiene, source-first-security-audit |

@@ -23,6 +23,7 @@ Each is cited for a specific claim in a specific skill; none is reproduced. Lice
 | Source | What it is used for | Licence |
 |---|---|---|
 | Higgsfield AI Film Workshop, 104-slide deck, received 2026-12-27 | The production method in `ai-film-production-system` | No open licence; vendor training material, cited as citation-only. The method is restated in original words; no slide text or image is reproduced, and product names, prices, UI steps and promotional terms are excluded. |
+| Win with AI short-form marketing coach, a community adaptation crediting Kallaway and Lace — https://github.com/mohrashard/kallaway-marketing-skill | The method in `short-form-video-marketing` | No licence declared and no licence file; cited as citation-only. The method is restated in original words, no text is reproduced, and the source's host-installation steps and chat framing are excluded. |
 
 ## External tools
 

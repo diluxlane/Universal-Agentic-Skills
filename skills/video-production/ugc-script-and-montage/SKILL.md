@@ -23,6 +23,7 @@ Source: `machina-exm/machinas-ugc-studio`, MIT, Copyright (c) 2026 Machina. Read
 
 - Generating the clips. That is the varg or realism entries.
 - A non-UGC video: podcast, product film, explainer.
+- Organic short-form video for a business that is not an ad: `short-form-video-marketing`.
 
 ## Script rules that decide quality
 

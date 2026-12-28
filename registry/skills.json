@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 88,
+  "count": 89,
   "skills": [
     {
       "id": "photos-to-3d-reconstruction",
@@ -3798,6 +3798,60 @@
         "caption styling",
         "product photo shoot",
         "live action"
+      ],
+      "optional_dependencies": []
+    },
+    {
+      "id": "short-form-video-marketing",
+      "path": "skills/marketing/short-form-video-marketing/SKILL.md",
+      "type": "skill",
+      "category": "marketing",
+      "summary": "Run organic short-form video for a business that can film it: one intake gate fills a one-screen profile, then a decision-first creative method (one buyer decision, one tension, one takeaway, one action), three openings built from a wanted result, a common mistake and a visible experiment, a script shape that keeps spoken lines and shot directions apart, and six fixed deliverables: today's idea, a script, a hook grade on five criteria, an eight-point audit, a seven-post plan, and a weekly review measured per thousand views.",
+      "triggers": [
+        "A small business wants Reels, Shorts or TikTok posts and does not know what to film",
+        "Posts get views but no inquiries or bookings",
+        "A hook, opening or whole clip is weak and the failure has to be named in order",
+        "A week or a month of short videos has to be planned at the owner's real cadence",
+        "A weekly social review has to read platform numbers honestly"
+      ],
+      "tools": [
+        "writing model",
+        "platform analytics screenshots"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "Business, offer and buyer answers",
+        "Filming limits and cadence",
+        "Any clip or draft to review",
+        "Platform numbers for a review"
+      ],
+      "outputs": [
+        "One-screen business profile",
+        "Filmable ideas with openings and hooks",
+        "Ready-to-record script and caption",
+        "Hook grade or audit with fixes",
+        "Seven-post plan",
+        "Weekly review"
+      ],
+      "maturity": "L1",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-066"
+      ],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active",
+      "requires": [],
+      "exclusions": [
+        "paid ads and ad accounts",
+        "video generation and editing",
+        "competitor ad cloning",
+        "attribution modelling",
+        "offer and pricing strategy"
       ],
       "optional_dependencies": []
     }

@@ -6,15 +6,18 @@ All notable changes to this project are recorded here. The format follows Keep a
 
 ### Added
 
+- `short-form-video-marketing` (marketing): organic short-form video for a business that can film it. An intake gate and a one-screen profile, the decision-first creative method, three opening types, the script shape that keeps spoken lines and shot directions apart, and six fixed deliverables (idea, script, hook grade, audit, seven-post plan, weekly review per thousand views). L1: method restated from a coaching instruction set and structurally validated, never run against a live account.
 - `ai-film-production-system` (video production): the production order for a model-generated film, asset IDs and versioning, the shot-list contract, the five-part prompt anatomy, the three-depth slop ladder with one change per run, the location and material method, character sheets by selection, and credit discipline. L1: distilled from a 104-slide vendor workshop deck and structurally validated, not yet run end to end against a real film.
 
 ### Changed
 
-- `registry/skills.json` grows from 87 to 88 entries; `registry/sources.json` from 64 to 65 sources; new request-language cues for the router.
+- `registry/skills.json` grows from 88 to 89 entries; `registry/sources.json` from 65 to 66 sources; new request-language cues for the router.
+- `ugc-script-and-montage` gains a boundary line: organic short-form video is `short-form-video-marketing`, not that skill.
 - Usage guide regenerated.
 
 ### Notes on the filter
 
+- `short-form-video-marketing`: the source repository declares no licence and carries no licence file, so it is citation-only. The method is restated in original words; no source text is reproduced, the coach's chat framing and host setup steps are dropped, and the business-profile block is re-scoped as a short form of a context document rather than a second profile artifact.
 - The source is a vendor workshop deck with no open licence. Only the method is published, in our own words, credited as citation-only; the vendor pitch, product and model names, credit prices, UI steps, promotional code and course offers are excluded by decision, and no slide text or image is reproduced.
 
 ## [1.4.0] - 2026-12-24
