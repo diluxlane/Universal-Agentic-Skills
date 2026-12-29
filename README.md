@@ -71,8 +71,9 @@ Simple requests must not trigger the full loop. A one-line question gets a one-l
 | Data analysis | csv-data-quality |
 | Computer use | human-paced-computer-use, supervised-desktop-control, voice-desktop-agent |
 | Defensive security | permission-and-secret-hygiene, source-first-security-audit, vibe-coded-app-audit |
+| Legal and compliance | site-legal-and-privacy-checklist |
 | 3D and CAD | photos-to-3d-reconstruction |
-| Quality assurance | evaluation-and-maturity |
+| Quality assurance | evaluation-and-maturity, app-robustness-checks |
 
 Each skill lists its own triggers and exclusions in `registry/skills.json`.
 
