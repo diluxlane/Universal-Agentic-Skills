@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 95,
+  "count": 97,
   "skills": [
     {
       "id": "photos-to-3d-reconstruction",
@@ -4149,6 +4149,102 @@
       "eval_ids": [
         "skills/engineering/finding-and-vetting-skills/tests/cases.md"
       ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "site-legal-and-privacy-checklist",
+      "path": "skills/legal-compliance/site-legal-and-privacy-checklist/SKILL.md",
+      "type": "skill",
+      "category": "legal-compliance",
+      "summary": "Run a 20-item legal and privacy pass before a site takes a real user: the five documents and whether each matches the live site, consents, data minimisation, third-party SDKs, dark patterns, fees, reviews, claims, accessibility, business details, age consent, unsubscribe, licences and deletion.",
+      "triggers": [
+        "is this legal",
+        "do I need a privacy policy",
+        "cookie consent",
+        "terms and refund policy",
+        "delete my data",
+        "before launch legal check"
+      ],
+      "exclusions": [
+        "legal opinion",
+        "security review",
+        "write the policies as a service"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "browser",
+        "devtools",
+        "axe-devtools"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "deployed URL",
+        "forms and their destinations",
+        "vendor list",
+        "business details"
+      ],
+      "outputs": [
+        "pass/fail per item",
+        "inventory of pages, forms, tags and vendors",
+        "fix list"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "app-robustness-checks",
+      "path": "skills/quality-assurance/app-robustness-checks/SKILL.md",
+      "type": "skill",
+      "category": "quality-assurance",
+      "summary": "Nine reproducible browser tests for the ways an AI-built app breaks: bad connection, big text, a lost save, dark mode, a double charge, the back button, a long name, rotation and a script in a name.",
+      "triggers": [
+        "it lost my work",
+        "charged twice",
+        "does it work on mobile",
+        "test before launch",
+        "dark mode broken"
+      ],
+      "exclusions": [
+        "write a test suite",
+        "security testing",
+        "load testing"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "browser",
+        "devtools",
+        "phone"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "deployed URL",
+        "test accounts",
+        "payment test keys"
+      ],
+      "outputs": [
+        "pass/fail per check",
+        "fix list",
+        "re-test evidence"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [],
+      "eval_ids": [],
       "compatibility_targets": [
         "markdown-only",
         "router"
