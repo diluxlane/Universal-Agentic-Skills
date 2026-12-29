@@ -1,6 +1,6 @@
 {
   "schema": "uas/registry/v1",
-  "count": 89,
+  "count": 95,
   "skills": [
     {
       "id": "photos-to-3d-reconstruction",
@@ -3854,6 +3854,307 @@
         "offer and pricing strategy"
       ],
       "optional_dependencies": []
+    },
+    {
+      "id": "vibe-coded-app-audit",
+      "path": "skills/defensive-security/vibe-coded-app-audit/SKILL.md",
+      "type": "skill",
+      "category": "defensive-security",
+      "summary": "Audit an AI-built application in the order that finds the holes fastest: detect the stack, scan the deployment from outside, audit the code critical-first, prove the top findings with the attacker's request, then fix and re-scan.",
+      "triggers": [
+        "is this safe",
+        "audit this app",
+        "check my code for security",
+        "vibe coded app before launch",
+        "can someone hack this"
+      ],
+      "exclusions": [
+        "write the security fix",
+        "formal audit with a coverage ledger",
+        "someone else's product"
+      ],
+      "requires": [
+        "permission-and-secret-hygiene"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "curl",
+        "browser"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "repository or relevant files",
+        "deployed URL",
+        "scope"
+      ],
+      "outputs": [
+        "findings by severity",
+        "project score",
+        "outside-scan evidence"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-067",
+        "src-068",
+        "src-069",
+        "src-070",
+        "src-071"
+      ],
+      "eval_ids": [
+        "skills/defensive-security/vibe-coded-app-audit/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "frontend-design",
+      "path": "skills/ui-ux-design/frontend-design/SKILL.md",
+      "type": "skill",
+      "category": "ui-ux-design",
+      "summary": "Set an interface's visual direction before code: a token plan of named colours, type roles and a layout concept, reviewed against the brief, with the five generated-design clusters named as defaults to avoid.",
+      "triggers": [
+        "design this page",
+        "the site looks generated",
+        "set the visual direction",
+        "landing page design",
+        "design system for this app"
+      ],
+      "exclusions": [
+        "judge a finished design",
+        "implement the frontend",
+        "accessibility audit"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "subject and audience",
+        "real content",
+        "brand constraints"
+      ],
+      "outputs": [
+        "token plan",
+        "direction note",
+        "copy guidance"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-072"
+      ],
+      "eval_ids": [
+        "skills/ui-ux-design/frontend-design/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "grilling-interview",
+      "path": "skills/reasoning/grilling-interview/SKILL.md",
+      "type": "skill",
+      "category": "reasoning",
+      "summary": "Settle a plan before expensive work: a design tree, a frontier of questions whose prerequisites are settled, numbered rounds with a recommendation on each, facts looked up rather than asked, and no work until confirmation.",
+      "triggers": [
+        "requirements are fuzzy",
+        "grill me on this plan",
+        "we keep changing the brief",
+        "before we build this",
+        "what am I missing in this plan"
+      ],
+      "exclusions": [
+        "task already specified",
+        "emergency with a reversible default",
+        "ordinary discovery call"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "goal in the person's words",
+        "decisions already made",
+        "what the environment can answer"
+      ],
+      "outputs": [
+        "design tree",
+        "question rounds",
+        "closing restatement and confirmation"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-073"
+      ],
+      "eval_ids": [
+        "skills/reasoning/grilling-interview/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "html-to-video",
+      "path": "skills/video-production/html-to-video/SKILL.md",
+      "type": "skill",
+      "category": "video-production",
+      "summary": "Render video from HTML by seeking a paused timeline frame by frame: the render contract, the project shape, the check-then-render loop, and verification of the output file.",
+      "triggers": [
+        "render a video from HTML",
+        "launch film from code",
+        "deterministic video render",
+        "title card animation",
+        "explainer video without footage"
+      ],
+      "exclusions": [
+        "edit existing footage",
+        "interactive animation",
+        "publish the video"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "node",
+        "ffmpeg"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "script or storyboard",
+        "local media",
+        "output format"
+      ],
+      "outputs": [
+        "renderable project",
+        "verified render",
+        "editing note"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-074"
+      ],
+      "eval_ids": [
+        "skills/video-production/html-to-video/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "video-component-library",
+      "path": "skills/video-production/video-component-library/SKILL.md",
+      "type": "skill",
+      "category": "video-production",
+      "summary": "Build a video from reusable live HTML/GSAP components: beats first, then theme, caption style, one animation per beat, sound last, with the design rules that keep the result from reading as assembled.",
+      "triggers": [
+        "make a reel with no footage",
+        "kinetic captions video",
+        "build a short from components",
+        "vertical launch clip",
+        "animated captions for this script"
+      ],
+      "exclusions": [
+        "edit footage",
+        "static graphic",
+        "brand system already fixed"
+      ],
+      "requires": [
+        "html-to-video"
+      ],
+      "optional_dependencies": [],
+      "tools": [
+        "node",
+        "ffmpeg"
+      ],
+      "permission_class": "R0-R1",
+      "inputs": [
+        "script split into beats",
+        "speaker or faceless",
+        "theme or brand"
+      ],
+      "outputs": [
+        "assembled project",
+        "piece-to-beat map",
+        "rendered file"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-075"
+      ],
+      "eval_ids": [
+        "skills/video-production/video-component-library/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
+    },
+    {
+      "id": "finding-and-vetting-skills",
+      "path": "skills/engineering/finding-and-vetting-skills/SKILL.md",
+      "type": "skill",
+      "category": "engineering",
+      "summary": "Find an existing agent skill before writing one, vet it on installs, source, activity and its own text, present it with the exact command, and install only on an explicit yes.",
+      "triggers": [
+        "is there a skill for this",
+        "install a skill",
+        "find a skill for my agent",
+        "does a package already do this",
+        "update my installed skills"
+      ],
+      "exclusions": [
+        "ordinary how-to question",
+        "author a new skill",
+        "application dependency install"
+      ],
+      "requires": [],
+      "optional_dependencies": [],
+      "tools": [
+        "node"
+      ],
+      "permission_class": "R1-R2",
+      "inputs": [
+        "task in specific words",
+        "target agent",
+        "scope preference"
+      ],
+      "outputs": [
+        "recommendation with facts",
+        "install command",
+        "install record"
+      ],
+      "maturity": "L2",
+      "version": "1.0.0",
+      "source_ids": [
+        "src-076"
+      ],
+      "eval_ids": [
+        "skills/engineering/finding-and-vetting-skills/tests/cases.md"
+      ],
+      "compatibility_targets": [
+        "markdown-only",
+        "router"
+      ],
+      "verified_platforms": [],
+      "status": "active"
     }
   ]
 }

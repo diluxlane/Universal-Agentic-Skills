@@ -25,6 +25,23 @@ Each is cited for a specific claim in a specific skill; none is reproduced. Lice
 | Higgsfield AI Film Workshop, 104-slide deck, received 2026-12-27 | The production method in `ai-film-production-system` | No open licence; vendor training material, cited as citation-only. The method is restated in original words; no slide text or image is reproduced, and product names, prices, UI steps and promotional terms are excluded. |
 | Win with AI short-form marketing coach, a community adaptation crediting Kallaway and Lace — https://github.com/mohrashard/kallaway-marketing-skill | The method in `short-form-video-marketing` | No licence declared and no licence file; cited as citation-only. The method is restated in original words, no text is reproduced, and the source's host-installation steps and chat framing are excluded. |
 
+## Public agent skills restated
+
+These are public agent skills and tool projects whose methods are restated in original words. Each is credited with its creator, link and licence status. Nothing is copied: no text, code or asset.
+
+| Source | What it is used for | Licence |
+|---|---|---|
+| Chris Raroque, vibe-security skill — https://github.com/raroque/vibe-security-skill | The audit order and output format in `vibe-coded-app-audit` | MIT |
+| Kedasha (LadyKerr), Vibe Security Skill — https://github.com/LadyKerr/Vibe-Security-Skill | The scored check list and project score in `vibe-coded-app-audit` | MIT |
+| benavlabs, vibe-check — https://github.com/benavlabs/vibe-check | The outside-scan idea and manual proof tests in `vibe-coded-app-audit` | MIT |
+| astoj, vibe-security — https://github.com/astoj/vibe-security | The production-readiness items in `vibe-coded-app-audit` | MIT |
+| Seezo-io, cursor security rules — https://github.com/Seezo-io/cursor-security-rules | Prevention wording in `vibe-coded-app-audit` | No licence file; citation-only, nothing reproduced |
+| Anthropic, frontend-design skill — https://github.com/anthropics/skills | The stance, token plan and generated-design clusters in `frontend-design` | Apache-2.0 |
+| Matt Pocock, grilling skills — https://github.com/mattpocock/skills | The design tree, frontier and rounds in `grilling-interview` | MIT |
+| HeyGen, HyperFrames — https://github.com/heygen-com/hyperframes | The render contract and work loop in `html-to-video` | Apache-2.0 |
+| Aaryan6, AI Video Library — https://github.com/Aaryan6/ai-video-library | The plan order and design rules in `video-component-library` | MIT |
+| Vercel Labs, skills CLI — https://github.com/vercel-labs/skills | The search order and vetting signals in `finding-and-vetting-skills` | MIT |
+
 ## External tools
 
 `tools/catalog.md` lists external projects that the library's history studied. They are links only. No code, asset or text from them is included, and their presence is not an endorsement or a security review.

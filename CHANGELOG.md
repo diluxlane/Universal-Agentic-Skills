@@ -6,11 +6,19 @@ All notable changes to this project are recorded here. The format follows Keep a
 
 ### Added
 
+- `vibe-coded-app-audit` (defensive security): audit an AI-built application in the order that finds the holes fastest. Stack detection, an outside scan of the deployment, a critical-first code audit across nine areas, the proof tests for the top findings, and a severity-ordered report with a project score. L2: method merged from five public sources and structurally validated, not yet run against a live third-party app.
+- `frontend-design` (UI/UX design): set a visual direction before code. A token plan of named colours, type roles and a text wireframe; the typographic tells that make a page read as generated; the five generated-design clusters named as defaults to avoid. L2.
+- `grilling-interview` (reasoning): settle a plan with a design tree, a frontier of settled-prerequisite questions, numbered rounds with a recommendation each, facts looked up rather than asked, and no work before confirmation. L2.
+- `html-to-video` (video production): render video from HTML by seeking a paused timeline. The twelve-rule render contract, the project shape, the check-then-render loop, and verification of the output file. L2.
+- `video-component-library` (video production): assemble a video from live HTML/GSAP components. Beats before pieces, theme before captions, one move per beat, sound last, and the design rules that keep the result from reading as assembled. L2.
+- `finding-and-vetting-skills` (engineering): find an existing agent skill before writing one, vet it on installs, source, activity and its own text, present it with the exact command, install only on an explicit yes. L2.
 - `short-form-video-marketing` (marketing): organic short-form video for a business that can film it. An intake gate and a one-screen profile, the decision-first creative method, three opening types, the script shape that keeps spoken lines and shot directions apart, and six fixed deliverables (idea, script, hook grade, audit, seven-post plan, weekly review per thousand views). L1: method restated from a coaching instruction set and structurally validated, never run against a live account.
 - `ai-film-production-system` (video production): the production order for a model-generated film, asset IDs and versioning, the shot-list contract, the five-part prompt anatomy, the three-depth slop ladder with one change per run, the location and material method, character sheets by selection, and credit discipline. L1: distilled from a 104-slide vendor workshop deck and structurally validated, not yet run end to end against a real film.
 
 ### Changed
 
+- `registry/skills.json` grows from 89 to 95 entries; `registry/sources.json` from 66 to 76 sources; new router cues for all six skills; `tools/catalog.md` gains seven project rows and a corrected skills-CLI row; `CREDITS.md` gains a public-agent-skills table.
+- Usage guide regenerated.
 - `registry/skills.json` grows from 88 to 89 entries; `registry/sources.json` from 65 to 66 sources; new request-language cues for the router.
 - `ugc-script-and-montage` gains a boundary line: organic short-form video is `short-form-video-marketing`, not that skill.
 - Usage guide regenerated.
@@ -19,6 +27,12 @@ All notable changes to this project are recorded here. The format follows Keep a
 
 - `short-form-video-marketing`: the source repository declares no licence and carries no licence file, so it is citation-only. The method is restated in original words; no source text is reproduced, the coach's chat framing and host setup steps are dropped, and the business-profile block is re-scoped as a short form of a context document rather than a second profile artifact.
 - The source is a vendor workshop deck with no open licence. Only the method is published, in our own words, credited as citation-only; the vendor pitch, product and model names, credit prices, UI steps, promotional code and course offers are excluded by decision, and no slide text or image is reproduced.
+
+### Notes on the filter
+
+- The six skills are rewrites, not copies. Four of the ten sources are MIT and one is Apache-2.0: the method is restated and the licence credited. `Seezo-io/cursor-security-rules` declares no licence, so it is citation-only and nothing from it is reproduced.
+- Personal identifiers, internal paths, private skill ids, owner-specific rules and private ledger references were removed or re-scoped. Cross-references point at public skills only.
+- Tool-specific notes from the private library were not published as skills: the tools are catalogued as links instead, and the methods they support live in the two skills above.
 
 ## [1.4.0] - 2026-12-24
 

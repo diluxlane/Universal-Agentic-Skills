@@ -35,9 +35,16 @@ This catalogue exists so a skill can say "use a tool of this kind, here are cand
 | UI UX Pro Max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | Design-intelligence skill for professional UI/UX — 194 reasoning rules and 80 searchable UI styles across platforms. |
 | Uiverse Galaxy (uiverse-io/galaxy) | https://github.com/uiverse-io/galaxy | Archive of 3000+ community UI elements (buttons, cards, checkboxes, forms, inputs, notifications, patterns, radio buttons, toggle switches, tooltips,  |
 | Vercel Agent Skills | https://github.com/vercel-labs/agent-skills | Vercel's official skill collection: vercel-optimize, react-best-practices, web-design-guidelines, writing-guidelines. |
-| vercel-labs skills (CLI): Deep Pass Notes | https://github.com/vercel-labs/skills |  |
+| skills CLI (vercel-labs) | https://github.com/vercel-labs/skills | Package manager for agent skills: search, add, use, list, check, update and scaffold `SKILL.md` packages. Used by `finding-and-vetting-skills`. |
 | Watermelon UI (WatermelonCorp/watermelon-platform) | https://github.com/WatermelonCorp/watermelon-platform | Free, open-source React + Tailwind UI catalog (849 entries) with a no-key MCP server and shadcn registry, plus the bundled "make-interfaces-feel-bette |
 | YouTube Automation Agent | https://github.com/darkzOGx/youtube-automation-agent | Self-hosted agent that runs a YouTube channel end to end — research, script, narration, visuals, SEO, scheduling — with approval before publish. |
+| AXguard | https://github.com/awarexone/AXguard | Local security scanner for AI-built code: zero-dependency CLI, agent plugin and MCP server, with deterministic rules plus dataflow hunters. One candidate for the code audit in `vibe-coded-app-audit`. |
+| Vibeship Scanner | https://github.com/vibeforge1111/vibeship-scanner | Hosted and MCP security scanner for a whole repository, with per-finding fix prompts. Breadth first, then manual proof. |
+| VibePenTester | https://github.com/firetix/vibe-coding-penetration-tester | Agent-driven penetration tester for a deployed app, using a hosted or local model. Authorised targets only. |
+| VibeShift | https://github.com/GroundNG/VibeShift | MCP security agent inside the coding session: static analysis, dynamic checks and recordable browser tests. |
+| agent-browser | https://github.com/vercel-labs/agent-browser | Browser automation CLI for agents: accessibility-tree snapshots with element refs, sessions, auth vault, network capture. |
+| HyperFrames | https://github.com/heygen-com/hyperframes | HTML-to-MP4 framework that renders by seeking a paused timeline frame by frame. The tool behind `html-to-video`. |
+| AI Video Library | https://github.com/Aaryan6/ai-video-library | Live HTML/GSAP captions, animations, themes, backgrounds, cut-outs, synthesized sound effects and music for code-built video. The component source behind `video-component-library`. |
 
 ## Rules for using anything in this list
 

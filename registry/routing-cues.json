@@ -464,6 +464,48 @@
       "plan a week of short videos",
       "review my Instagram numbers this week",
       "make a reel about my product that people actually watch"
+    ],
+    "vibe-coded-app-audit": [
+      "is this app safe to launch",
+      "audit my AI-built app",
+      "check this code for security holes",
+      "can someone hack this site",
+      "security review before we ship"
+    ],
+    "frontend-design": [
+      "design this landing page",
+      "the site looks generated",
+      "set the visual direction",
+      "what should this page look like",
+      "pick colours and type for this app"
+    ],
+    "grilling-interview": [
+      "grill me on this plan",
+      "the requirements keep changing",
+      "before we build this",
+      "what decisions are still open",
+      "interview me about this brief"
+    ],
+    "html-to-video": [
+      "render a video from HTML",
+      "make a title card video",
+      "deterministic video render",
+      "video from code not footage",
+      "render an explainer to MP4"
+    ],
+    "video-component-library": [
+      "make a reel with captions and no footage",
+      "kinetic caption video",
+      "build a short from components",
+      "vertical launch clip",
+      "animated captions for this script"
+    ],
+    "finding-and-vetting-skills": [
+      "is there a skill for this",
+      "find and install a skill",
+      "does a package already do this",
+      "install this skill for my agent",
+      "update my installed skills"
     ]
   }
 }

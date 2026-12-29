@@ -26,7 +26,7 @@ li { margin: 0 0 .8mm; }
 <p class="kicker">Universal Agentic Skills</p>
 <h1>Usage guide</h1>
 <p class="lead">Every skill in this library: what is actually inside it, when to reach for it, where it applies, and where a decision belongs to the owner.</p>
-<p class="small">Generated 2026-12-28 from the tree itself: 89 skills across 19 categories, 44 with test cases, 57 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
+<p class="small">Generated 2026-12-29 from the tree itself: 95 skills across 19 categories, 50 with test cases, 63 with a limits file. Regenerate with <code>python3 scripts/usage_guide.py</code> after any change to the skill set.</p>
 <h2>How to use this guide</h2>
 <ol>
 <li><b>Route first.</b> Search the catalogue below for the situation, or run <code>python3 scripts/router.py "your request"</code>. Pick at most five skills.</li>
@@ -42,7 +42,7 @@ li { margin: 0 0 .8mm; }
 <tr><td>Licence calls</td><td>Any source whose licence is unknown or non-commercial, and any output built on it.</td></tr>
 <tr><td>Risky desktop or repository actions</td><td>The skills marked R2 and R3, listed with their reason in the catalogue.</td></tr>
 </table>
-<p class="small">57 skills carry R2 or R3.</p>
+<p class="small">59 skills carry R2 or R3.</p>
 </div>
 <h2>Catalogue</h2><table><tr><th>Skill</th><th>Category</th><th>What it is for</th><th>Access</th></tr>
 <tr><td><code>photos-to-3d-reconstruction</code></td><td>3d-cad</td><td>Turn photos or a video of a place or object into metric 3D: point maps, depth, camera poses, a GLB, or a COLMAP scene for splatting. Use when a site needs a depth-parallax hero or ...</td><td>R0-R2</td></tr>
@@ -74,7 +74,9 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>csv-data-quality</code></td><td>data-analysis</td><td>Check a tabular dataset before analysing it: schema, types, missing values, duplicates, outliers, encoding and units, and write the checks as reproducible code.</td><td>R2</td></tr>
 <tr><td><code>permission-and-secret-hygiene</code></td><td>defensive-security</td><td>Handle credentials and permissions so that nothing secret is exposed and nothing is done beyond the scope the owner granted: least privilege, no secrets in text, no scope creep, pr...</td><td>R0-R2</td></tr>
 <tr><td><code>source-first-security-audit</code></td><td>defensive-security</td><td>Audit code for security with findings that carry a source path and an independent check instead of a checklist score. Three workflows (diff review of one change, unit review of a c...</td><td>R0-R2</td></tr>
+<tr><td><code>vibe-coded-app-audit</code></td><td>defensive-security</td><td>Audit an application built with heavy AI assistance for the holes that pattern reliably leaves, in the order that finds them fastest - detect the stack, scan the deployed app from ...</td><td>R1-R2</td></tr>
 <tr><td><code>code-review-and-audit</code></td><td>engineering</td><td>Review code for correctness, security, licensing and maintainability with a repeatable pass order, and report findings by severity with file and line evidence. Use before merging, ...</td><td>R1</td></tr>
+<tr><td><code>finding-and-vetting-skills</code></td><td>engineering</td><td>Find an existing agent skill before writing one, vet it before recommending it, and install it only with explicit confirmation - the search order, the vetting signals, the install ...</td><td>R1-R2</td></tr>
 <tr><td><code>release-readiness</code></td><td>engineering</td><td>Run a release gate over a candidate: scope, evidence, privacy, licence, tests, rollback and the exact artefact identifier. Use before anything becomes visible to other people.</td><td>R3-R4</td></tr>
 <tr><td><code>repo-quality-checklist</code></td><td>engineering</td><td>Audit an open-source repository for the six things that decide whether a stranger can trust and use it: description, README entry point, licence, tests, contribution path and maint...</td><td>R1</td></tr>
 <tr><td><code>test-design</code></td><td>engineering</td><td>Design a test set with positive, negative, boundary, missing-tool and recovery cases, and state what each case proves. Use whenever an artefact's behaviour is claimed rather than o...</td><td>R2</td></tr>
@@ -102,6 +104,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>universal-master</code></td><td>orchestration</td><td>One entry point for any request. Normalizes intent, picks ANSWER, RESEARCH, WORK or BLOCKED, routes to the minimum sufficient skills, runs a bounded plan, verifies against acceptan...</td><td>R0-R3</td></tr>
 <tr><td><code>evaluation-and-maturity</code></td><td>quality-assurance</td><td>Assign a maturity level to a skill from evidence, run the evaluation rubric, and keep the level honest: documentation alone never earns operational status.</td><td>R0-R2</td></tr>
 <tr><td><code>evidence-verification</code></td><td>reasoning</td><td>Check every load-bearing claim against primary evidence before reporting, and label each claim OBSERVED, REPORTED, INFERRED or UNKNOWN. Use before any external-fact answer, complet...</td><td>R0-R1</td></tr>
+<tr><td><code>grilling-interview</code></td><td>reasoning</td><td>Interview a person relentlessly until the plan is genuinely shared - a design tree, a frontier of questions whose prerequisites are settled, numbered rounds with a recommended answ...</td><td>R0-R1</td></tr>
 <tr><td><code>deep-research-method</code></td><td>research</td><td>Answer a research question from primary sources with recency checks, disagreement handling and an explicit confidence statement. Use for comparisons, recommendations and any 'what ...</td><td>R1</td></tr>
 <tr><td><code>source-verification</code></td><td>research</td><td>Verify that a source is what it claims to be, current at the version being used, and licensed for the use intended. Use before citing, quoting, bundling or redistributing anything ...</td><td>R1</td></tr>
 <tr><td><code>seo-audit</code></td><td>seo</td><td>Audit a site for the technical and content signals that decide search visibility: crawlability, titles and headings, internal links, structured data, page experience and content-in...</td><td>R1</td></tr>
@@ -109,6 +112,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>aesthetic-critique</code></td><td>ui-ux-design</td><td>A seven-step protocol for judging whether something looks good, with the vocabulary behind each step: where the eye lands in three seconds, the squint test for three-layer structur...</td><td>R0-R1</td></tr>
 <tr><td><code>design-critique</code></td><td>ui-ux-design</td><td>Critique a design with a fixed order: purpose, hierarchy, system, craft, then the AI-generated tells that make work look generic. Use on any design before it ships.</td><td>R0-R1</td></tr>
 <tr><td><code>fluid-interface-motion</code></td><td>ui-ux-design</td><td>The layer under "should this animate at all": feedback on pointer-down, 1:1 direct manipulation, springs described as damping ratio and response, velocity handoff and momentum proj...</td><td>R0-R1</td></tr>
+<tr><td><code>frontend-design</code></td><td>ui-ux-design</td><td>Decide how an interface should look and behave before any code is written - a token plan of named colours, type roles and a layout concept, reviewed against the brief - and avoid t...</td><td>R0-R1</td></tr>
 <tr><td><code>interaction-laws</code></td><td>ui-ux-design</td><td>The perception and behaviour rules that settle interaction decisions, each with the number behind it: Fitts on target size, Hick on how many options a screen offers, Miller on chun...</td><td>R0-R1</td></tr>
 <tr><td><code>taste-skill</code></td><td>ui-ux-design</td><td>Design and build a website, portfolio or dashboard from a brief and its assets, with a separate copywriting skill, a dealt motion system and a finish gate. Covers how a page's arch...</td><td>R0-R1</td></tr>
 <tr><td><code>threeui-webgl-ui-components</code></td><td>ui-ux-design</td><td>How to build the class of UI that ThreeUI ships, one self-contained WebGL or CSS effect per element, isolated in an iframe and configured by message. Covers the shader method (sign...</td><td>R0-R1</td></tr>
@@ -117,6 +121,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>caption-and-audio-craft</code></td><td>video-production</td><td>Captions that read on a phone with the sound off (line length, reading speed, cue timing, safe zones, plate contrast, karaoke emphasis), music that sits under a voice without pumpi...</td><td>R0-R1</td></tr>
 <tr><td><code>contentskills-production-system</code></td><td>video-production</td><td>A complete short-vertical-video production system: language decided before a word is written, the storyboard standard that enforces visual density and pace, reference analysis by c...</td><td>R0-R2</td></tr>
 <tr><td><code>edit-pacing-and-captions</code></td><td>video-production</td><td>Cut a talking-head or promo piece for pace and clarity, with captions that are actually readable and audio that is levelled before anything else.</td><td>R2</td></tr>
+<tr><td><code>html-to-video</code></td><td>video-production</td><td>Make video from HTML by seeking a paused timeline frame by frame, so the render is deterministic and the same project stays editable afterwards - the render contract, the project s...</td><td>R0-R1</td></tr>
 <tr><td><code>media-rights-and-sourcing</code></td><td>video-production</td><td>Source images, footage, music and fonts you can actually use: check the licence per asset, record it, and choose a lawful fallback when the asset you want is not available.</td><td>R1</td></tr>
 <tr><td><code>muse-ugc-walkthrough</code></td><td>video-production</td><td>A guided seven-step walkthrough for making a person-real UGC video with Muse, built to be run with a person rather than for them. Covers the manual and automatic routes, the projec...</td><td>R0-R1</td></tr>
 <tr><td><code>seedance-prompt-packs</code></td><td>video-production</td><td>Fifteen Seedance 2.0 style prompt packs plus an interview-driven UGC ad pipeline, from the UGC-Factory repo. Covers the input limits of Seedance on Higgsfield (up to 9 images, 3 vi...</td><td>R0-R2</td></tr>
@@ -125,6 +130,7 @@ li { margin: 0 0 .8mm; }
 <tr><td><code>ugc-realism-six-rules</code></td><td>video-production</td><td>The six realism rules that decide whether an AI UGC clip reads as a phone recording or as a render, plus the ten-block prompt structure, the character-sheet method and the referenc...</td><td>R0-R1</td></tr>
 <tr><td><code>ugc-script-and-montage</code></td><td>video-production</td><td>A script-first method for organic AI UGC ads, plus the montage engine that matches a competitor's pacing. Covers the causal angle sentence, the modular Hook 0-3s x Body 3-24s x CTA...</td><td>R0-R2</td></tr>
 <tr><td><code>varg-ai-video-skills</code></td><td>video-production</td><td>The full varg video skill set, 85 skills from vargHQ read to code level: the varg API surface (models, prices, job polling, idempotency, spend rules), stills-first production gates...</td><td>R0-R2</td></tr>
+<tr><td><code>video-component-library</code></td><td>video-production</td><td>Build a video from reusable live HTML/GSAP components instead of footage - choose a theme, a caption style and one animation per beat, copy each piece with the assets it needs, the...</td><td>R0-R1</td></tr>
 <tr><td><code>youtube-channel-skills</code></td><td>video-production</td><td>Run a YouTube channel as a set of jobs rather than a strategy document: script off named hook formulas and score the hook before a take is wasted, package the title and thumbnail a...</td><td>R0-R1</td></tr>
 <tr><td><code>animation-toolkit</code></td><td>web-development</td><td>Choose and tune web motion with a reason: what to animate, easing, duration, stagger and when motion should be off. Covers scroll-driven effects, transitions and reduced-motion beh...</td><td>R1-R2</td></tr>
 <tr><td><code>modern-web-platform</code></td><td>web-development</td><td>Choose current platform features instead of polyfills or libraries: container queries, :has(), subgrid, view transitions, popover, dialog and modern image formats, with a baseline ...</td><td>R1</td></tr>
@@ -396,6 +402,17 @@ li { margin: 0 0 .8mm; }
 <p class="small"><b>Requires:</b> permission-and-secret-hygiene, evidence-verification</p>
 <div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
 </div>
+<div class="skill">
+<h3>vibe-coded-app-audit <span class="tag">R1-R2</span></h3>
+<p class="small">skills/defensive-security/vibe-coded-app-audit/SKILL.md</p>
+<p>Audit an application built with heavy AI assistance for the holes that pattern reliably leaves, in the order that finds them fastest - detect the stack, scan the deployed app from outside for what code cannot show, audit the code critical-first, prove the top findings with the requests an attacker would send, then fix one change at a time and re-scan.</p>
+<p class="small"><b>What is inside:</b> 916 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: checks.md, examples.md, quality-checklist.md, sources.md, workflow.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>An AI-built app is about to go live, take its first real user, or take its first payment.</li><li>A build is being handed to a paying client and someone has to say whether it is safe.</li><li>Someone asks "is this safe", "check my code", "audit this" or "can someone hack this".</li><li>A codebase arrived from elsewhere and its security posture is unknown.</li></ul>
+<p><b>When not to use</b></p><ul><li>Writing a new feature: use a prevention-first hardening method instead, then this audit before release.</li><li>A formal security review that needs a finding contract and a coverage ledger: use `source-first-security-audit`.</li><li>Systems you are not authorised to test, or a third party's product outside a published scope.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A clean outside scan proves nothing about access control, injection or payments; those need the code and the manual tests.</li><li>SAST output is candidates, not proof.</li><li>The score is a communication device, not a measurement of risk.</li></ul>
+<p class="small"><b>Requires:</b> permission-and-secret-hygiene</p>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
 <h2>engineering</h2>
 <div class="skill">
 <h3>code-review-and-audit <span class="tag">R1</span></h3>
@@ -406,6 +423,16 @@ li { margin: 0 0 .8mm; }
 <p><b>When not to use</b></p><ul><li>Reading a file to answer one question about it</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>A review is not a proof of correctness</li><li>Do not execute untrusted code to test it</li></ul>
 <p class="small"><b>Requires:</b> test-design</p>
+</div>
+<div class="skill">
+<h3>finding-and-vetting-skills <span class="tag">R1-R2</span></h3>
+<p class="small">skills/engineering/finding-and-vetting-skills/SKILL.md</p>
+<p>Find an existing agent skill before writing one, vet it before recommending it, and install it only with explicit confirmation - the search order, the vetting signals, the install and update commands, and why an updated skill replaces local edits.</p>
+<p class="small"><b>What is inside:</b> 660 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, sources.md, vetting-table.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Someone asks whether a skill exists for a task, or asks to install one.</li><li>Before writing a new skill: search first, then decide whether to master the best candidate or write from scratch.</li><li>Installing a skill package into an agent, or updating one.</li><li>Judging a third-party skill before it is trusted with a task.</li></ul>
+<p><b>When not to use</b></p><ul><li>An ordinary how-to question that needs an answer, not an installable capability.</li><li>Authoring a skill from scratch: that is a separate authoring discipline.</li><li>A dependency install for a codebase, which has its own review process.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Install counts measure popularity, not quality or safety.</li><li>A published audit is not a guarantee; the code still runs with the person's permissions.</li><li>The ecosystem changes quickly; a recommendation has a date on it.</li></ul>
+<div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
 </div>
 <div class="skill">
 <h3>release-readiness <span class="tag">R3-R4</span></h3>
@@ -659,6 +686,15 @@ li { margin: 0 0 .8mm; }
 <p><b>When not to use</b></p><ul><li>Pure reasoning with no external claim</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>A successful tool call is not proof the result is correct; read the result</li><li>Do not cite a source you have not opened</li></ul>
 </div>
+<div class="skill">
+<h3>grilling-interview <span class="tag">R0-R1</span></h3>
+<p class="small">skills/reasoning/grilling-interview/SKILL.md</p>
+<p>Interview a person relentlessly until the plan is genuinely shared - a design tree, a frontier of questions whose prerequisites are settled, numbered rounds with a recommended answer on every question, and facts looked up by the agent instead of asked - then stop and build nothing until they confirm.</p>
+<p class="small"><b>What is inside:</b> 713 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, round-format.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Before anything expensive or hard to undo: a fixed-price build, a paid API route, a pricing decision, a launch plan, an architecture.</li><li>When a brief has been answered twice with different answers.</li><li>When someone says "you decide" about something they will have an opinion on later.</li><li>When requirements keep changing after work has started.</li></ul>
+<p><b>When not to use</b></p><ul><li>A task that is already fully specified; the interview becomes an interrogation.</li><li>A question with one factual answer the environment holds: look it up.</li><li>Emergency work where the cost of asking exceeds the cost of a reversible default; then state the default and proceed.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A person can answer confidently and still be wrong; the interview settles intent, not truth.</li><li>It cannot resolve a decision nobody has authority to make; it can only surface that.</li><li>It costs the person's attention, so it must not be run on a task that is already clear.</li></ul>
+</div>
 <h2>research</h2>
 <div class="skill">
 <h3>deep-research-method <span class="tag">R1</span></h3>
@@ -727,6 +763,15 @@ li { margin: 0 0 .8mm; }
 <p><b>When not to use</b></p><ul><li>Static documents, posters or print.</li><li>Decorative animation with no interaction behind it; that belongs to motion design, not interface motion.</li></ul>
 <p><b>Limits that matter before you start</b></p><ul><li>These are heuristics from one design tradition; a deliberately mechanical or stepped style is a legitimate exception.</li><li>Spring tuning needs testing on the target device; numbers from a desktop do not transfer to a low-end phone.</li><li>Motion cannot rescue a layout whose hierarchy is wrong.</li></ul>
 <p class="small"><b>Requires:</b> design-critique</p>
+</div>
+<div class="skill">
+<h3>frontend-design <span class="tag">R0-R1</span></h3>
+<p class="small">skills/ui-ux-design/frontend-design/SKILL.md</p>
+<p>Decide how an interface should look and behave before any code is written - a token plan of named colours, type roles and a layout concept, reviewed against the brief - and avoid the five looks that generated design clusters around by default.</p>
+<p class="small"><b>What is inside:</b> 870 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, plan-template.md, quality-checklist.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>Before designing a site, landing page, app screen, dashboard or component set.</li><li>When a page looks generated and nobody can say why.</li><li>When a design has to be reworked rather than patched.</li><li>When a brief gives a subject but no visual direction.</li></ul>
+<p><b>When not to use</b></p><ul><li>Judging a finished design: use a critique skill.</li><li>Motion engineering, accessibility auditing or implementation review: separate skills own those.</li><li>A brief that already pins a complete design system; then follow it, and use this only where it leaves a choice.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A direction is not a critique: this skill does not score a finished page.</li><li>Taste is not measured here; the principles make the choices checkable, not objectively correct.</li><li>Accessibility, performance and motion engineering are separate skills with their own gates.</li></ul>
 </div>
 <div class="skill">
 <h3>interaction-laws <span class="tag">R0-R1</span></h3>
@@ -803,6 +848,15 @@ li { margin: 0 0 .8mm; }
 <div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
 </div>
 <div class="skill">
+<h3>html-to-video <span class="tag">R0-R1</span></h3>
+<p class="small">skills/video-production/html-to-video/SKILL.md</p>
+<p>Make video from HTML by seeking a paused timeline frame by frame, so the render is deterministic and the same project stays editable afterwards - the render contract, the project shape, the work loop from doctor to render, and where media and fonts come from at render time.</p>
+<p class="small"><b>What is inside:</b> 689 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, quality-checklist.md, render-contract.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A launch film, explainer, title card, chart animation, caption overlay or vertical clip built from code rather than footage.</li><li>When the same video will be re-rendered many times with different words, numbers or colours.</li><li>When a person who does not code must be able to tweak the result afterwards.</li><li>When a render has to be identical across machines and runs.</li></ul>
+<p><b>When not to use</b></p><ul><li>Editing footage you already have; that is an editor's job, not a renderer's.</li><li>A one-off effect where a screen recording is faster.</li><li>Anything where a real-time, interactive animation is the deliverable rather than a file.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>Deterministic rendering does not make the video good; pacing and taste are separate.</li><li>Heavy footage and long durations are I/O-bound; expect render time to scale with both.</li><li>Browser-specific CSS can still differ across versions; pin the runtime.</li></ul>
+</div>
+<div class="skill">
 <h3>media-rights-and-sourcing <span class="tag">R1</span></h3>
 <p class="small">skills/video-production/media-rights-and-sourcing/SKILL.md</p>
 <p>Source images, footage, music and fonts you can actually use: check the licence per asset, record it, and choose a lawful fallback when the asset you want is not available.</p>
@@ -872,6 +926,16 @@ li { margin: 0 0 .8mm; }
 <p><b>When to use</b></p><ul><li>Any request to make an AI video, UGC ad, product video, reel, music video, character clip, caption set or title sequence.</li><li>Deciding which model to use for a shot, and what that shot will cost before it is generated.</li><li>Writing the first three seconds of a product video, or a full script with timings.</li><li>Cutting real or generated footage to 9:16 with burned captions, ducked music and a loudness target.</li></ul>
 <p><b>When not to use</b></p><ul><li>Code-based motion work and motion graphics rebuilt from a reference: no generation credits are involved.</li><li>Recording a website for a showcase video, or encoding the clips afterwards.</li><li>Colour grading and voice mastering of footage you already have.</li></ul>
 <div class="warn"><b>Decision needed:</b> Runs with write access to the user's systems; confirm the target and the rollback before starting.</div>
+</div>
+<div class="skill">
+<h3>video-component-library <span class="tag">R0-R1</span></h3>
+<p class="small">skills/video-production/video-component-library/SKILL.md</p>
+<p>Build a video from reusable live HTML/GSAP components instead of footage - choose a theme, a caption style and one animation per beat, copy each piece with the assets it needs, then render it - with the design rules that make the result look intentional rather than assembled.</p>
+<p class="small"><b>What is inside:</b> 658 words; sections: When to use, When not to use, Inputs, Prerequisites and tools, Procedure, Outputs, Acceptance checks, Limitations; references: examples.md, plan-order.md, quality-checklist.md, sources.md; test cases: yes; limits file: yes.</p>
+<p><b>When to use</b></p><ul><li>A vertical short, explainer, launch film or caption-driven video where no footage exists.</li><li>When the video needs kinetic type, a consistent look across scenes, or a series of videos in one style.</li><li>When a person who does not code will need to change the words or the colours afterwards.</li><li>When sound design matters but a composer is not available.</li></ul>
+<p><b>When not to use</b></p><ul><li>Footage-driven editing, colour grading or audio mastering.</li><li>A one-off graphic that a single static export would serve.</li><li>When the brand system is fixed and no theme in reach matches it; the components will fight the brand.</li></ul>
+<p><b>Limits that matter before you start</b></p><ul><li>A library gives you a look; it does not write the script or decide the argument.</li><li>Components age: a copied piece keeps the library's assumptions about timing and safe zones.</li><li>Music and effects from a library still need licence checking for commercial use.</li></ul>
+<p class="small"><b>Requires:</b> html-to-video</p>
 </div>
 <div class="skill">
 <h3>youtube-channel-skills <span class="tag">R0-R1</span></h3>
@@ -961,4 +1025,4 @@ li { margin: 0 0 .8mm; }
 </div>
 <h2>Keeping this guide true</h2>
 <p>The guide is generated from the tree, so it cannot drift the way a hand-written list does. After any change to the skill set, the registry, or a skill's limits, run <code>python3 scripts/usage_guide.py</code> and commit the regenerated <code>docs/usage-guide.html</code> and <code>docs/usage-guide.pdf</code> in the same change. A skill printed with an "unregistered" tag is a defect to fix, not a state to leave.</p>
-<p class="small">Generated 2026-12-28.</p></body></html>
+<p class="small">Generated 2026-12-29.</p></body></html>

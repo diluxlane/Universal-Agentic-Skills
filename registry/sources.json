@@ -1,6 +1,6 @@
 {
   "schema": "uas/sources/v1",
-  "count": 66,
+  "count": 76,
   "sources": [
     {
       "source_id": "src-001",
@@ -1123,6 +1123,176 @@
       "decision": "cite",
       "public_skill_ids": [
         "short-form-video-marketing"
+      ]
+    },
+    {
+      "source_id": "src-067",
+      "creator": "Chris Raroque (raroque)",
+      "title": "vibe-security agent skill",
+      "canonical_url": "https://github.com/raroque/vibe-security-skill",
+      "revision": "read 2026-12-29 (SKILL.md and nine references)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/raroque/vibe-security-skill",
+      "usage_type": "rewrite",
+      "obligations": "restate the method in original words; keep the MIT notice and credit",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "vibe-coded-app-audit"
+      ]
+    },
+    {
+      "source_id": "src-068",
+      "creator": "Kedasha (LadyKerr)",
+      "title": "Vibe Security Skill, thirty-point audit",
+      "canonical_url": "https://github.com/LadyKerr/Vibe-Security-Skill",
+      "revision": "read 2026-12-29 (SKILL.md and three check files)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/LadyKerr/Vibe-Security-Skill",
+      "usage_type": "rewrite",
+      "obligations": "restate the method; keep the MIT notice and credit",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "vibe-coded-app-audit"
+      ]
+    },
+    {
+      "source_id": "src-069",
+      "creator": "benavlabs",
+      "title": "vibe-check security checklist and live scan",
+      "canonical_url": "https://github.com/benavlabs/vibe-check",
+      "revision": "read 2026-12-29 (SKILL.md, manual checklist, AI checklist)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/benavlabs/vibe-check",
+      "usage_type": "rewrite",
+      "obligations": "restate the method; the scan script is not copied",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "vibe-coded-app-audit"
+      ]
+    },
+    {
+      "source_id": "src-070",
+      "creator": "astoj",
+      "title": "vibe-security checklist",
+      "canonical_url": "https://github.com/astoj/vibe-security",
+      "revision": "read 2026-12-29 (web app security, tools, examples)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/astoj/vibe-security",
+      "usage_type": "rewrite",
+      "obligations": "restate the checklist items; example code not copied",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "vibe-coded-app-audit"
+      ]
+    },
+    {
+      "source_id": "src-071",
+      "creator": "Seezo-io",
+      "title": "Cursor security rules for AI-written code",
+      "canonical_url": "https://github.com/Seezo-io/cursor-security-rules",
+      "revision": "read 2026-12-29 (.cursorrules, readme)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "NOASSERTION",
+      "license_evidence_url": "https://api.github.com/repos/Seezo-io/cursor-security-rules",
+      "usage_type": "citation-only",
+      "obligations": "no licence file: cite only, restate prevention guidance in original words, reproduce nothing",
+      "decision": "cite",
+      "public_skill_ids": [
+        "vibe-coded-app-audit"
+      ]
+    },
+    {
+      "source_id": "src-072",
+      "creator": "Anthropic",
+      "title": "frontend-design agent skill",
+      "canonical_url": "https://github.com/anthropics/skills",
+      "revision": "read 2026-12-29 (skills/frontend-design)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "Apache-2.0",
+      "license_evidence_url": "https://api.github.com/repos/anthropics/skills",
+      "usage_type": "rewrite",
+      "obligations": "restate the method; keep the Apache-2.0 notice and credit",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "frontend-design"
+      ]
+    },
+    {
+      "source_id": "src-073",
+      "creator": "Matt Pocock",
+      "title": "grilling, grill-me and grill-with-docs skills",
+      "canonical_url": "https://github.com/mattpocock/skills",
+      "revision": "read 2026-12-29 at commit 688f28b",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/mattpocock/skills",
+      "usage_type": "rewrite",
+      "obligations": "restate the method; keep the MIT notice and credit",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "grilling-interview"
+      ]
+    },
+    {
+      "source_id": "src-074",
+      "creator": "HeyGen",
+      "title": "HyperFrames HTML-to-video framework and its skill set",
+      "canonical_url": "https://github.com/heygen-com/hyperframes",
+      "revision": "read 2026-12-29 (hyperframes, hyperframes-cli, media-use skills)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "Apache-2.0",
+      "license_evidence_url": "https://api.github.com/repos/heygen-com/hyperframes",
+      "usage_type": "rewrite",
+      "obligations": "restate the render contract and work loop; no code copied",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "html-to-video"
+      ]
+    },
+    {
+      "source_id": "src-075",
+      "creator": "Aaryan6",
+      "title": "AI Video Library, components and design notes",
+      "canonical_url": "https://github.com/Aaryan6/ai-video-library",
+      "revision": "read 2026-12-29 (README, skill/SKILL.md, DESIGN-TIPS.md)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/Aaryan6/ai-video-library",
+      "usage_type": "rewrite",
+      "obligations": "restate the plan order and design rules; no component files copied",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "video-component-library"
+      ]
+    },
+    {
+      "source_id": "src-076",
+      "creator": "Vercel Labs",
+      "title": "skills CLI and find-skills guidance",
+      "canonical_url": "https://github.com/vercel-labs/skills",
+      "revision": "read 2026-12-29 (README, find-skills, docs/creating-skills.md)",
+      "reviewed_at": "2026-12-29",
+      "source_path": "",
+      "license_spdx": "MIT",
+      "license_evidence_url": "https://api.github.com/repos/vercel-labs/skills",
+      "usage_type": "rewrite",
+      "obligations": "restate the search order and vetting signals; no text copied",
+      "decision": "rewrite",
+      "public_skill_ids": [
+        "finding-and-vetting-skills"
       ]
     }
   ]
