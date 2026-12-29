@@ -1,7 +1,7 @@
 # The 20-item ship check
 
 
-Source: baroobi | Cybersecurity | AI, "Is your vibe-coded app hackable?" (TikTok, sent 2026-12-29). The 20 labels are the index; the tests below are the fast pass over the same ground as the procedure above. Five of the twenty are not covered by the six-step procedure on their own and are marked **GAP**: two-step login, live test accounts, copied code, stale deployments, and admin-by-signup. They are part of the pass now.
+Source: baroobi | Cybersecurity | AI, "Is your vibe-coded app hackable?" (TikTok, sent 2026-12-29). The 20 labels are the index; the tests below are the fast pass over the same ground as the six-step procedure in `../SKILL.md`. Five of the twenty are not covered by the six-step procedure on their own and are marked **GAP**: two-step login, live test accounts, copied code, stale deployments, and admin-by-signup. They are part of the pass now.
 
 Run this when there is an hour rather than a day. The order that matters: the outside scan, two accounts, the body-tampering tests, the rate-limit loop, then the inventory.
 
